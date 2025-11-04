@@ -1,4 +1,3 @@
-[考古題彙編.htm](https://github.com/user-attachments/files/23343013/default.htm)
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
@@ -10,8 +9,8 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=ProgId content=Word.Document>
 <meta name=Generator content="Microsoft Word 15">
 <meta name=Originator content="Microsoft Word 15">
-<link rel=File-List href="�ҥj�D�J�s.files/filelist.xml">
-<link rel=Preview href="�ҥj�D�J�s.files/image.emf">
+<link rel=File-List href="考古題彙編.files/filelist.xml">
+<link rel=Preview href="考古題彙編.files/image.emf">
 <!--[if gte mso 9]><xml>
  <o:DocumentProperties>
   <o:Author>Sin-Ho Ang</o:Author>
@@ -32,10 +31,10 @@ xmlns="http://www.w3.org/TR/REC-html40">
   <o:AllowPNG/>
  </o:OfficeDocumentSettings>
 </xml><![endif]-->
-<link rel=dataStoreItem href="�ҥj�D�J�s.files/item0007.xml"
-target="�ҥj�D�J�s.files/props008.xml">
-<link rel=themeData href="�ҥj�D�J�s.files/themedata.thmx">
-<link rel=colorSchemeMapping href="�ҥj�D�J�s.files/colorschememapping.xml">
+<link rel=dataStoreItem href="考古題彙編.files/item0007.xml"
+target="考古題彙編.files/props008.xml">
+<link rel=themeData href="考古題彙編.files/themedata.thmx">
+<link rel=colorSchemeMapping href="考古題彙編.files/colorschememapping.xml">
 <!--[if gte mso 9]><xml>
  <w:WordDocument>
   <w:SpellingState>Clean</w:SpellingState>
@@ -43,7 +42,7 @@ target="�ҥj�D�J�s.files/props008.xml">
   <w:TrackMoves>false</w:TrackMoves>
   <w:TrackFormatting/>
   <w:PunctuationKerning/>
-  <w:DrawingGridHorizontalSpacing>6 �I</w:DrawingGridHorizontalSpacing>
+  <w:DrawingGridHorizontalSpacing>6 點</w:DrawingGridHorizontalSpacing>
   <w:DisplayHorizontalDrawingGridEvery>0</w:DisplayHorizontalDrawingGridEvery>
   <w:DisplayVerticalDrawingGridEvery>2</w:DisplayVerticalDrawingGridEvery>
   <w:ValidateAgainstSchemas/>
@@ -670,7 +669,7 @@ target="�ҥj�D�J�s.files/props008.xml">
 <!--
  /* Font Definitions */
  @font-face
-	{font-family:�s�ө���;
+	{font-family:新細明體;
 	panose-1:2 2 5 0 0 0 0 0 0 0;
 	mso-font-alt:PMingLiU;
 	mso-font-charset:136;
@@ -699,21 +698,21 @@ target="�ҥj�D�J�s.files/props008.xml">
 	mso-font-pitch:variable;
 	mso-font-signature:-469750017 -1040178053 9 0 511 0;}
 @font-face
-	{font-family:"\@�s�ө���";
+	{font-family:"\@新細明體";
 	panose-1:2 1 6 1 0 1 1 1 1 1;
 	mso-font-charset:136;
 	mso-generic-font-family:roman;
 	mso-font-pitch:variable;
 	mso-font-signature:-1610611969 684719354 22 0 1048577 0;}
 @font-face
-	{font-family:"���˶��� N";
+	{font-family:"源樣黑體 N";
 	panose-1:2 11 4 0 0 0 0 0 0 0;
 	mso-font-charset:136;
 	mso-generic-font-family:swiss;
 	mso-font-pitch:variable;
 	mso-font-signature:-1610611969 1792015871 22 0 1048577 0;}
 @font-face
-	{font-family:"\@���˶��� N";
+	{font-family:"\@源樣黑體 N";
 	mso-font-charset:136;
 	mso-generic-font-family:swiss;
 	mso-font-pitch:variable;
@@ -730,7 +729,7 @@ target="�ҥj�D�J�s.files/props008.xml">
 	font-family:"Calibri",sans-serif;
 	mso-ascii-font-family:Calibri;
 	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:minor-fareast;
 	mso-hansi-font-family:Calibri;
 	mso-hansi-theme-font:minor-latin;
@@ -742,8 +741,8 @@ h1
 	{mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
-	mso-style-link:"���D 1 �r��";
-	mso-style-next:����;
+	mso-style-link:"標題 1 字元";
+	mso-style-next:內文;
 	margin-top:24.0pt;
 	margin-right:0cm;
 	margin-bottom:4.0pt;
@@ -756,7 +755,7 @@ h1
 	font-family:"Calibri Light",sans-serif;
 	mso-ascii-font-family:"Calibri Light";
 	mso-ascii-theme-font:major-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-hansi-font-family:"Calibri Light";
 	mso-hansi-theme-font:major-latin;
@@ -772,8 +771,8 @@ h2
 	{mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-qformat:yes;
-	mso-style-link:"���D 2 �r��";
-	mso-style-next:����;
+	mso-style-link:"標題 2 字元";
+	mso-style-next:內文;
 	margin-top:8.0pt;
 	margin-right:0cm;
 	margin-bottom:4.0pt;
@@ -786,7 +785,7 @@ h2
 	font-family:"Calibri Light",sans-serif;
 	mso-ascii-font-family:"Calibri Light";
 	mso-ascii-theme-font:major-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-hansi-font-family:"Calibri Light";
 	mso-hansi-theme-font:major-latin;
@@ -801,8 +800,8 @@ h2
 h3
 	{mso-style-priority:9;
 	mso-style-qformat:yes;
-	mso-style-link:"���D 3 �r��";
-	mso-style-next:����;
+	mso-style-link:"標題 3 字元";
+	mso-style-next:內文;
 	margin-top:8.0pt;
 	margin-right:0cm;
 	margin-bottom:2.0pt;
@@ -815,7 +814,7 @@ h3
 	font-family:"Calibri",sans-serif;
 	mso-ascii-font-family:Calibri;
 	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-hansi-font-family:Calibri;
 	mso-hansi-theme-font:minor-latin;
@@ -830,8 +829,8 @@ h3
 h4
 	{mso-style-priority:9;
 	mso-style-qformat:yes;
-	mso-style-link:"���D 4 �r��";
-	mso-style-next:����;
+	mso-style-link:"標題 4 字元";
+	mso-style-next:內文;
 	margin-top:8.0pt;
 	margin-right:0cm;
 	margin-bottom:2.0pt;
@@ -844,7 +843,7 @@ h4
 	font-family:"Calibri",sans-serif;
 	mso-ascii-font-family:Calibri;
 	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-hansi-font-family:Calibri;
 	mso-hansi-theme-font:minor-latin;
@@ -860,8 +859,8 @@ h5
 	{mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-qformat:yes;
-	mso-style-link:"���D 5 �r��";
-	mso-style-next:����;
+	mso-style-link:"標題 5 字元";
+	mso-style-next:內文;
 	margin-top:4.0pt;
 	margin-right:0cm;
 	margin-bottom:2.0pt;
@@ -874,7 +873,7 @@ h5
 	font-family:"Calibri",sans-serif;
 	mso-ascii-font-family:Calibri;
 	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-hansi-font-family:Calibri;
 	mso-hansi-theme-font:minor-latin;
@@ -890,8 +889,8 @@ h6
 	{mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-qformat:yes;
-	mso-style-link:"���D 6 �r��";
-	mso-style-next:����;
+	mso-style-link:"標題 6 字元";
+	mso-style-next:內文;
 	margin-top:2.0pt;
 	margin-right:0cm;
 	margin-bottom:0cm;
@@ -904,7 +903,7 @@ h6
 	font-family:"Calibri",sans-serif;
 	mso-ascii-font-family:Calibri;
 	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-hansi-font-family:Calibri;
 	mso-hansi-theme-font:minor-latin;
@@ -920,8 +919,8 @@ p.MsoHeading7, li.MsoHeading7, div.MsoHeading7
 	{mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-qformat:yes;
-	mso-style-link:"���D 7 �r��";
-	mso-style-next:����;
+	mso-style-link:"標題 7 字元";
+	mso-style-next:內文;
 	margin-top:2.0pt;
 	margin-right:0cm;
 	margin-bottom:0cm;
@@ -938,7 +937,7 @@ p.MsoHeading7, li.MsoHeading7, div.MsoHeading7
 	font-family:"Calibri",sans-serif;
 	mso-ascii-font-family:Calibri;
 	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-hansi-font-family:Calibri;
 	mso-hansi-theme-font:minor-latin;
@@ -953,8 +952,8 @@ p.MsoHeading8, li.MsoHeading8, div.MsoHeading8
 	{mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-qformat:yes;
-	mso-style-link:"���D 8 �r��";
-	mso-style-next:����;
+	mso-style-link:"標題 8 字元";
+	mso-style-next:內文;
 	margin-top:2.0pt;
 	margin-right:0cm;
 	margin-bottom:0cm;
@@ -971,7 +970,7 @@ p.MsoHeading8, li.MsoHeading8, div.MsoHeading8
 	font-family:"Calibri",sans-serif;
 	mso-ascii-font-family:Calibri;
 	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-hansi-font-family:Calibri;
 	mso-hansi-theme-font:minor-latin;
@@ -986,8 +985,8 @@ p.MsoHeading9, li.MsoHeading9, div.MsoHeading9
 	{mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-qformat:yes;
-	mso-style-link:"���D 9 �r��";
-	mso-style-next:����;
+	mso-style-link:"標題 9 字元";
+	mso-style-next:內文;
 	margin-top:2.0pt;
 	margin-right:0cm;
 	margin-bottom:0cm;
@@ -1004,7 +1003,7 @@ p.MsoHeading9, li.MsoHeading9, div.MsoHeading9
 	font-family:"Calibri",sans-serif;
 	mso-ascii-font-family:Calibri;
 	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-hansi-font-family:Calibri;
 	mso-hansi-theme-font:minor-latin;
@@ -1019,8 +1018,8 @@ p.MsoTitle, li.MsoTitle, div.MsoTitle
 	{mso-style-priority:10;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
-	mso-style-link:"���D �r��";
-	mso-style-next:����;
+	mso-style-link:"標題 字元";
+	mso-style-next:內文;
 	margin-top:0cm;
 	margin-right:0cm;
 	margin-bottom:4.0pt;
@@ -1033,7 +1032,7 @@ p.MsoTitle, li.MsoTitle, div.MsoTitle
 	font-family:"Calibri Light",sans-serif;
 	mso-ascii-font-family:"Calibri Light";
 	mso-ascii-theme-font:major-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-hansi-font-family:"Calibri Light";
 	mso-hansi-theme-font:major-latin;
@@ -1046,8 +1045,8 @@ p.MsoTitleCxSpFirst, li.MsoTitleCxSpFirst, div.MsoTitleCxSpFirst
 	{mso-style-priority:10;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
-	mso-style-link:"���D �r��";
-	mso-style-next:����;
+	mso-style-link:"標題 字元";
+	mso-style-next:內文;
 	mso-style-type:export-only;
 	margin:0cm;
 	mso-add-space:auto;
@@ -1058,7 +1057,7 @@ p.MsoTitleCxSpFirst, li.MsoTitleCxSpFirst, div.MsoTitleCxSpFirst
 	font-family:"Calibri Light",sans-serif;
 	mso-ascii-font-family:"Calibri Light";
 	mso-ascii-theme-font:major-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-hansi-font-family:"Calibri Light";
 	mso-hansi-theme-font:major-latin;
@@ -1071,8 +1070,8 @@ p.MsoTitleCxSpMiddle, li.MsoTitleCxSpMiddle, div.MsoTitleCxSpMiddle
 	{mso-style-priority:10;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
-	mso-style-link:"���D �r��";
-	mso-style-next:����;
+	mso-style-link:"標題 字元";
+	mso-style-next:內文;
 	mso-style-type:export-only;
 	margin:0cm;
 	mso-add-space:auto;
@@ -1083,7 +1082,7 @@ p.MsoTitleCxSpMiddle, li.MsoTitleCxSpMiddle, div.MsoTitleCxSpMiddle
 	font-family:"Calibri Light",sans-serif;
 	mso-ascii-font-family:"Calibri Light";
 	mso-ascii-theme-font:major-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-hansi-font-family:"Calibri Light";
 	mso-hansi-theme-font:major-latin;
@@ -1096,8 +1095,8 @@ p.MsoTitleCxSpLast, li.MsoTitleCxSpLast, div.MsoTitleCxSpLast
 	{mso-style-priority:10;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
-	mso-style-link:"���D �r��";
-	mso-style-next:����;
+	mso-style-link:"標題 字元";
+	mso-style-next:內文;
 	mso-style-type:export-only;
 	margin-top:0cm;
 	margin-right:0cm;
@@ -1111,7 +1110,7 @@ p.MsoTitleCxSpLast, li.MsoTitleCxSpLast, div.MsoTitleCxSpLast
 	font-family:"Calibri Light",sans-serif;
 	mso-ascii-font-family:"Calibri Light";
 	mso-ascii-theme-font:major-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-hansi-font-family:"Calibri Light";
 	mso-hansi-theme-font:major-latin;
@@ -1124,8 +1123,8 @@ p.MsoSubtitle, li.MsoSubtitle, div.MsoSubtitle
 	{mso-style-priority:11;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
-	mso-style-link:"�Ƽ��D �r��";
-	mso-style-next:����;
+	mso-style-link:"副標題 字元";
+	mso-style-next:內文;
 	margin-top:0cm;
 	margin-right:0cm;
 	margin-bottom:8.0pt;
@@ -1137,7 +1136,7 @@ p.MsoSubtitle, li.MsoSubtitle, div.MsoSubtitle
 	font-family:"Calibri Light",sans-serif;
 	mso-ascii-font-family:"Calibri Light";
 	mso-ascii-theme-font:major-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-hansi-font-family:"Calibri Light";
 	mso-hansi-theme-font:major-latin;
@@ -1158,8 +1157,8 @@ p
 	margin-left:0cm;
 	mso-pagination:widow-orphan;
 	font-size:12.0pt;
-	font-family:"�s�ө���",serif;
-	mso-bidi-font-family:�s�ө���;}
+	font-family:"新細明體",serif;
+	mso-bidi-font-family:新細明體;}
 p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
 	{mso-style-priority:34;
 	mso-style-unhide:no;
@@ -1175,7 +1174,7 @@ p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
 	font-family:"Calibri",sans-serif;
 	mso-ascii-font-family:Calibri;
 	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:minor-fareast;
 	mso-hansi-font-family:Calibri;
 	mso-hansi-theme-font:minor-latin;
@@ -1199,7 +1198,7 @@ p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphC
 	font-family:"Calibri",sans-serif;
 	mso-ascii-font-family:Calibri;
 	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:minor-fareast;
 	mso-hansi-font-family:Calibri;
 	mso-hansi-theme-font:minor-latin;
@@ -1223,7 +1222,7 @@ p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagrap
 	font-family:"Calibri",sans-serif;
 	mso-ascii-font-family:Calibri;
 	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:minor-fareast;
 	mso-hansi-font-family:Calibri;
 	mso-hansi-theme-font:minor-latin;
@@ -1247,7 +1246,7 @@ p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxS
 	font-family:"Calibri",sans-serif;
 	mso-ascii-font-family:Calibri;
 	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:minor-fareast;
 	mso-hansi-font-family:Calibri;
 	mso-hansi-theme-font:minor-latin;
@@ -1259,8 +1258,8 @@ p.MsoQuote, li.MsoQuote, div.MsoQuote
 	{mso-style-priority:29;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
-	mso-style-link:"�ޤ� �r��";
-	mso-style-next:����;
+	mso-style-link:"引文 字元";
+	mso-style-next:內文;
 	margin-top:8.0pt;
 	margin-right:0cm;
 	margin-bottom:8.0pt;
@@ -1272,7 +1271,7 @@ p.MsoQuote, li.MsoQuote, div.MsoQuote
 	font-family:"Calibri",sans-serif;
 	mso-ascii-font-family:Calibri;
 	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:minor-fareast;
 	mso-hansi-font-family:Calibri;
 	mso-hansi-theme-font:minor-latin;
@@ -1288,8 +1287,8 @@ p.MsoIntenseQuote, li.MsoIntenseQuote, div.MsoIntenseQuote
 	{mso-style-priority:30;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
-	mso-style-link:"�A���ޤ� �r��";
-	mso-style-next:����;
+	mso-style-link:"鮮明引文 字元";
+	mso-style-next:內文;
 	margin-top:18.0pt;
 	margin-right:43.2pt;
 	margin-bottom:18.0pt;
@@ -1310,7 +1309,7 @@ p.MsoIntenseQuote, li.MsoIntenseQuote, div.MsoIntenseQuote
 	font-family:"Calibri",sans-serif;
 	mso-ascii-font-family:Calibri;
 	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:minor-fareast;
 	mso-hansi-font-family:Calibri;
 	mso-hansi-theme-font:minor-latin;
@@ -1341,17 +1340,17 @@ span.MsoIntenseReference
 	letter-spacing:.25pt;
 	font-weight:bold;}
 span.1
-	{mso-style-name:"���D 1 �r��";
+	{mso-style-name:"標題 1 字元";
 	mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"���D 1";
+	mso-style-link:"標題 1";
 	mso-ansi-font-size:24.0pt;
 	mso-bidi-font-size:21.5pt;
 	font-family:"Calibri Light",sans-serif;
 	mso-ascii-font-family:"Calibri Light";
 	mso-ascii-theme-font:major-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-hansi-font-family:"Calibri Light";
 	mso-hansi-theme-font:major-latin;
@@ -1361,18 +1360,18 @@ span.1
 	mso-themecolor:accent1;
 	mso-themeshade:191;}
 span.2
-	{mso-style-name:"���D 2 �r��";
+	{mso-style-name:"標題 2 字元";
 	mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"���D 2";
+	mso-style-link:"標題 2";
 	mso-ansi-font-size:20.0pt;
 	mso-bidi-font-size:18.0pt;
 	font-family:"Calibri Light",sans-serif;
 	mso-ascii-font-family:"Calibri Light";
 	mso-ascii-theme-font:major-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-hansi-font-family:"Calibri Light";
 	mso-hansi-theme-font:major-latin;
@@ -1382,15 +1381,15 @@ span.2
 	mso-themecolor:accent1;
 	mso-themeshade:191;}
 span.3
-	{mso-style-name:"���D 3 �r��";
+	{mso-style-name:"標題 3 字元";
 	mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"���D 3";
+	mso-style-link:"標題 3";
 	mso-ansi-font-size:16.0pt;
 	mso-bidi-font-size:14.5pt;
-	font-family:"�s�ө���",serif;
-	mso-fareast-font-family:�s�ө���;
+	font-family:"新細明體",serif;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-bidi-font-family:Mangal;
 	mso-bidi-theme-font:major-bidi;
@@ -1398,15 +1397,15 @@ span.3
 	mso-themecolor:accent1;
 	mso-themeshade:191;}
 span.4
-	{mso-style-name:"���D 4 �r��";
+	{mso-style-name:"標題 4 字元";
 	mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"���D 4";
+	mso-style-link:"標題 4";
 	mso-ansi-font-size:14.0pt;
 	mso-bidi-font-size:12.5pt;
-	font-family:"�s�ө���",serif;
-	mso-fareast-font-family:�s�ө���;
+	font-family:"新細明體",serif;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-bidi-font-family:Mangal;
 	mso-bidi-theme-font:major-bidi;
@@ -1414,14 +1413,14 @@ span.4
 	mso-themecolor:accent1;
 	mso-themeshade:191;}
 span.5
-	{mso-style-name:"���D 5 �r��";
+	{mso-style-name:"標題 5 字元";
 	mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"���D 5";
-	font-family:"�s�ө���",serif;
-	mso-fareast-font-family:�s�ө���;
+	mso-style-link:"標題 5";
+	font-family:"新細明體",serif;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-bidi-font-family:Mangal;
 	mso-bidi-theme-font:major-bidi;
@@ -1429,14 +1428,14 @@ span.5
 	mso-themecolor:accent1;
 	mso-themeshade:191;}
 span.6
-	{mso-style-name:"���D 6 �r��";
+	{mso-style-name:"標題 6 字元";
 	mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"���D 6";
-	font-family:"�s�ө���",serif;
-	mso-fareast-font-family:�s�ө���;
+	mso-style-link:"標題 6";
+	font-family:"新細明體",serif;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-bidi-font-family:Mangal;
 	mso-bidi-theme-font:major-bidi;
@@ -1444,14 +1443,14 @@ span.6
 	mso-themecolor:text1;
 	mso-themetint:166;}
 span.7
-	{mso-style-name:"���D 7 �r��";
+	{mso-style-name:"標題 7 字元";
 	mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"���D 7";
-	font-family:"�s�ө���",serif;
-	mso-fareast-font-family:�s�ө���;
+	mso-style-link:"標題 7";
+	font-family:"新細明體",serif;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-bidi-font-family:Mangal;
 	mso-bidi-theme-font:major-bidi;
@@ -1459,14 +1458,14 @@ span.7
 	mso-themecolor:text1;
 	mso-themetint:166;}
 span.8
-	{mso-style-name:"���D 8 �r��";
+	{mso-style-name:"標題 8 字元";
 	mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"���D 8";
-	font-family:"�s�ө���",serif;
-	mso-fareast-font-family:�s�ө���;
+	mso-style-link:"標題 8";
+	font-family:"新細明體",serif;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-bidi-font-family:Mangal;
 	mso-bidi-theme-font:major-bidi;
@@ -1474,14 +1473,14 @@ span.8
 	mso-themecolor:text1;
 	mso-themetint:216;}
 span.9
-	{mso-style-name:"���D 9 �r��";
+	{mso-style-name:"標題 9 字元";
 	mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"���D 9";
-	font-family:"�s�ө���",serif;
-	mso-fareast-font-family:�s�ө���;
+	mso-style-link:"標題 9";
+	font-family:"新細明體",serif;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-bidi-font-family:Mangal;
 	mso-bidi-theme-font:major-bidi;
@@ -1489,17 +1488,17 @@ span.9
 	mso-themecolor:text1;
 	mso-themetint:216;}
 span.a
-	{mso-style-name:"���D �r��";
+	{mso-style-name:"標題 字元";
 	mso-style-priority:10;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:���D;
+	mso-style-link:標題;
 	mso-ansi-font-size:28.0pt;
 	mso-bidi-font-size:25.0pt;
 	font-family:"Calibri Light",sans-serif;
 	mso-ascii-font-family:"Calibri Light";
 	mso-ascii-theme-font:major-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-hansi-font-family:"Calibri Light";
 	mso-hansi-theme-font:major-latin;
@@ -1508,17 +1507,17 @@ span.a
 	letter-spacing:-.5pt;
 	mso-font-kerning:14.0pt;}
 span.a0
-	{mso-style-name:"�Ƽ��D �r��";
+	{mso-style-name:"副標題 字元";
 	mso-style-priority:11;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:�Ƽ��D;
+	mso-style-link:副標題;
 	mso-ansi-font-size:14.0pt;
 	mso-bidi-font-size:12.5pt;
 	font-family:"Calibri Light",sans-serif;
 	mso-ascii-font-family:"Calibri Light";
 	mso-ascii-theme-font:major-latin;
-	mso-fareast-font-family:�s�ө���;
+	mso-fareast-font-family:新細明體;
 	mso-fareast-theme-font:major-fareast;
 	mso-hansi-font-family:"Calibri Light";
 	mso-hansi-theme-font:major-latin;
@@ -1529,21 +1528,21 @@ span.a0
 	mso-themetint:166;
 	letter-spacing:.75pt;}
 span.a1
-	{mso-style-name:"�ޤ� �r��";
+	{mso-style-name:"引文 字元";
 	mso-style-priority:29;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:�ޤ�;
+	mso-style-link:引文;
 	color:#404040;
 	mso-themecolor:text1;
 	mso-themetint:191;
 	font-style:italic;}
 span.a2
-	{mso-style-name:"�A���ޤ� �r��";
+	{mso-style-name:"鮮明引文 字元";
 	mso-style-priority:30;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:�A���ޤ�;
+	mso-style-link:鮮明引文;
 	color:#2F5496;
 	mso-themecolor:accent1;
 	mso-themeshade:191;
@@ -2026,7 +2025,7 @@ div.WordSection1
 	text-indent:-24.0pt;}
 @list l11:level2
 	{mso-level-number-format:ideograph-traditional;
-	mso-level-text:%2�B;
+	mso-level-text:%2、;
 	mso-level-tab-stop:none;
 	mso-level-number-position:left;
 	margin-left:48.0pt;
@@ -2044,7 +2043,7 @@ div.WordSection1
 	text-indent:-24.0pt;}
 @list l11:level5
 	{mso-level-number-format:ideograph-traditional;
-	mso-level-text:%5�B;
+	mso-level-text:%5、;
 	mso-level-tab-stop:none;
 	mso-level-number-position:left;
 	margin-left:120.0pt;
@@ -2062,7 +2061,7 @@ div.WordSection1
 	text-indent:-24.0pt;}
 @list l11:level8
 	{mso-level-number-format:ideograph-traditional;
-	mso-level-text:%8�B;
+	mso-level-text:%8、;
 	mso-level-tab-stop:none;
 	mso-level-number-position:left;
 	margin-left:192.0pt;
@@ -2922,7 +2921,7 @@ ul
 <style>
  /* Style Definitions */
  table.MsoNormalTable
-	{mso-style-name:���椺��;
+	{mso-style-name:表格內文;
 	mso-tstyle-rowband-size:0;
 	mso-tstyle-colband-size:0;
 	mso-style-noshow:yes;
@@ -2960,1302 +2959,1302 @@ punctuation'>
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:3'><span style='font-size:13.5pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�ӷ�<span class=GramE>�@</span>�G<span lang=EN-US>0826-</span>��E<span
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>來源<span class=GramE>一</span>：<span lang=EN-US>0826-</span>急診<span
 lang=EN-US>-M34.pdf<o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpLast style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:4'><span style='mso-bidi-font-size:
-12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>����������@�t�λP�B�@<span lang=EN-US><o:p></o:p></span></span></p>
+12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>緊急醫療救護系統與運作<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>1.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>1.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]><span style='mso-bidi-font-size:12.0pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�ھڡm����������@�k�n<span lang=EN-US>,</span>���ǤH�����b���@�������Wñ�W<span
-lang=EN-US>?(111-101) (A) </span>���@�H��<span lang=EN-US> (B) </span>���@�H��<span
-lang=EN-US> (C) </span>�a�ݩίf�H<span lang=EN-US> (D) A+C (E) A+B+C </span>�ﶵ <span
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>根據《緊急醫療救護法》<span lang=EN-US>,</span>哪些人必須在救護紀錄表上簽名<span
+lang=EN-US>?(111-101) (A) </span>救護人員<span lang=EN-US> (B) </span>醫護人員<span
+lang=EN-US> (C) </span>家屬或病人<span lang=EN-US> (D) A+C (E) A+B+C </span>選項 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG���@�������W�ݦs�b���@�H��<span lang=EN-US>(</span>�ܤ�<span lang=EN-US>2</span>��<span
-lang=EN-US>)</span>�B���@�H���B�a�ݩίf�H��ñ�W�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：救護紀錄表上需存在救護人員<span lang=EN-US>(</span>至少<span lang=EN-US>2</span>位<span
+lang=EN-US>)</span>、醫護人員、家屬或病人的簽名。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>2.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>2.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]><span style='mso-bidi-font-size:12.0pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�ھں���������@�k�ĤG�Q�|���ĤG���ӭq�w���u���@�޳N���޲z��k�v<span lang=EN-US>,</span>�U�C���@�������B�m<span
-lang=EN-US>,</span>�ثe���b�x�W���ű��@�޳N���i�H�I�檺�d��<span lang=EN-US>? (110) (111-103) (A) </span><span
-class=GramE>�ϥγ�n�I�l�D</span><span lang=EN-US> LMA (B) </span><span class=GramE>��޴���</span><span
-lang=EN-US> endotracheal intubation (C) </span>�R�ߪ`�g����}��<span lang=EN-US> IV
-D10W (D) </span>�ϥΦ۰ʤ�Ŧ�q����<span lang=EN-US> AED (E) </span><span class=GramE>�沣����</span><span
-lang=EN-US> Newborn delivery </span>�ﶵ <span lang=EN-US><br>
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>根據緊急醫療救護法第二十四條第二項而訂定之「救護技術員管理辦法」<span lang=EN-US>,</span>下列哪一種醫療處置<span
+lang=EN-US>,</span>目前不在台灣中級救護技術員可以施行的範圍內<span lang=EN-US>? (110) (111-103) (A) </span><span
+class=GramE>使用喉罩呼吸道</span><span lang=EN-US> LMA (B) </span><span class=GramE>氣管插管</span><span
+lang=EN-US> endotracheal intubation (C) </span>靜脈注射葡萄糖水<span lang=EN-US> IV
+D10W (D) </span>使用自動心臟電擊器<span lang=EN-US> AED (E) </span><span class=GramE>急產接生</span><span
+lang=EN-US> Newborn delivery </span>選項 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span class=GramE>��޴��ަܤ�</span>�n���ű��@��<span lang=EN-US>(EMT-P)</span>�~�i�H����C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span class=GramE>氣管插管至少</span>要高級救護員<span lang=EN-US>(EMT-P)</span>才可以執行。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>3.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>3.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]><span style='mso-bidi-font-size:12.0pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>����<span lang=EN-US> EMS </span>��|�e�����@<span
-lang=EN-US>,</span>�U�C��̦��~<span lang=EN-US>?(111-104) (115-5) (A) </span>��ű��@��<span
-lang=EN-US> EMT-1 </span>�i���檺�d��{���˱w�ϥX�ηh�B�B�P���]��<span lang=EN-US> (B) </span>���ű��@��<span
-lang=EN-US> EMT-P </span>�i���檺�d��]�A���ĻP��~��Ŧ��<span lang=EN-US> TCP (C) </span>��ϲ{���o�ͺ��M���ΨƬG��<span
-lang=EN-US>,</span>���@�����b��������K�d���W�w��<span lang=EN-US> (D) </span>���@�޳N����D�ȶ�<span
-class=GramE>����<span lang=EN-US>,</span></span>���A�κ�������K�d���W�w<span lang=EN-US> (E)
-</span>���@�޳N���I����ϱ��I��<span lang=EN-US>,</span>�N�@�w�n�Ϭ��f�H <span lang=EN-US><br>
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>有關<span lang=EN-US> EMS </span>到院前緊急救護<span
+lang=EN-US>,</span>下列何者有誤<span lang=EN-US>?(111-104) (115-5) (A) </span>初級救護員<span
+lang=EN-US> EMT-1 </span>可執行的範圍現場傷患救出及搬運、與止血包紮<span lang=EN-US> (B) </span>高級救護員<span
+lang=EN-US> EMT-P </span>可執行的範圍包括給藥與體外心臟器<span lang=EN-US> TCP (C) </span>急救現場發生緊急危難或事故時<span
+lang=EN-US>,</span>救護員不在緊急避難免責之規定內<span lang=EN-US> (D) </span>救護技術員於非值勤<span
+class=GramE>期間<span lang=EN-US>,</span></span>仍適用緊急避難免責之規定<span lang=EN-US> (E)
+</span>救護技術員施予急救措施後<span lang=EN-US>,</span>就一定要救活病人 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG���@�޳N���I����ϱ��I�ݩ󥲰����ءA�������N��ϱw�̬��U�ӡC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：救護技術員施予急救措施屬於必做項目，但未必就能使患者活下來。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>4.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>4.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]><span style='mso-bidi-font-size:12.0pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�U�C��̫D��������������@�t��<span lang=EN-US>(EMS)</span>�~�誺���Ф�<span
-class=GramE>�@</span><span lang=EN-US>?(111-105) (114-1) (115-6) (A) </span>��|�e�߸�����<span
-lang=EN-US>(OHCA)</span>�f�H�X�|�v<span lang=EN-US> (B) </span>�`���@�ɶ�<span
-lang=EN-US> (C) </span>����������@�t�Τ��ظm�v<span lang=EN-US> (D) </span>���@����F�{�����ɶ�<span
-lang=EN-US> (E) </span>���@�޳N�����~����u <span lang=EN-US><br>
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>下列何者非評估緊急醫療救護系統<span lang=EN-US>(EMS)</span>品質的指標之<span
+class=GramE>一</span><span lang=EN-US>?(111-105) (114-1) (115-6) (A) </span>到院前心跳停止<span
+lang=EN-US>(OHCA)</span>病人出院率<span lang=EN-US> (B) </span>總救護時間<span
+lang=EN-US> (C) </span>緊急醫療救護系統之建置率<span lang=EN-US> (D) </span>救護車到達現場的時間<span
+lang=EN-US> (E) </span>救護技術員的年資長短 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG���@�޳N�����~����u���Q�C������<span lang=EN-US> EMS </span>�~�誺���СC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：救護技術員的年資長短不被列為評估<span lang=EN-US> EMS </span>品質的指標。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>5.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>5.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]><span style='mso-bidi-font-size:12.0pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�U�C������@�޳N��������~�Ƚd��ԭz<span lang=EN-US>,</span>��̦��~<span
-lang=EN-US>?(115-7) (114-4) (111-106) (A) </span>��ű��@�޳N��<span class=GramE>����沣����</span><span
-lang=EN-US> (B) </span>���@�L�{��<span lang=EN-US>,</span>�����Y�N�{��<span lang=EN-US>,</span>���ŧ޳N��<span
-class=GramE>�i��沣����</span><span lang=EN-US> (C) </span>��ŧ޳N����t�@�ݴ��q�T���r�p������}<span
-lang=EN-US>,</span>�o�{��}�u��<span lang=EN-US> 29 mg/dL (D) </span>�o�{�r�p�C��}��<span
-lang=EN-US>,</span>���ŧ޳N����楴�W�P���R��<span lang=EN-US>,</span>�ñ��W�t����}�I�w<span
-lang=EN-US> (E) </span>�e<span class=GramE>��</span>�L�{��<span lang=EN-US>,</span>�۰�<span
-class=GramE>�hŸ���W</span>��M��ܤ߫ߤ���ë�ĳ�q��<span lang=EN-US>,</span>��ŧ޳N���ߧY���U�۰�<span
-class=GramE>�hŸ�����s</span>�i��q�� <span lang=EN-US><br>
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>下列關於救護技術員的執行業務範圍敘述<span lang=EN-US>,</span>何者有誤<span
+lang=EN-US>?(115-7) (114-4) (111-106) (A) </span>初級救護技術員<span class=GramE>執行急產接生</span><span
+lang=EN-US> (B) </span>救護過程中<span lang=EN-US>,</span>孕婦即將臨盆<span lang=EN-US>,</span>高級技術員<span
+class=GramE>進行急產接生</span><span lang=EN-US> (C) </span>初級技術員於另一端測量汽車駕駛員之血糖<span
+lang=EN-US>,</span>發現血糖只有<span lang=EN-US> 29 mg/dL (D) </span>發現駕駛低血糖後<span
+lang=EN-US>,</span>中級技術員緊急打上周邊靜脈<span lang=EN-US>,</span>並接上含葡萄糖點滴<span
+lang=EN-US> (E) </span>送<span class=GramE>醫</span>過程中<span lang=EN-US>,</span>自動<span
+class=GramE>去顫器上</span>突然顯示心律不整並建議電擊<span lang=EN-US>,</span>初級技術員立即按下自動<span
+class=GramE>去顫器按鈕</span>進行電擊 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG��}�ʴ������ťH�W�޳N���~���I���C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：血糖監測為中級以上技術員才能實施的。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>6.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>6.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]><span style='mso-bidi-font-size:12.0pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>����������@�t��<span lang=EN-US>(EMS)</span>�O���T<span
-class=GramE>��</span>�^��r���Y�g<span lang=EN-US>? (110-101, 109) (A) Emergency
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>緊急醫療救護系統<span lang=EN-US>(EMS)</span>是哪三<span
+class=GramE>個</span>英文字之縮寫<span lang=EN-US>? (110-101, 109) (A) Emergency
 Medical Services (B) Emergency Medical System (C) Emergency Management System
 (D) Emergency Management Services (E) Essential Management Services <br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG<span lang=EN-US>EMS </span>�O<span lang=EN-US> Emergency Medical
-Services </span>���Y�g�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：<span lang=EN-US>EMS </span>是<span lang=EN-US> Emergency Medical
+Services </span>的縮寫。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>7.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>7.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]><span style='mso-bidi-font-size:12.0pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�ھڬ���<span lang=EN-US> 1973 </span>���G��<span
-lang=EN-US>EMS system act,</span>�U�C��̤��b���ĳ��<span lang=EN-US>15</span>��<span
-lang=EN-US> key elements </span>��<span lang=EN-US>,</span>����{����<span
-lang=EN-US>EMSS </span>�o�i�������n<span lang=EN-US>?(109) (A) Manpower (B) Access to
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>根據美國<span lang=EN-US> 1973 </span>公佈的<span
+lang=EN-US>EMS system act,</span>下列何者不在其建議的<span lang=EN-US>15</span>項<span
+lang=EN-US> key elements </span>裡<span lang=EN-US>,</span>但對現今的<span
+lang=EN-US>EMSS </span>發展極為重要<span lang=EN-US>?(109) (A) Manpower (B) Access to
 care (C) Public safety agencies (D) Public information and education (E)
 Research <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG�k�פ������Ρu��s<span lang=EN-US>(research)</span>�v�A���ɦܤ���w�������i<span
-lang=EN-US> EMS </span>�t�ζi�B�����n�ʤO�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：法案中未提及「研究<span lang=EN-US>(research)</span>」，但時至今日已成為推進<span
+lang=EN-US> EMS </span>系統進步的重要動力。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>8.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>8.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]><span style='mso-bidi-font-size:12.0pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�̾ں���������@�k�Һٺ���������@���]�t���@��<span lang=EN-US>? (109) (A) </span>���˯f�Τj�q�˯f�w�γ��~�a�϶˯f�{�������@�������B�z<span
-lang=EN-US> (B) </span>�e<span class=GramE>��</span>�~���������@<span lang=EN-US> (C) </span>���q�B�����a�ϭ��j�˯f�w����E<span
-lang=EN-US> (D) </span>�������c���������<span lang=EN-US> (E)</span>�H�W�Ҧ��]�t <span
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>依據緊急醫療救護法所稱緊急醫療救護不包含哪一項<span lang=EN-US>? (109) (A) </span>緊急傷病或大量傷病患或野外地區傷病現場緊急救護及醫療處理<span
+lang=EN-US> (B) </span>送<span class=GramE>醫</span>途中之緊急救護<span lang=EN-US> (C) </span>離島、偏遠地區重大傷病患之轉診<span
+lang=EN-US> (D) </span>醫療機構之緊急醫療<span lang=EN-US> (E)</span>以上皆有包含 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG����������@�k�ĤT���W�d��<span lang=EN-US> EMS </span>�då�]�A�Ҧ��ﶵ�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：緊急醫療救護法第三條規範的<span lang=EN-US> EMS </span>範疇包括所有選項。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>9.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>9.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]><span style='mso-bidi-font-size:12.0pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>���ű��@�޳N���b��v���ܤU<span lang=EN-US>,</span>�o�H�I��H�U����<span
-lang=EN-US>,</span>�����]�A���@��<span lang=EN-US>? (109) (A) </span>�`�g�ε���<span
-lang=EN-US> (B) </span>��m�ݺ�<span lang=EN-US> (C) </span><span class=GramE>��޴���</span><span
-lang=EN-US> (D) </span>�q��<span class=GramE>�hŸ�N</span><span lang=EN-US> (E)</span>�ϥ���~�߫߾�
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>高級救護技術員在醫師指示下<span lang=EN-US>,</span>得以施行以下項目<span
+lang=EN-US>,</span>但不包括哪一項<span lang=EN-US>? (109) (A) </span>注射及給藥<span
+lang=EN-US> (B) </span>放置胸管<span lang=EN-US> (C) </span><span class=GramE>氣管插管</span><span
+lang=EN-US> (D) </span>電擊<span class=GramE>去顫術</span><span lang=EN-US> (E)</span>使用體外心律器
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG���ű��@�޳N��<span lang=EN-US>(EMT-P)</span>�i�I��`�g�ε��ġB<span class=GramE>��޴���</span>�B�q��<span
-class=GramE>�hŸ�N��</span>�ϥ���~�߫߾��A�����]�A��m�ݺޡC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：高級救護技術員<span lang=EN-US>(EMT-P)</span>可施行注射及給藥、<span class=GramE>氣管插管</span>、電擊<span
+class=GramE>去顫術及</span>使用體外心律器，但不包括放置胸管。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>10.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>10.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C�����B�m���ű��@�����i�H��<span
-lang=EN-US>?(108s) (A) </span>�P���޸��|���]�p�Y����<span lang=EN-US> (B) </span><span
-class=GramE>�ϥγ�n�I�l�D</span><span lang=EN-US> (C) </span>�ϥΤf�|�B��|�H�u�I�l�D<span
-lang=EN-US> (D) </span>�ϥΦ۰ʤ�Ŧ�q����<span lang=EN-US> (E) </span>�D�ʨϥΧl�J�����X�i���εv�ƥ̪o<span
-class=GramE>�ޤU�t��</span> <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列哪項處置中級救護員不可以做<span
+lang=EN-US>?(108s) (A) </span>周邊血管路徑之設計即維持<span lang=EN-US> (B) </span><span
+class=GramE>使用喉罩呼吸道</span><span lang=EN-US> (C) </span>使用口咽、鼻咽人工呼吸道<span
+lang=EN-US> (D) </span>使用自動心臟電擊器<span lang=EN-US> (E) </span>主動使用吸入支氣管擴張劑或硝化甘油<span
+class=GramE>舌下含片</span> <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG���ű��@�޳N���ȯ໲�U�w�̨ϥ��Ī��A����u�D�ʡv�����v���C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：中級救護技術員僅能輔助患者使用藥物，不具「主動」給藥權限。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>11.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>11.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ƻ�O<span lang=EN-US> online
-medical control </span>��<span lang=EN-US> direct medical control?(108s) (A) </span>�H���@���X�h<span
-lang=EN-US>,</span>�ʷ�<span lang=EN-US> EMT </span>�����@���i��<span lang=EN-US> (B)</span>��w�B�إߨ�|�e�����@���зǬy�{<span
-lang=EN-US> (C) EMS </span>�~��ʷ��B�O���B�ﵽ<span lang=EN-US> (D) </span>�V�m���@�޳N�H���æҮ�<span
-lang=EN-US> (E)</span><span class=GramE>��ñ���@</span>�޳N�H���w�߬y�{<span lang=EN-US>,</span>�ìI�������@�����@����
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>甚麼是<span lang=EN-US> online
+medical control </span>或<span lang=EN-US> direct medical control?(108s) (A) </span>隨救護車出去<span
+lang=EN-US>,</span>監督<span lang=EN-US> EMT </span>緊急救護的進行<span lang=EN-US> (B)</span>制定、建立到院前緊急救護之標準流程<span
+lang=EN-US> (C) EMS </span>品質監督、保持、改善<span lang=EN-US> (D) </span>訓練救護技術人員並考核<span
+lang=EN-US> (E)</span><span class=GramE>核簽救護</span>技術人員預立流程<span lang=EN-US>,</span>並施予緊急救護之救護紀錄
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG<span lang=EN-US>On-line (Direct) </span>�O��ϭ�����<span lang=EN-US> call
-out for help </span>�������ɮv�A������������v�H���ʷ����ɡC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：<span lang=EN-US>On-line (Direct) </span>是急救員直接<span lang=EN-US> call
+out for help </span>給醫療導師，或醫療指導醫師隨車監督指導。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>12.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>12.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̤��O����������@�t�Ϊ��\��<span
-lang=EN-US>? (A) </span>�B�e�f�w<span lang=EN-US> (B)</span>�{���a�`����<span lang=EN-US>
-(C) </span>�Ĥ@������<span lang=EN-US> (D) </span><span class=GramE>�ɸ����D</span><span
-lang=EN-US>,</span>�����A��<span lang=EN-US> (E)</span>�{�����@<span lang=EN-US>,</span>��Bí�w�f�w
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者不是緊急醫療救護系統的功能<span
+lang=EN-US>? (A) </span>運送病患<span lang=EN-US> (B)</span>現場災害控制<span lang=EN-US>
+(C) </span>第一反應者<span lang=EN-US> (D) </span><span class=GramE>補蜂捉蛇</span><span
+lang=EN-US>,</span>為民服務<span lang=EN-US> (E)</span>現場救護<span lang=EN-US>,</span>初步穩定病患
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span class=GramE>�������D��</span>�ݩ����������@�t�Ϊ��\��C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span class=GramE>捕蜂捉蛇不</span>屬於緊急醫療救護系統的功能。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>13.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>13.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C������X�Ա��@�Ҧ�<span lang=EN-US>,</span>��̤��A��<span
-lang=EN-US>? (A) </span>�D�ж˯f�w<span lang=EN-US>,</span>��ĳ���{��í�w�A��e<span
-lang=EN-US> (B) </span>�D�ж�<span lang=EN-US> OHCA </span>�f�w<span lang=EN-US>,</span>�ɶq��ֲ{��<span
-lang=EN-US>CPR</span>�ɶ�<span lang=EN-US>,</span>���t�e<span class=GramE>��</span><span
-lang=EN-US> (C) </span>�D�ж�<span lang=EN-US> OHCA </span>�f�w<span lang=EN-US>,</span>�{���ܤ֥�<span
-lang=EN-US>CPR2</span>����<span lang=EN-US>,</span>�åB�ϥ�<span lang=EN-US>AED </span>���R�߫ߤ@��<span
-lang=EN-US> (D) </span>�Y���ж�<span lang=EN-US> OHCA </span>�f�w<span lang=EN-US>,</span>�ɶq��ֲ{��<span
-lang=EN-US> CPR </span>�ɶ�<span lang=EN-US>,</span>���t�e<span class=GramE>��</span><span
-lang=EN-US> (E) </span>�D�Y���ж˯f�w<span lang=EN-US>,</span>�{����ĳ����T�w <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列有關於出勤救護模式<span lang=EN-US>,</span>何者不適當<span
+lang=EN-US>? (A) </span>非創傷病患<span lang=EN-US>,</span>建議先現場穩定再後送<span
+lang=EN-US> (B) </span>非創傷<span lang=EN-US> OHCA </span>病患<span lang=EN-US>,</span>盡量減少現場<span
+lang=EN-US>CPR</span>時間<span lang=EN-US>,</span>儘速送<span class=GramE>醫</span><span
+lang=EN-US> (C) </span>非創傷<span lang=EN-US> OHCA </span>病患<span lang=EN-US>,</span>現場至少先<span
+lang=EN-US>CPR2</span>分鐘<span lang=EN-US>,</span>並且使用<span lang=EN-US>AED </span>分析心律一次<span
+lang=EN-US> (D) </span>嚴重創傷<span lang=EN-US> OHCA </span>病患<span lang=EN-US>,</span>盡量減少現場<span
+lang=EN-US> CPR </span>時間<span lang=EN-US>,</span>儘速送<span class=GramE>醫</span><span
+lang=EN-US> (E) </span>非嚴重創傷病患<span lang=EN-US>,</span>現場建議肢體固定 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�D�ж˯f�w���ĥΡu<span lang=EN-US>Stay and play</span>�v�Ҧ��A���b�{��í�w�f���A��e�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：非創傷病患應採用「<span lang=EN-US>Stay and play</span>」模式，先在現場穩定病情再後送。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>14.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>14.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̫D����������@�t�Τ��զ��n��<span
-lang=EN-US>? (A) </span>�������߻P������<span lang=EN-US> (B) </span>���@�޳N��<span
-lang=EN-US> (C) </span>�~�ޤp��<span lang=EN-US> (D) </span>��s�P��o����<span
-lang=EN-US> (E) </span>�q�T�]�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者非緊急醫療救護系統之組成要素<span
+lang=EN-US>? (A) </span>派遣中心與派遣員<span lang=EN-US> (B) </span>救護技術員<span
+lang=EN-US> (C) </span>品管小組<span lang=EN-US> (D) </span>研究與研發中心<span
+lang=EN-US> (E) </span>通訊設備 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�̦���<span lang=EN-US>EMSS </span>�]�t<span lang=EN-US>15</span>�������A�䤤���]�t��s�P��o���ߡC<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：最早的<span lang=EN-US>EMSS </span>包含<span lang=EN-US>15</span>項元素，其中未包含研究與研發中心。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>15.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>15.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̫D���ű��@�޳N���Q�¤������@����<span
-lang=EN-US>? (A) </span><span class=GramE>�沣����</span><span lang=EN-US> (B) </span>�ϥΦ۰���~�q����<span
-lang=EN-US>(AED) (C) </span>�߸�����f�w<span lang=EN-US>,</span>�����ǤW�����R�ߪ`�g<span
-lang=EN-US> (D) </span>�C��}�f�w<span lang=EN-US>,</span>��������}���άO����}�`�g�G<span
-lang=EN-US> (E) </span>�ݵh�f�w<span lang=EN-US>,</span>��U�����v�ƥ̪o�t�� <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者非中級救護技術員被授予的救護項目<span
+lang=EN-US>? (A) </span><span class=GramE>急產接生</span><span lang=EN-US> (B) </span>使用自動體外電擊器<span
+lang=EN-US>(AED) (C) </span>心跳停止病患<span lang=EN-US>,</span>給予腎上腺素靜脈注射<span
+lang=EN-US> (D) </span>低血糖病患<span lang=EN-US>,</span>給予葡萄糖粉或是葡萄糖注射液<span
+lang=EN-US> (E) </span>胸痛病患<span lang=EN-US>,</span>協助給予硝化甘油含片 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG���ű��@�޳N���i�����R�ߪ`�g�A���u������}�G�B<span lang=EN-US>Ringer solution, normal
-saline</span>�A���]�A�ǤW�����C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：中級救護技術員可給予靜脈注射，但只限葡萄糖液、<span lang=EN-US>Ringer solution, normal
+saline</span>，不包括腎上腺素。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>16.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>16.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�̾ں���������@�k<span lang=EN-US>,</span>���@�O�������O�s�X�~<span
-lang=EN-US>? (A)3</span>�~<span lang=EN-US> (B)5</span>�~<span lang=EN-US> (C)7</span>�~<span
-lang=EN-US> (D)9</span>�~<span lang=EN-US> (E) 10</span>�~ <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>依據緊急醫療救護法<span lang=EN-US>,</span>救護記錄表應保存幾年<span
+lang=EN-US>? (A)3</span>年<span lang=EN-US> (B)5</span>年<span lang=EN-US> (C)7</span>年<span
+lang=EN-US> (D)9</span>年<span lang=EN-US> (E) 10</span>年 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG���@���������ܤ֫O�s<span lang=EN-US> 7 </span>�~�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：救護紀錄表應至少保存<span lang=EN-US> 7 </span>年。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>17.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>17.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̫D�ͦs���쪺����<span lang=EN-US>?
-(A)</span>�Φ����@<span lang=EN-US> (B)</span>�Φ�<span lang=EN-US> CPR (C)</span>�Φ��q��<span
-lang=EN-US> (D)</span>�Φ��I��<span lang=EN-US> ACLS (E)</span>�Φ��i���[�@�f�� <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者非生存之鏈的關鍵<span lang=EN-US>?
+(A)</span>及早救護<span lang=EN-US> (B)</span>及早<span lang=EN-US> CPR (C)</span>及早電擊<span
+lang=EN-US> (D)</span>及早施行<span lang=EN-US> ACLS (E)</span>及早進住加護病房 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG�ͦs��<span class=GramE>��</span>�]�t����<span lang=EN-US>: EMS</span>�B<span
-lang=EN-US>CPR</span>�B�q���B<span lang=EN-US>ALS</span>�B�_�d����@�A���]�t�Φ����i�[�@�f�СC<span
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：生存之<span class=GramE>鍊</span>包含五項<span lang=EN-US>: EMS</span>、<span
+lang=EN-US>CPR</span>、電擊、<span lang=EN-US>ALS</span>、復甦後照護，不包含及早住進加護病房。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>18.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>18.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����u����������@�k�v<span lang=EN-US>,</span>�U�C�ԭz��̿��~<span
-lang=EN-US>?(113-3) (A) </span>��������K�d�W�w<span lang=EN-US> (B) </span>���@���Һ����@�]�Ƥ��]�m�W�w<span
-lang=EN-US> (C) </span>���@������@�˯f�w�H�ιB�e�f�H��<span lang=EN-US>,</span>�������@�H���G�W�H�W�X��<span
-lang=EN-US> (D)</span>���ҥ��B��<span lang=EN-US>(</span>��<span lang=EN-US>)</span>�����D�޾���<span
-lang=EN-US>,</span>���إ��������ɨ��<span lang=EN-US> (E)</span>���@�޳N���I������@<span
-lang=EN-US>,</span>�a�I�S������ <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於「緊急醫療救護法」<span lang=EN-US>,</span>下列敘述何者錯誤<span
+lang=EN-US>?(113-3) (A) </span>緊急避難免責規定<span lang=EN-US> (B) </span>公共場所緊急救護設備之設置規定<span
+lang=EN-US> (C) </span>救護車於救護傷病患以及運送病人時<span lang=EN-US>,</span>應有救護人員二名以上出動<span
+lang=EN-US> (D)</span>直轄市、縣<span lang=EN-US>(</span>市<span lang=EN-US>)</span>消防主管機關<span
+lang=EN-US>,</span>應建立醫療指導制度<span lang=EN-US> (E)</span>救護技術員施行緊急救護<span
+lang=EN-US>,</span>地點沒有限制 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�������ҥ��B��<span lang=EN-US>(</span>��<span lang=EN-US>)</span>�u�åͥD�޾����v�����w����������v�A�إ��������ɨ�סC<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：應為直轄市、縣<span lang=EN-US>(</span>市<span lang=EN-US>)</span>「衛生主管機關」應指定醫療指導醫師，建立醫療指導制度。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>19.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>19.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ھں���������@�k�ĤG�Q�|���ĤG���ӭq�w���u���@�޳N���޲z��k�v<span
-lang=EN-US>,</span>�U�C���@�������B�m<span lang=EN-US>,</span>�ثe���b�x�W���ű��@�޳N���i�H�I�檺�d��<span
-lang=EN-US>?(115-4) (A) </span><span class=GramE>�ϥγ�n�I�l�D</span><span
-lang=EN-US> LMA (B) </span><span class=GramE>��޴���</span><span lang=EN-US> <span
-class=SpellE>Enodtracheal</span> intubation (C) </span>�R�ߪ`�g����}��<span
-lang=EN-US> IV D10W (D) </span>�ϥΦ۰ʤ�Ŧ�q����<span lang=EN-US> AED (E) </span><span
-class=GramE>�沣����</span><span lang=EN-US> Newborn delivery <br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>根據緊急醫療救護法第二十四條第二項而訂定之「救護技術員管理辦法」<span
+lang=EN-US>,</span>下列哪一種醫療處置<span lang=EN-US>,</span>目前不在台灣中級救護技術員可以施行的範圍內<span
+lang=EN-US>?(115-4) (A) </span><span class=GramE>使用喉罩呼吸道</span><span
+lang=EN-US> LMA (B) </span><span class=GramE>氣管插管</span><span lang=EN-US> <span
+class=SpellE>Enodtracheal</span> intubation (C) </span>靜脈注射葡萄糖水<span
+lang=EN-US> IV D10W (D) </span>使用自動心臟電擊器<span lang=EN-US> AED (E) </span><span
+class=GramE>急產接生</span><span lang=EN-US> Newborn delivery <br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span class=GramE>��޴��ަܤ�</span>�n���ű��@��<span lang=EN-US>(EMT-P)</span>�~�i�H����C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span class=GramE>氣管插管至少</span>要高級救護員<span lang=EN-US>(EMT-P)</span>才可以執行。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpFirst style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:3'><span style='font-size:13.5pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�ӷ��G�G<span lang=EN-US>0826-</span>��E<span lang=EN-US>-M34.pdf<o:p></o:p></span></span></p>
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>來源二：<span lang=EN-US>0826-</span>急診<span lang=EN-US>-M34.pdf<o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpLast style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:4'><span style='mso-bidi-font-size:
-12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>��ʸ��h<span lang=EN-US> approach<o:p></o:p></span></span></p>
+12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>急性腹痛<span lang=EN-US> approach<o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>20.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>20.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C������ʸ��h�f�w��<span lang=EN-US>
-approach,</span>��̿��~<span lang=EN-US>?(115-19) (A) </span>�ϥΧܥͯ����w�̻ݦҼ{�S�������ʷP�V<span
-lang=EN-US> (B) </span>������<span class=GramE>�}�M�v�ܭ��n</span><span lang=EN-US>,</span>�ݦҼ{�z����<span
-lang=EN-US> (C) Adynamic ileus </span>�ݴM���]<span lang=EN-US> (D) Ischemia bowel
-disease </span>�|�X�{<span lang=EN-US> hyperactive bowel sound (E) </span>�|�֤k�ʻݸ߰��h�����i���
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列有關急性腹痛病患的<span lang=EN-US>
+approach,</span>何者錯誤<span lang=EN-US>?(115-19) (A) </span>使用抗生素的患者需考慮特殊伺機性感染<span
+lang=EN-US> (B) </span>腹部的<span class=GramE>開刀史很重要</span><span lang=EN-US>,</span>需考慮腸阻塞<span
+lang=EN-US> (C) Adynamic ileus </span>需尋找原因<span lang=EN-US> (D) Ischemia bowel
+disease </span>會出現<span lang=EN-US> hyperactive bowel sound (E) </span>育齡女性需詢問懷孕的可能性
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�ʦ��<span class=GramE>�z�f����</span>�i��u�ȥX�{<span lang=EN-US> hyperactive
-bowel sounds</span>�A���H�f���i�i�|�ର<span lang=EN-US> hypoactive bowel sounds</span>�A<span
-lang=EN-US>Hypoactive bowel sound </span>�S���ʸ��C�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：缺血性<span class=GramE>腸病早期</span>可能短暫出現<span lang=EN-US> hyperactive
+bowel sounds</span>，但隨病情進展會轉為<span lang=EN-US> hypoactive bowel sounds</span>，<span
+lang=EN-US>Hypoactive bowel sound </span>特異性較低。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>21.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>21.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C������<span lang=EN-US> Acute
-abdomen pain </span>���ԭz<span lang=EN-US>,</span>��̿��~<span lang=EN-US>? (114-51)
-(113-25) (A) </span>�i�H��<span lang=EN-US> BIOPI </span>�Ӱ��ֳt��Ų�O�E�_<span
-lang=EN-US>,</span>��̧ǥN��<span lang=EN-US> B=<span class=SpellE>bleeding,I</span>=Ischemia,
-O=obstruction, P=perforation, I=Inflammatory (B) </span>�f�H���h���@���ɭ�<span
-lang=EN-US>,</span>�i�A�ɵ�����h�Ī�<span lang=EN-US>,opioid </span>��<span lang=EN-US>
-NSAID </span>����<span lang=EN-US> (C) </span>�|��<span class=GramE>�k�ʥ��ݬO�_</span>�i���h��<span
-lang=EN-US> (D) </span>�M�~���H�ۤ�<span lang=EN-US>,</span>�ѤH��`�X�{<span lang=EN-US>
-non-specific abdominal pain (E) </span>�f�v�P�z���ˬd����T�۹��������<span lang=EN-US>,</span>�O�Ѧ~�H��ʸ��h���S��
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列有關於<span lang=EN-US> Acute
+abdomen pain </span>的敘述<span lang=EN-US>,</span>何者錯誤<span lang=EN-US>? (114-51)
+(113-25) (A) </span>可以用<span lang=EN-US> BIOPI </span>來做快速的鑑別診斷<span
+lang=EN-US>,</span>其依序代表<span lang=EN-US> B=<span class=SpellE>bleeding,I</span>=Ischemia,
+O=obstruction, P=perforation, I=Inflammatory (B) </span>病人腹痛難耐的時候<span
+lang=EN-US>,</span>可適時給予止痛藥物<span lang=EN-US>,opioid </span>較<span lang=EN-US>
+NSAID </span>為佳<span lang=EN-US> (C) </span>育齡<span class=GramE>女性必問是否</span>可能懷孕<span
+lang=EN-US> (D) </span>和年輕人相比<span lang=EN-US>,</span>老人更常出現<span lang=EN-US>
+non-specific abdominal pain (E) </span>病史與理學檢查的資訊相對較為不足<span lang=EN-US>,</span>是老年人急性腹痛的特色
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�Ѧ~�H�۸��~���H�A�D�S���ʸ��h�]<span lang=EN-US>non-specific abdominal pain</span>�^����v�����֡C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：老年人相較年輕人，非特異性腹痛（<span lang=EN-US>non-specific abdominal pain</span>）的比率應較少。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>22.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>22.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C������ʸ��h�f�w��<span lang=EN-US>
-approach,</span>��̿��~<span lang=EN-US>?(109) (A) HIV Carrier </span>�ݦҼ{�S�������ʷP�V<span
-lang=EN-US> (B) </span>������<span class=GramE>�}�M�v�ܭ��n</span><span lang=EN-US>,</span>�@�w�n��<span
-lang=EN-US> (C) </span>�X�{<span lang=EN-US> Hypoactive bowel sound </span>�N�O<span
-lang=EN-US> ischemia bowel disease (D) Hollow organ perforation </span>�i��|�X�{<span
-lang=EN-US> muscle guarding (E) Mechanical obstruction </span>�����|�X�{<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列有關急性腹痛病患的<span lang=EN-US>
+approach,</span>何者錯誤<span lang=EN-US>?(109) (A) HIV Carrier </span>需考慮特殊伺機性感染<span
+lang=EN-US> (B) </span>腹部的<span class=GramE>開刀史很重要</span><span lang=EN-US>,</span>一定要問<span
+lang=EN-US> (C) </span>出現<span lang=EN-US> Hypoactive bowel sound </span>就是<span
+lang=EN-US> ischemia bowel disease (D) Hollow organ perforation </span>可能會出現<span
+lang=EN-US> muscle guarding (E) Mechanical obstruction </span>早期會出現<span
 lang=EN-US> Hyperactive bowel sound <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>Hypoactive bowel sound </span>�S���ʸ��C�A<span
-lang=EN-US>Ischemic Bowel </span>�����i��X�{<span lang=EN-US> Hyperactive bowel
-sound</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>Hypoactive bowel sound </span>特異性較低，<span
+lang=EN-US>Ischemic Bowel </span>早期可能出現<span lang=EN-US> Hyperactive bowel
+sound</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>23.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>23.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C�����ʸ��h��<span lang=EN-US>
-approach,</span>��̿��~<span lang=EN-US>?(108s) (A) </span>���s�f�w���Ҽ{��ʯ�Ŧ��<span
-lang=EN-US> (B) HIV carrier </span>���Ҽ{�S�������ʷP�V<span lang=EN-US> (C)</span>�W���h���N<span
-class=GramE>��ʫa�߯g</span>�C�JŲ�O�E�_<span lang=EN-US> (D) </span>�ѤH����ʸ��h���`�X�{��ޫ�g<span
-lang=EN-US> (E) Rebounding pain </span>�ݩ�<span lang=EN-US> visceral pain <br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列關於急性腹痛的<span lang=EN-US>
+approach,</span>何者錯誤<span lang=EN-US>?(108s) (A) </span>酗酒病患須考慮急性胰臟炎<span
+lang=EN-US> (B) HIV carrier </span>須考慮特殊伺機性感染<span lang=EN-US> (C)</span>上腹痛須將<span
+class=GramE>急性冠心症</span>列入鑑別診斷<span lang=EN-US> (D) </span>老人的急性腹痛較常出現血管急症<span
+lang=EN-US> (E) Rebounding pain </span>屬於<span lang=EN-US> visceral pain <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG<span lang=EN-US>Rebounding Pain (</span>�ϼu�h<span lang=EN-US>) </span>�O�@��<span
-lang=EN-US> Somatic Pain (</span>����h<span lang=EN-US>)</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：<span lang=EN-US>Rebounding Pain (</span>反彈痛<span lang=EN-US>) </span>是一種<span
+lang=EN-US> Somatic Pain (</span>軀體痛<span lang=EN-US>)</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>24.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>24.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C������<span lang=EN-US> Acute
-abdomen pain </span>���ԭz<span lang=EN-US>,</span>��̿��~<span lang=EN-US>?(108s)(</span>�D�ئ��~<span
-lang=EN-US>,</span>�]������ⶵ<span lang=EN-US>) (A) </span>�i�H��<span lang=EN-US>
-BIOPI </span>�Ӱ��ֳt��Ų�O�E�_<span lang=EN-US>,</span>��̧ǥN��<span lang=EN-US>B=<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列有關於<span lang=EN-US> Acute
+abdomen pain </span>的敘述<span lang=EN-US>,</span>何者錯誤<span lang=EN-US>?(108s)(</span>題目有誤<span
+lang=EN-US>,</span>因此應選兩項<span lang=EN-US>) (A) </span>可以用<span lang=EN-US>
+BIOPI </span>來做快速的鑑別診斷<span lang=EN-US>,</span>其依序代表<span lang=EN-US>B=<span
 class=SpellE>bleeding,I</span>=ischemia, O=obstruction P=perforation, I=
-Inflammatory (B) </span>�f�H���h���@���ɭ�<span lang=EN-US>,</span>�i�A�ɵ�����h�Ī�<span
-lang=EN-US>,opioid </span>��<span lang=EN-US> NSAID </span>����<span lang=EN-US>
-(C) right decubitus view </span>�`�ΥH�E�_<span lang=EN-US> hollow organ perforation
-(D) </span>�Ҧ����|�֤k�ʬҶ��N�h�����i��ʦC�J�Ҷq����<span lang=EN-US> (E) </span>�M�~���H�ۤ�<span
-lang=EN-US>,</span>�Ѧ~�H��`�X�{<span lang=EN-US> non-specific abdominal pain <br>
+Inflammatory (B) </span>病人腹痛難耐的時候<span lang=EN-US>,</span>可適時給予止痛藥物<span
+lang=EN-US>,opioid </span>較<span lang=EN-US> NSAID </span>為佳<span lang=EN-US>
+(C) right decubitus view </span>常用以診斷<span lang=EN-US> hollow organ perforation
+(D) </span>所有的育齡女性皆須將懷孕的可能性列入考量之中<span lang=EN-US> (E) </span>和年輕人相比<span
+lang=EN-US>,</span>老年人更常出現<span lang=EN-US> non-specific abdominal pain <br>
 <br>
-</span>���סG<span lang=EN-US>C, E <br>
-</span>�ԸѡG<span lang=EN-US>(C) </span>�E�_���ž��x������ϥΥ�����������<span lang=EN-US> X </span>��<span
-lang=EN-US> (left decubitus KUB)</span>�C<span lang=EN-US> (E) </span>�Ѧ~�H�D�S���ʸ��h�����~���H�֡C<span
+</span>答案：<span lang=EN-US>C, E <br>
+</span>詳解：<span lang=EN-US>(C) </span>診斷中空器官穿孔應使用左側躺的腹部<span lang=EN-US> X </span>光<span
+lang=EN-US> (left decubitus KUB)</span>。<span lang=EN-US> (E) </span>老年人非特異性腹痛應較年輕人少。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>25.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>25.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C������<span lang=EN-US> Acute
-Abdomen pain </span>���ԭz��̥��T<span lang=EN-US>?(108) (A) </span>�i�Q��<span
-lang=EN-US> BIOPI </span>�Ӱ��ֳt��Ų�O�E�_<span lang=EN-US>,</span>��̧ǥN��<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列有關於<span lang=EN-US> Acute
+Abdomen pain </span>的敘述何者正確<span lang=EN-US>?(108) (A) </span>可利用<span
+lang=EN-US> BIOPI </span>來做快速的鑑別診斷<span lang=EN-US>,</span>其依序代表<span
 lang=EN-US> B=bleeding, I=Inflammatory, O=obstruction, P=perforation,
-I=ischemia (B) </span>�f�H���h���@��<span lang=EN-US>,</span>�i�A�ɵ�����h�Ī�<span
-lang=EN-US>,NSAID </span>��<span lang=EN-US> Opioid </span>������<span lang=EN-US>,</span>�H�קK�Ī����}���D<span
-lang=EN-US> (C) KUB (Abdomen Plain Film)</span>��<span lang=EN-US> Upright CXR </span>���������Ĵ����Ů�<span
-lang=EN-US>(Free air) (D) upright CXR:</span>�Y�O<span lang=EN-US> PPU </span>�i�b<span
-lang=EN-US> right side sub-phrenic area </span>�ݨ�<span lang=EN-US> free air (E)
-</span>�Ω�E�_<span lang=EN-US> gall bladder stone </span>�]�ܦ����U <span lang=EN-US><br>
+I=ischemia (B) </span>病人腹痛難耐時<span lang=EN-US>,</span>可適時給予止痛藥物<span
+lang=EN-US>,NSAID </span>較<span lang=EN-US> Opioid </span>類為佳<span lang=EN-US>,</span>以避免藥物成癮問題<span
+lang=EN-US> (C) KUB (Abdomen Plain Film)</span>較<span lang=EN-US> Upright CXR </span>易偵測腹腔游離空氣<span
+lang=EN-US>(Free air) (D) upright CXR:</span>若是<span lang=EN-US> PPU </span>可在<span
+lang=EN-US> right side sub-phrenic area </span>看到<span lang=EN-US> free air (E)
+</span>用於診斷<span lang=EN-US> gall bladder stone </span>也很有幫助 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG���Ʃʼ�Ŭ��<span lang=EN-US>(PPU)</span>���f�w�b���߯ݳ�<span lang=EN-US> X </span>��<span
-lang=EN-US> (upright CXR) </span>��<span lang=EN-US> right sub-phrenic area </span>�i�[���<span
-lang=EN-US> free air</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：消化性潰瘍穿孔<span lang=EN-US>(PPU)</span>的病患在直立胸部<span lang=EN-US> X </span>光<span
+lang=EN-US> (upright CXR) </span>的<span lang=EN-US> right sub-phrenic area </span>可觀察到<span
+lang=EN-US> free air</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraph style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:
 auto;mso-para-margin-left:24.0pt;mso-add-space:auto;mso-pagination:widow-orphan;
-mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�Ѧ~�H����ʸ��h�P���k���h����<span
+mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>老年人的急性腹痛與婦女腹痛評估<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>26.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>26.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>80 </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���k��<span lang=EN-US>,</span>�L�h��<span
-lang=EN-US> HTN,DM </span>�f�v<span lang=EN-US>,</span>�o��<span class=GramE>�D�D�W���h</span>��<span
-lang=EN-US>1</span>�p��<span lang=EN-US>,</span>�X�֦�<span lang=EN-US> cold
-sweating, radiation to back,</span>�ӫ�E��<span lang=EN-US> vital sign: Bp
-170/95mmg, HR 80/min, RR 18/min, BT 37.5�J,</span>�U�C�ԭz��̿��~<span lang=EN-US>?(115-21)(114-52)(113-27)
-(A) </span>�����Ӱ�<span lang=EN-US>,</span>�u���B�z�������D<span lang=EN-US> (B) </span>�ݰ��߹q�ϩM��Ŧ�ï��ӱư��ߦٱ��<span
-lang=EN-US> (C) </span>��E�W���i�i��B�ư��O�_<span class=GramE>�����D�ʯ߽F</span>�θ��D�ʯ߭���<span
-lang=EN-US> (D) </span>�f�v�߰ݻݥ[�j�T�{�i���M�ƪn����<span lang=EN-US> (E) </span>����<span
-lang=EN-US> lipase </span>�ư�<span lang=EN-US> acute pancreatitis <br>
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>80 </span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>歲男性<span lang=EN-US>,</span>過去有<span
+lang=EN-US> HTN,DM </span>病史<span lang=EN-US>,</span>這次<span class=GramE>主訴上腹痛</span>約<span
+lang=EN-US>1</span>小時<span lang=EN-US>,</span>合併有<span lang=EN-US> cold
+sweating, radiation to back,</span>來急診的<span lang=EN-US> vital sign: Bp
+170/95mmg, HR 80/min, RR 18/min, BT 37.5℃,</span>下列敘述何者錯誤<span lang=EN-US>?(115-21)(114-52)(113-27)
+(A) </span>血壓太高<span lang=EN-US>,</span>優先處理血壓問題<span lang=EN-US> (B) </span>需做心電圖和心臟酵素來排除心肌梗塞<span
+lang=EN-US> (C) </span>急診超音波可初步排除是否<span class=GramE>有腹主動脈瘤</span>或腹主動脈剝離<span
+lang=EN-US> (D) </span>病史詢問需加強確認進食和排泄情形<span lang=EN-US> (E) </span>檢驗<span
+lang=EN-US> lipase </span>排除<span lang=EN-US> acute pancreatitis <br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG���h�޵o���������D�A���u���B�z���h�����h�f�]�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：腹痛引發的血壓問題，應優先處理腹痛的底層病因。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>27.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>27.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>80 </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���k��<span lang=EN-US>,</span>�L�h��<span
-lang=EN-US>HTN,DM </span>�f�v<span lang=EN-US>,</span>�o��<span class=GramE>�D�D�W���h</span>��<span
-lang=EN-US>1</span>�p��<span lang=EN-US>,</span>�X�֦�<span lang=EN-US> cold
-sweating, radiation to back,</span>�ӫ�E��<span lang=EN-US> vital sign: BP:
-170/95, HR: 80, RR: 18, BT: 37.5,</span>�U�C�ԭz��̿��~<span lang=EN-US>?(111-36) (A) </span>��<span
-class=GramE>�����}�P଻�</span><span lang=EN-US>,</span>�]���P�W���h�L��<span lang=EN-US>
-(B) </span>������<span lang=EN-US> Pregnancy test (C) </span>���T�{�O�_��<span
-lang=EN-US> RLQ tenderness (D) </span>�k��v���k�f�w�������z���ˬd�ɶ����k���@�z�P�����P����<span
-lang=EN-US> (E) </span>��<span lang=EN-US> vital sign </span>�f�w��������i��� <span
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>80 </span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>歲男性<span lang=EN-US>,</span>過去有<span
+lang=EN-US>HTN,DM </span>病史<span lang=EN-US>,</span>這次<span class=GramE>主訴上腹痛</span>約<span
+lang=EN-US>1</span>小時<span lang=EN-US>,</span>合併有<span lang=EN-US> cold
+sweating, radiation to back,</span>來急診的<span lang=EN-US> vital sign: BP:
+170/95, HR: 80, RR: 18, BT: 37.5,</span>下列敘述何者錯誤<span lang=EN-US>?(111-36) (A) </span>不<span
+class=GramE>需驗血糖與酮酸</span><span lang=EN-US>,</span>因為與上腹痛無關<span lang=EN-US>
+(B) </span>仍須做<span lang=EN-US> Pregnancy test (C) </span>須確認是否有<span
+lang=EN-US> RLQ tenderness (D) </span>男醫師為女病患做腹部理學檢查時須有女性護理同仁陪同為佳<span
+lang=EN-US> (E) </span>依<span lang=EN-US> vital sign </span>病患有脫水的可能性 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�}���f<span class=GramE>଻Ħ�</span>�g<span lang=EN-US> (DKA) </span>�O���n<span
-class=GramE>�����~�e�f</span>�Ҥް_�����h��]���@�A�]���]�ݭn<span class=GramE>��</span>��}�M<span
-class=GramE>଻�</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：糖尿病<span class=GramE>酮酸血</span>症<span lang=EN-US> (DKA) </span>是重要<span
+class=GramE>的腹外疾病</span>所引起的腹痛原因之一，因此也需要<span class=GramE>驗</span>血糖和<span
+class=GramE>酮酸</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>28.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>28.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�|�ְ��k��ʸ��h���E�N���<span lang=EN-US>,</span>�����ݪ��T�ӥD�n���D����<span
-lang=EN-US>? (115-22)(114-53)(113-27)(111-37) (A) </span>�O�_���i���h��<span
-lang=EN-US>?</span>��g�X���}�l<span lang=EN-US>?</span>�O�_��<span lang=EN-US> Sexual
-Experience ? (B) </span>�O�_���i���h��<span lang=EN-US>?</span>�̫�@����g���ɶ�<span
-lang=EN-US>?</span>�O�_����<span lang=EN-US> Abortion</span>�L<span lang=EN-US>? (C)
-</span>�O�_���i���h��<span lang=EN-US>?</span>�̫�@����g���ɶ�<span lang=EN-US>?</span>�O�_��<span
-lang=EN-US> Sexual Experience ? (D) </span>�O�_����<span lang=EN-US> Abortion </span>�L<span
-lang=EN-US>?</span>��g�X���}�l<span lang=EN-US>?</span>�O�_��<span lang=EN-US> Sexual
-Experience ? (E) </span>�O�_���i���h��<span lang=EN-US>?</span>�̫�@����g���ɶ�<span
-lang=EN-US>?</span>�O�_���A���ץ���<span lang=EN-US>? <br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>育齡婦女急性腹痛於急診就醫時<span lang=EN-US>,</span>必須問的三個主要問題為何<span
+lang=EN-US>? (115-22)(114-53)(113-27)(111-37) (A) </span>是否有可能懷孕<span
+lang=EN-US>?</span>月經幾歲開始<span lang=EN-US>?</span>是否有<span lang=EN-US> Sexual
+Experience ? (B) </span>是否有可能懷孕<span lang=EN-US>?</span>最後一次月經的時間<span
+lang=EN-US>?</span>是否曾有<span lang=EN-US> Abortion</span>過<span lang=EN-US>? (C)
+</span>是否有可能懷孕<span lang=EN-US>?</span>最後一次月經的時間<span lang=EN-US>?</span>是否有<span
+lang=EN-US> Sexual Experience ? (D) </span>是否曾有<span lang=EN-US> Abortion </span>過<span
+lang=EN-US>?</span>月經幾歲開始<span lang=EN-US>?</span>是否有<span lang=EN-US> Sexual
+Experience ? (E) </span>是否有可能懷孕<span lang=EN-US>?</span>最後一次月經的時間<span
+lang=EN-US>?</span>是否正服用避孕藥<span lang=EN-US>? <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�|�ְ��k���h<span class=GramE>�T</span>�s�ݬO�G�O�_���i���h���B�̫�@����g���ɶ��B�O�_��<span
-lang=EN-US> Sexual Experience</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：育齡婦女腹痛<span class=GramE>三</span>連問是：是否有可能懷孕、最後一次月經的時間、是否有<span
+lang=EN-US> Sexual Experience</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraph style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:
 auto;mso-para-margin-left:24.0pt;mso-add-space:auto;mso-pagination:widow-orphan;
 mso-outline-level:4'><span lang=EN-US style='mso-bidi-font-size:12.0pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
 0pt;mso-bidi-language:TH'>GI bleeding<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>29.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>29.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̫D<span lang=EN-US> GI
-bleeding </span>���f�H<span lang=EN-US>,</span>�w�ᤣ�}�]�l<span lang=EN-US>?(113-28)
-(A) HCT&lt;30% (B) </span>�@�}�l�߸�<span lang=EN-US>&gt; 100 bpm (C)</span>�~�ֶW�L<span
-lang=EN-US>60</span>��<span lang=EN-US> (D) </span>�f�R�A��<span lang=EN-US> (E) </span>��<span
-lang=EN-US> liver cirrhosis </span>��<span lang=EN-US> history <br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者非<span lang=EN-US> GI
+bleeding </span>的病人<span lang=EN-US>,</span>預後不良因子<span lang=EN-US>?(113-28)
+(A) HCT&lt;30% (B) </span>一開始心跳<span lang=EN-US>&gt; 100 bpm (C)</span>年齡超過<span
+lang=EN-US>60</span>歲<span lang=EN-US> (D) </span>口吐鮮血<span lang=EN-US> (E) </span>有<span
+lang=EN-US> liver cirrhosis </span>的<span lang=EN-US> history <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�ﶵ<span lang=EN-US> (A), (B), (C), (E) </span>�Ҭ��w�ᤣ�}�]�l�A�f�R�A�夣�O�w�ᤣ�}�]�l�C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：選項<span lang=EN-US> (A), (B), (C), (E) </span>皆為預後不良因子，口吐鮮血不是預後不良因子。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>30.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>30.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̫D<span lang=EN-US> GI
-bleeding </span>���f�H<span lang=EN-US>,</span>�w�ᤣ�}�]�l<span lang=EN-US>? (111-38)
-(A) </span>�����<span lang=EN-US>&lt;10g/dL (B) </span>�@�}�l��<span lang=EN-US>
-SBP&lt;100mmHg (C) </span>�~�ֶW�L<span lang=EN-US>60</span>��<span lang=EN-US> (D) </span>�f�R�A��<span
-lang=EN-US> (E) </span>�x�w�Ưf�v <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者非<span lang=EN-US> GI
+bleeding </span>的病人<span lang=EN-US>,</span>預後不良因子<span lang=EN-US>? (111-38)
+(A) </span>血紅素<span lang=EN-US>&lt;10g/dL (B) </span>一開始的<span lang=EN-US>
+SBP&lt;100mmHg (C) </span>年齡超過<span lang=EN-US>60</span>歲<span lang=EN-US> (D) </span>口吐鮮血<span
+lang=EN-US> (E) </span>肝硬化病史 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�w�ᤣ�}�]�l�q�`<span class=GramE>�ݦ��e</span><span lang=EN-US> Hct&lt;30%</span>�A�ӫD������q�C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：預後不良因子通常<span class=GramE>看血比容</span><span lang=EN-US> Hct&lt;30%</span>，而非血紅素量。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>31.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>31.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>65 </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���k��<span lang=EN-US>,</span>����Ŧ�f�B�������f�v�Ӫ����A��<span
-lang=EN-US> Aspirin,</span>���Ѧ��W��M�ѼƦ�<span lang=EN-US> Tarry stool,</span>�����L�O�_�N���Өӫ�E�N��<span
-lang=EN-US>,vital sign: BP 80/40(mmHg); HR 85/min; RR 25/min,</span>�f�H����Jļ<span
-lang=EN-US>,</span>�i�J��E�Ϯ���<span class=GramE>��</span>�_�f�R�A��C�Y�A�O���Z��v<span
-lang=EN-US>,</span>�U�C���سB�z�覡�O���~��<span lang=EN-US>?(115-23, 114-54, 113-29,
-111-39) (A) </span>�Y�f�H����f�R�A��<span lang=EN-US>,</span>���u���O�@�I�l�D<span lang=EN-US>
-(B) </span>���ܤ֥����j��<span lang=EN-US> IV </span>�޸�<span lang=EN-US> (C) </span>�f�H�B��<span
-lang=EN-US> Stage II blood loss,</span>�i�ϥ�<span lang=EN-US> NS </span>��G<span
-lang=EN-US> (D) </span>���������������G�ˬd���i�X�ӧY�i�M�w���<span lang=EN-US> (E) </span>�������G��X�ӧY�ݵ����j���q<span
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>65 </span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>歲男性<span lang=EN-US>,</span>有心臟病、高血壓病史而長期服用<span
+lang=EN-US> Aspirin,</span>今天早上突然解數次<span lang=EN-US> Tarry stool,</span>全身無力冒冷汗而來急診就醫<span
+lang=EN-US>,vital sign: BP 80/40(mmHg); HR 85/min; RR 25/min,</span>病人略顯焦躁<span
+lang=EN-US>,</span>進入急診區時還<span class=GramE>不</span>斷口吐鮮血。若你是當班醫師<span
+lang=EN-US>,</span>下列哪種處理方式是錯誤的<span lang=EN-US>?(115-23, 114-54, 113-29,
+111-39) (A) </span>若病人持續口吐鮮血<span lang=EN-US>,</span>應優先保護呼吸道<span lang=EN-US>
+(B) </span>應至少打兩支大號<span lang=EN-US> IV </span>管路<span lang=EN-US> (C) </span>病人處於<span
+lang=EN-US> Stage II blood loss,</span>可使用<span lang=EN-US> NS </span>輸液<span
+lang=EN-US> (D) </span>不須等血紅素等血液檢查報告出來即可決定輸血<span lang=EN-US> (E) </span>不須等胃鏡出來即需給予大劑量<span
 lang=EN-US> PPI <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�f�H�������C<span lang=EN-US> (80/40 mmHg)</span>�A�w�B��<span lang=EN-US>
-Stage III </span>�X��ʥ�J�A<span lang=EN-US>Stage III </span>�ݭn���W�ɥR�Ū���G�M��G�C<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：病人血壓極低<span lang=EN-US> (80/40 mmHg)</span>，已處於<span lang=EN-US>
+Stage III </span>出血性休克，<span lang=EN-US>Stage III </span>需要馬上補充溫的輸液和血液。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>32.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>32.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>65 </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���k��<span lang=EN-US>,</span>��Ŧ�f�v�Ӫ����A��<span
-lang=EN-US> Aspirin,</span>���Ѧ��W��M�ѼƦ�<span lang=EN-US> Tarry stool,</span>�����L�O�_�N���Ӧܫ�E�N��<span
-lang=EN-US>,Vital sign: BP 123/100 mmHg, HR 105/min,</span>�I�l����<span
-lang=EN-US>20</span>��<span lang=EN-US>/min,</span>�f�H����Jļ<span lang=EN-US>,</span>�Q���J��ϰϮ�<span
-lang=EN-US>,</span>�٥X�{�����a�@�ئ�æR��<span lang=EN-US>,</span>�аݭY�z�O���Z����v<span
-lang=EN-US>,</span>�U�C�B�m�覡��̬O���~��<span lang=EN-US>? (A) </span>�Y�f�H<span
-class=GramE>�@���f�_�A��</span><span lang=EN-US>,</span>�ݥ��O�@�I�l�D�C<span lang=EN-US> (B)
-</span>�f�H�ثe�O<span lang=EN-US> Stage II </span>��<span lang=EN-US>blood loss,</span>�i�H���ϥ�<span
-lang=EN-US> NS </span>��G�C<span lang=EN-US> (C)</span>�����ܤ֥��W����j����<span
-lang=EN-US>IV </span>�޸�<span lang=EN-US> (D) EKG </span>�O�����w�ƪ��ˬd��<span
-class=GramE>�@</span><span lang=EN-US> (E) </span>�ݦҼ{�w�ƭG������ <span lang=EN-US><br>
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>65 </span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>歲男性<span lang=EN-US>,</span>心臟病史而長期服用<span
+lang=EN-US> Aspirin,</span>今天早上突然解數次<span lang=EN-US> Tarry stool,</span>全身無力冒冷汗而至急診就醫<span
+lang=EN-US>,Vital sign: BP 123/100 mmHg, HR 105/min,</span>呼吸次數<span
+lang=EN-US>20</span>次<span lang=EN-US>/min,</span>病人略顯焦躁<span lang=EN-US>,</span>被推入急救區時<span
+lang=EN-US>,</span>還出現不停地咖啡色嘔吐物<span lang=EN-US>,</span>請問若您是當班的醫師<span
+lang=EN-US>,</span>下列處置方式何者是錯誤的<span lang=EN-US>? (A) </span>若病人<span
+class=GramE>一直口冒鮮血</span><span lang=EN-US>,</span>需先保護呼吸道。<span lang=EN-US> (B)
+</span>病人目前是<span lang=EN-US> Stage II </span>的<span lang=EN-US>blood loss,</span>可以先使用<span
+lang=EN-US> NS </span>輸液。<span lang=EN-US> (C)</span>必須至少打上兩條大號的<span
+lang=EN-US>IV </span>管路<span lang=EN-US> (D) EKG </span>是必須安排的檢查之<span
+class=GramE>一</span><span lang=EN-US> (E) </span>需考慮安排胃鏡緊急止血 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG�@�ئ�æR�����ܥX�夣�h�A���ݰ��W���G������C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：咖啡色嘔吐物表示出血不多，不需馬上做胃鏡緊急止血。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>33.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>33.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>65 </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���k��<span lang=EN-US>,</span>��Ŧ�f�f�v�Ӫ����A��<span
-lang=EN-US> Aspirin,</span>������M�ѼƦ�<span lang=EN-US> Tarry stool,</span>�����L�O�_�N���Ӧܫ�E�N��<span
-lang=EN-US>,Vital sign: BP 123/100 <span class=SpellE>mmHg,HR</span> 105/min,</span>�I�l����<span
-lang=EN-US>20</span>��<span lang=EN-US>/min,</span>�f�H����Jļ<span lang=EN-US>,</span>�Q���J��ϰϮ�<span
-lang=EN-US>,</span>�٥X�{�����a�@�ئ�æR��<span lang=EN-US>,</span>�аݭY�z�O���Z����v<span
-lang=EN-US>,</span>�U�C�B�z�覡��̬O���~��<span lang=EN-US>? (A) </span>�Y�f�H���_���æR<span
-lang=EN-US>,</span>�ݥ��O�@�I�l�D<span lang=EN-US> (B) </span>�f�H�ثe�O<span lang=EN-US>
-Stage II </span>���X��ʥ�J<span lang=EN-US>,</span>�i�H���ϥ�<span lang=EN-US> NS </span>��G<span
-lang=EN-US> (C) </span>�f�H�w�b<span lang=EN-US> Stage III </span>���X��ʥ�J<span
-lang=EN-US>,</span>�ݨϥΦ�G��G<span lang=EN-US> (D) EKG </span>�O�����w�ƪ��ˬd��<span
-class=GramE>�@</span><span lang=EN-US>,</span>�H�ư�<span lang=EN-US> silent
-myocardial infarction (E)</span>�i�H�b�S���G�誺�E�_�U����ϥ�<span lang=EN-US>PPI </span>��U���
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>65 </span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>歲男性<span lang=EN-US>,</span>心臟病病史而長期服用<span
+lang=EN-US> Aspirin,</span>今早突然解數次<span lang=EN-US> Tarry stool,</span>全身無力冒冷汗而至急診就醫<span
+lang=EN-US>,Vital sign: BP 123/100 <span class=SpellE>mmHg,HR</span> 105/min,</span>呼吸次數<span
+lang=EN-US>20</span>次<span lang=EN-US>/min,</span>病人略顯焦躁<span lang=EN-US>,</span>被推入急救區時<span
+lang=EN-US>,</span>還出現不停地咖啡色嘔吐物<span lang=EN-US>,</span>請問若您是當班的醫師<span
+lang=EN-US>,</span>下列處理方式何者是錯誤的<span lang=EN-US>? (A) </span>若病人不斷的嘔吐<span
+lang=EN-US>,</span>需先保護呼吸道<span lang=EN-US> (B) </span>病人目前是<span lang=EN-US>
+Stage II </span>的出血性休克<span lang=EN-US>,</span>可以先使用<span lang=EN-US> NS </span>輸液<span
+lang=EN-US> (C) </span>病人已在<span lang=EN-US> Stage III </span>的出血性休克<span
+lang=EN-US>,</span>需使用血液輸液<span lang=EN-US> (D) EKG </span>是必須安排的檢查之<span
+class=GramE>一</span><span lang=EN-US>,</span>以排除<span lang=EN-US> silent
+myocardial infarction (E)</span>可以在沒有胃鏡的診斷下先行使用<span lang=EN-US>PPI </span>協助止血
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�f�H���������C���߸��[��<span lang=EN-US> (HR 105/min)</span>�A�ݩ�<span lang=EN-US>
-Stage II </span>�X��ʥ�J�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：病人血壓未降低但心跳加快<span lang=EN-US> (HR 105/min)</span>，屬於<span lang=EN-US>
+Stage II </span>出血性休克。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraph style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:
 auto;mso-para-margin-left:24.0pt;mso-add-space:auto;mso-pagination:widow-orphan;
-mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�z����P��������<span
+mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>腸阻塞與急性闌尾炎<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>34.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>34.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����z���몺�E�_�P�B�m<span lang=EN-US>,</span>�U�C��̱ԭz�̬��A��<span
-lang=EN-US>? (115-24, 114-55) (A) </span>�����Y�L�}�M�v<span lang=EN-US>,</span>�h�i�H�ư��z����<span
-lang=EN-US> (B) </span>�f�H<span class=GramE>�D�D������</span>���ѫK<span lang=EN-US>,</span>�h�i�H�ư��z����<span
-lang=EN-US> (C) </span>�j�z���붷�N<span lang=EN-US> colon cancer </span>�C�E�_<span
-lang=EN-US> (D) KUB </span>�Ω�E�_�z����i�H���̦n���E�_�v<span lang=EN-US> (E) </span>��B�B�m<span
-class=GramE>�����</span>�ެy�B�T���P�ɥR�R�߿�G <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於腸阻塞的診斷與處置<span lang=EN-US>,</span>下列何者敘述最為適當<span
+lang=EN-US>? (115-24, 114-55) (A) </span>腹部若無開刀史<span lang=EN-US>,</span>則可以排除腸阻塞<span
+lang=EN-US> (B) </span>病人<span class=GramE>主訴仍持續</span>有解便<span lang=EN-US>,</span>則可以排除腸阻塞<span
+lang=EN-US> (C) </span>大腸阻塞須將<span lang=EN-US> colon cancer </span>列診斷<span
+lang=EN-US> (D) KUB </span>用於診斷腸阻塞可以有最好的診斷率<span lang=EN-US> (E) </span>初步處置<span
+class=GramE>為鼻管</span>引流、禁食與補充靜脈輸液 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�j�z����̱`����]���c�ʸ~�F<span lang=EN-US> (colon cancer)</span>�C<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：大腸阻塞最常見原因為惡性腫瘤<span lang=EN-US> (colon cancer)</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>35.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>35.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>35 </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���k��<span lang=EN-US>,</span>�D�D�۬Q�߶}�l�W�����A<span
-lang=EN-US>,</span>�����X�{�k�U��<span class=GramE>�k�h<span lang=EN-US>,</span></span>�L<span
-lang=EN-US> nausea/vomiting,</span>�ӫ�E�˶����<span lang=EN-US> 38.5�J,</span>Ĳ�E�ɦ����㪺�k�U�����h���L�ϼu�h<span
-lang=EN-US>,</span>����ˬd<span lang=EN-US> WBC=18000/<span class=SpellE>cumm</span>,
-Neutrophils=82%</span>�C�U�C�ԭz��̿��~<span lang=EN-US>? (A) </span>�Y��<span
-lang=EN-US> Alvarado score </span>�ӵ���<span lang=EN-US>,</span>����<span
-lang=EN-US>8</span>��<span lang=EN-US> (B) </span>�Y��<span lang=EN-US> Alvarado
-score </span>�ӵ���<span lang=EN-US>,</span>�|���b<span lang=EN-US> probable </span>��<span
-lang=EN-US> Acute appendicitis (C) </span>���߰ݬO�_�i���h���M�̫�@����g���ɶ�<span lang=EN-US>
-(D) </span>�L�k�ư����ֵĵo��<span lang=EN-US>(PID) (E) CT </span>�O�E�_<span lang=EN-US>
-Acute appendicitis </span>�̨�ӷP�ת��v���u�� <span lang=EN-US><br>
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>35 </span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>歲女性<span lang=EN-US>,</span>主訴自昨晚開始上腹不適<span
+lang=EN-US>,</span>今早出現右下腹<span class=GramE>疼痛<span lang=EN-US>,</span></span>無<span
+lang=EN-US> nausea/vomiting,</span>來急診檢傷體溫<span lang=EN-US> 38.5℃,</span>觸診時有明顯的右下腹壓痛但無反彈痛<span
+lang=EN-US>,</span>抽血檢查<span lang=EN-US> WBC=18000/<span class=SpellE>cumm</span>,
+Neutrophils=82%</span>。下列敘述何者錯誤<span lang=EN-US>? (A) </span>若依<span
+lang=EN-US> Alvarado score </span>來評估<span lang=EN-US>,</span>約為<span
+lang=EN-US>8</span>分<span lang=EN-US> (B) </span>若依<span lang=EN-US> Alvarado
+score </span>來評估<span lang=EN-US>,</span>會落在<span lang=EN-US> probable </span>為<span
+lang=EN-US> Acute appendicitis (C) </span>須詢問是否可能懷孕和最後一次月經的時間<span lang=EN-US>
+(D) </span>無法排除骨盆腔發炎<span lang=EN-US>(PID) (E) CT </span>是診斷<span lang=EN-US>
+Acute appendicitis </span>最具敏感度的影像工具 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�ھکҭz�g���A<span lang=EN-US>Alvarado score </span>����<span lang=EN-US> 7 </span>���C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：根據所述症狀，<span lang=EN-US>Alvarado score </span>約為<span lang=EN-US> 7 </span>分。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>36.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>36.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>38 </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���k��<span lang=EN-US>,</span>�D�D�۬Q�߶}�l�W�����A<span
-class=GramE>��</span><span lang=EN-US> nausea/vomiting,</span>�����X�{�k�U���k�h�P��������<span
-lang=EN-US>,</span>�ӫ�E�˶����<span lang=EN-US> 36.5�J,</span>Ĳ�E�ɦ����㪺�k�U�����h���L�ϼu�h<span
-lang=EN-US>,</span>����ˬd<span lang=EN-US> WBC=15000/<span class=SpellE>cumm</span>,
-Neutrophils=82%</span>�C�̫�@����g���ɶ���<span lang=EN-US> 2017/08/26 </span>�B���G�˴�<span
-lang=EN-US> <span class=SpellE>hCG</span> </span>�����ʤ���<span lang=EN-US>(</span>����<span
-lang=EN-US>2017/09/26 </span>��<span class=GramE>�ݶE��</span><span lang=EN-US>),</span>�U�C�ԭz��̿��~<span
-lang=EN-US>? (A) </span>�ϥζW���i�ˬd<span lang=EN-US>,</span>�Y�l�c���L�X�{�n�F<span
-lang=EN-US>,</span>�h�i�H�Q�ιq���_�h�i�@�B�T�E�O�_��<span lang=EN-US> Acute appendicitis (B)</span>�ثe�j���h��<span
-lang=EN-US>4~5</span><span class=GramE>�g</span><span lang=EN-US> (C) </span>�Y��<span
-lang=EN-US> Alvarado score </span>�ӵ���<span lang=EN-US>,</span>����<span
-lang=EN-US>8</span>��<span lang=EN-US>,</span>�|���b<span lang=EN-US> probable </span>��<span
-lang=EN-US> Acute appendicitis (D) </span>��ĳ�ϥζW���i�ӶE�_�O�_��<span lang=EN-US> Acute
-appendicitis (E) </span>��ĳ�ϥζW���i�ˬd�l�c�P�Z�_�O�_���f�_ <span lang=EN-US><br>
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>38 </span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>歲女性<span lang=EN-US>,</span>主訴自昨晚開始上腹不適<span
+class=GramE>併</span><span lang=EN-US> nausea/vomiting,</span>今早出現右下腹疼痛與食慾不佳<span
+lang=EN-US>,</span>來急診檢傷體溫<span lang=EN-US> 36.5℃,</span>觸診時有明顯的右下腹壓痛但無反彈痛<span
+lang=EN-US>,</span>抽血檢查<span lang=EN-US> WBC=15000/<span class=SpellE>cumm</span>,
+Neutrophils=82%</span>。最後一次月經的時間為<span lang=EN-US> 2017/08/26 </span>且尿液檢測<span
+lang=EN-US> <span class=SpellE>hCG</span> </span>為陽性反應<span lang=EN-US>(</span>今天<span
+lang=EN-US>2017/09/26 </span>為<span class=GramE>看診日</span><span lang=EN-US>),</span>下列敘述何者錯誤<span
+lang=EN-US>? (A) </span>使用超音波檢查<span lang=EN-US>,</span>若子宮內無出現囊胚<span
+lang=EN-US>,</span>則可以利用電腦斷層進一步確診是否為<span lang=EN-US> Acute appendicitis (B)</span>目前大約懷孕<span
+lang=EN-US>4~5</span><span class=GramE>週</span><span lang=EN-US> (C) </span>若依<span
+lang=EN-US> Alvarado score </span>來評估<span lang=EN-US>,</span>約為<span
+lang=EN-US>8</span>分<span lang=EN-US>,</span>會落在<span lang=EN-US> probable </span>為<span
+lang=EN-US> Acute appendicitis (D) </span>建議使用超音波來診斷是否為<span lang=EN-US> Acute
+appendicitis (E) </span>建議使用超音波檢查子宮與卵巢是否有病灶 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�Ҷq�f�H�h���A���קK�ϥιq���_�h<span lang=EN-US> (CT)</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：考量病人懷孕，應避免使用電腦斷層<span lang=EN-US> (CT)</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>37.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>37.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>35</span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���k��<span lang=EN-US>,</span>�D�D�۬Q�߶}�l�W�����A<span
-lang=EN-US>,</span>�����X�{�k�U���k�h<span class=GramE>��</span>�`���⳱�D���c��<span lang=EN-US>,</span>�L<span
-lang=EN-US> nausea/vomiting,</span>�]�L<span lang=EN-US> anorexia </span>����<span
-lang=EN-US>,</span>�������<span lang=EN-US> 36.5�J,</span>Ĳ�E�ɦ����㪺�k�U�����h���L�ϼu�h<span
-lang=EN-US>,</span>���ɦ��W�h�A���ץ���<span lang=EN-US>,</span>����ˬd<span lang=EN-US>
-WBC=15000/<span class=SpellE>cumm</span> Neutrophils=82%,</span>�U�C�ԭz��̿��~<span
-lang=EN-US>? (A) </span>���߰ݳ̫�@����g���ɶ�<span lang=EN-US> (B)</span>�ݰ����G���h������<span
-lang=EN-US> (C) </span>�Y��<span lang=EN-US> Alvarado score </span>�ӵ���<span
-lang=EN-US>,</span>����<span lang=EN-US>6</span>��<span lang=EN-US> (D) </span>��<span
-lang=EN-US> Alvarado score </span>�ӵ���<span lang=EN-US>,</span>�|���b<span
-lang=EN-US> probable,</span>��<span lang=EN-US>acute appendicitis (E)</span>�i�H�ϥζW���i�ˬd�l�c�P�Z�_�O�_���f�_
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>35</span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>歲女性<span lang=EN-US>,</span>主訴自昨晚開始上腹不適<span
+lang=EN-US>,</span>今早出現右下腹疼痛<span class=GramE>併</span>深紅色陰道分泌物<span lang=EN-US>,</span>無<span
+lang=EN-US> nausea/vomiting,</span>也無<span lang=EN-US> anorexia </span>情形<span
+lang=EN-US>,</span>今早體溫<span lang=EN-US> 36.5℃,</span>觸診時有明顯的右下腹壓痛但無反彈痛<span
+lang=EN-US>,</span>平時有規則服用避孕藥<span lang=EN-US>,</span>抽血檢查<span lang=EN-US>
+WBC=15000/<span class=SpellE>cumm</span> Neutrophils=82%,</span>下列敘述何者錯誤<span
+lang=EN-US>? (A) </span>須詢問最後一次月經的時間<span lang=EN-US> (B)</span>需做尿液的懷孕測驗<span
+lang=EN-US> (C) </span>若依<span lang=EN-US> Alvarado score </span>來評估<span
+lang=EN-US>,</span>約為<span lang=EN-US>6</span>分<span lang=EN-US> (D) </span>依<span
+lang=EN-US> Alvarado score </span>來評估<span lang=EN-US>,</span>會落在<span
+lang=EN-US> probable,</span>為<span lang=EN-US>acute appendicitis (E)</span>可以使用超音波檢查子宮與卵巢是否有病灶
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span lang=EN-US>Alvarado score </span>��<span lang=EN-US> 6 </span>���A�ݩ�<span
-lang=EN-US> possible</span>�A�ӫD<span lang=EN-US> probable</span>�C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span lang=EN-US>Alvarado score </span>為<span lang=EN-US> 6 </span>分，屬於<span
+lang=EN-US> possible</span>，而非<span lang=EN-US> probable</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>38.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>38.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>35</span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���k�ʥD�D�۬Q�߶}�l�W�����A<span lang=EN-US>,</span>���Ѧ��W�X�{�k�U��<span
-class=GramE>�k�h<span lang=EN-US>,</span></span>�L<span lang=EN-US> nausea,
-vomiting </span>�]�L<span lang=EN-US> anorexia </span>����<span lang=EN-US>,</span>�������<span
-lang=EN-US> 38.5�J </span>Ĳ�E�ɦ����㪺�k�U�����h���L�ϼu�h<span lang=EN-US>,</span>����ˬd<span
-lang=EN-US> WBC 18000/<span class=SpellE>cumm</span>, neutrophils 82%,</span>�U�C�ԭz��̿��~<span
-lang=EN-US>? (114-50) (A) </span>�Y��<span lang=EN-US> Alvarado score </span>�ӵ�������<span
-lang=EN-US>7</span>��<span lang=EN-US> (B) </span>��<span lang=EN-US> Alvarado
-score </span>�ӵ���<span lang=EN-US>,</span>�|���b<span lang=EN-US> Possible </span>��<span
-lang=EN-US> Acute appendicitis (C) </span>���߰ݬO�_�i���h���P�̫�@����g���ɶ�<span lang=EN-US>
-(D) </span>���ֵĵo��<span lang=EN-US>(PID),</span>�L�k�ư�<span lang=EN-US> (E) </span>�q���_�h���<span
-lang=EN-US> Acute appendicitis </span>��̰����E�_�v <span lang=EN-US><br>
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>35</span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>歲女性主訴自昨晚開始上腹不適<span lang=EN-US>,</span>今天早上出現右下腹<span
+class=GramE>疼痛<span lang=EN-US>,</span></span>無<span lang=EN-US> nausea,
+vomiting </span>也無<span lang=EN-US> anorexia </span>情形<span lang=EN-US>,</span>今早體溫<span
+lang=EN-US> 38.5℃ </span>觸診時有明顯的右下腹壓痛但無反彈痛<span lang=EN-US>,</span>抽血檢查<span
+lang=EN-US> WBC 18000/<span class=SpellE>cumm</span>, neutrophils 82%,</span>下列敘述何者錯誤<span
+lang=EN-US>? (114-50) (A) </span>若依<span lang=EN-US> Alvarado score </span>來評估約為<span
+lang=EN-US>7</span>分<span lang=EN-US> (B) </span>依<span lang=EN-US> Alvarado
+score </span>來評估<span lang=EN-US>,</span>會落在<span lang=EN-US> Possible </span>為<span
+lang=EN-US> Acute appendicitis (C) </span>須詢問是否可能懷孕與最後一次月經的時間<span lang=EN-US>
+(D) </span>骨盆腔發炎<span lang=EN-US>(PID),</span>無法排除<span lang=EN-US> (E) </span>電腦斷層對於<span
+lang=EN-US> Acute appendicitis </span>具最高的診斷率 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span lang=EN-US>Alvarado score </span>��<span lang=EN-US> 7 </span>���A�����b<span
-lang=EN-US> probable</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span lang=EN-US>Alvarado score </span>為<span lang=EN-US> 7 </span>分，應落在<span
+lang=EN-US> probable</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraph style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:
 auto;mso-para-margin-left:24.0pt;mso-add-space:auto;mso-pagination:widow-orphan;
-mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��X�D<span
+mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>綜合題<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>39.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>39.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C����������E��̿��~<span lang=EN-US>?(110,109)
-(A) atrial <span class=SpellE>fribrillation</span> </span>�O<span lang=EN-US>
-ischemia bowel disease </span>��<span lang=EN-US> risk factor (B) Ischemia bowel
-disease </span>�|�X�{<span lang=EN-US> poorly localized abdominal pain (C) large
-bowel obstruction </span>�̱`������]�O<span lang=EN-US> carcinoma (D) </span>�f�w�u�n�۶D���ѫK�N���i��O<span
-lang=EN-US> intestinal obstruction (E) adynamic ileus </span>�u�ݭn�T���M<span
-lang=EN-US> IV Fluid support </span>�Y���� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列有關腹部急診何者錯誤<span lang=EN-US>?(110,109)
+(A) atrial <span class=SpellE>fribrillation</span> </span>是<span lang=EN-US>
+ischemia bowel disease </span>的<span lang=EN-US> risk factor (B) Ischemia bowel
+disease </span>會出現<span lang=EN-US> poorly localized abdominal pain (C) large
+bowel obstruction </span>最常見的原因是<span lang=EN-US> carcinoma (D) </span>病患只要自訴有解便就仍可能是<span
+lang=EN-US> intestinal obstruction (E) adynamic ileus </span>只需要禁食和<span
+lang=EN-US> IV Fluid support </span>即足夠 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG<span lang=EN-US>Adynamic ileus (</span>�z�·�<span lang=EN-US>) </span>�q�`�O���o���{<span
-lang=EN-US>,</span>�ݭn�M����b�f�]�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：<span lang=EN-US>Adynamic ileus (</span>腸麻痺<span lang=EN-US>) </span>通常是次發表現<span
+lang=EN-US>,</span>需要尋找其潛在病因。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpFirst style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:3'><span style='font-size:13.5pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�ӷ�<span class=GramE>�T</span>�G<span lang=EN-US>0826-</span>��E<span
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>來源<span class=GramE>三</span>：<span lang=EN-US>0826-</span>急診<span
 lang=EN-US>-M32.pdf<o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpLast style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:4'><span style='mso-bidi-font-size:
-12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�Ѧ�g�����P�B�m<span lang=EN-US><o:p></o:p></span></span></p>
+12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>敗血症評估與處置<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>40.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>40.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�H�U����Ѧ�g�u�㪺�y�z��̥��T<span
-lang=EN-US>? (A) <span class=SpellE>qSOFA</span> </span>�O�ثe���{�̨γ�@�Ѧ�g�z�ˤu��<span
-lang=EN-US> (B) NEWS </span>�P<span lang=EN-US> MEWS </span>�����<span lang=EN-US>
-<span class=SpellE>qSOFA</span> </span>�n<span lang=EN-US> (C) <span
-class=SpellE>qSOFA</span> </span>���ƼW�[<span lang=EN-US>&gt;=2</span>���i�H�N�����x�\���ê<span
-lang=EN-US> (D) SIRS </span>�b�Ѧ�g�����E�_�ӷP�פ�<span lang=EN-US> SOFA </span>�n<span
-lang=EN-US> (E) Lactase </span>�ɰ��i�H�������N<span lang=EN-US>SOFA </span>�@���E�_���̾� <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>以下關於敗血症工具的描述何者正確<span
+lang=EN-US>? (A) <span class=SpellE>qSOFA</span> </span>是目前公認最佳單一敗血症篩檢工具<span
+lang=EN-US> (B) NEWS </span>與<span lang=EN-US> MEWS </span>明顯比<span lang=EN-US>
+<span class=SpellE>qSOFA</span> </span>好<span lang=EN-US> (C) <span
+class=SpellE>qSOFA</span> </span>分數增加<span lang=EN-US>&gt;=2</span>分可以代表器官功能障礙<span
+lang=EN-US> (D) SIRS </span>在敗血症中的診斷敏感度比<span lang=EN-US> SOFA </span>好<span
+lang=EN-US> (E) Lactase </span>升高可以完全取代<span lang=EN-US>SOFA </span>作為診斷的依據 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span class=SpellE><span lang=EN-US>qSOFA</span></span><span
-lang=EN-US> </span>���ƼW�[<span lang=EN-US>&gt;=2</span>���i�H�N�����x�\���ê�C<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span class=SpellE><span lang=EN-US>qSOFA</span></span><span
+lang=EN-US> </span>分數增加<span lang=EN-US>&gt;=2</span>分可以代表器官功能障礙。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>41.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>41.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����ŻĦb�Ѧ�g�������ΤU�C��̥��T<span
-lang=EN-US>? (A) </span>��ĳ���ƴ��q<span lang=EN-US>,</span>�ӥB�Ͷոܨӫ���<span
-lang=EN-US> resuscitation (B) </span>�u�n�q�@���N�n<span lang=EN-US>,</span><span
-class=GramE>�᭱�A���N�q</span>���j<span lang=EN-US> (C) </span>�ŻĤɰ���w��S���Y<span
-lang=EN-US> (D) </span>�Żĥ��`�N�i�H�ư���´<span class=GramE>�w��y</span><span lang=EN-US>
-(E) </span>�Żĥu�����x�\��<span lang=EN-US>,</span>�P<span lang=EN-US> perfusion </span>�����S���Y
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於乳酸在敗血症中的應用下列何者正確<span
+lang=EN-US>? (A) </span>建議重複測量<span lang=EN-US>,</span>而且趨勢話來指導<span
+lang=EN-US> resuscitation (B) </span>只要量一次就好<span lang=EN-US>,</span><span
+class=GramE>後面再測意義</span>不大<span lang=EN-US> (C) </span>乳酸升高跟預後沒關係<span
+lang=EN-US> (D) </span>乳酸正常就可以排除組織<span class=GramE>滴灌流</span><span lang=EN-US>
+(E) </span>乳酸只反應肝功能<span lang=EN-US>,</span>與<span lang=EN-US> perfusion </span>完全沒關係
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG��ĳ���ƴ��q�ŻġA�åH�Ͷըӫ���<span lang=EN-US> resuscitation</span>�C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：建議重複測量乳酸，並以趨勢來指導<span lang=EN-US> resuscitation</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>42.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>42.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C�����G�����<span lang=EN-US>,</span>��̥��T<span
-lang=EN-US>? (A) </span>��ĳ�H���ū����鷻�G�@���j�h�ƱѦ�g����_�d������<span lang=EN-US> (B) </span>��ĳ�u���ϥ�<span
-lang=EN-US> Normal saline (C) </span>�����O�ҹ�i�H���C���`�v�����ｦ��<span lang=EN-US> (D) </span>�ճJ�������קK��<span
-lang=EN-US> Crystalloid </span>�@��<span lang=EN-US> (E) Lactate ringer </span>����Φb����ŻĨ������f�H
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列關於輸液的選擇<span lang=EN-US>,</span>何者正確<span
+lang=EN-US>? (A) </span>建議以平衡型晶體溶液作為大多數敗血症初期復甦的首選<span lang=EN-US> (B) </span>建議優先使用<span
+lang=EN-US> Normal saline (C) </span>澱粉是證實可以降低死亡率的首選膠體<span lang=EN-US> (D) </span>白蛋白應該避免跟<span
+lang=EN-US> Crystalloid </span>共用<span lang=EN-US> (E) Lactate ringer </span>不能用在任何乳酸身高的病人
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG��ĳ�ϥΥ��ū����鷻�G�@���j�h�ƱѦ�g����_�d������C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：建議使用平衡型晶體溶液作為大多數敗血症初期復甦的首選。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>43.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>43.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����ճJ�ըϥ�<span class=GramE>�U����</span>�̥��T��<span
-lang=EN-US>? (A) </span>���ݭn�j�q���鷻�G���ɭԧڭ̥i�H�Ҽ{�X�֥ճJ��<span lang=EN-US> (B) </span>�ճJ�զb�Ѧ�g�O�T��<span
-lang=EN-US> (C) </span>�ճJ�����Ө��N<span lang=EN-US> Crystalloid </span>�����Ĥ@�u<span
-lang=EN-US> (D) </span>�ճJ�եu���b<span lang=EN-US>ARDS </span>���ɭԤ~�i�H�� <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於白蛋白使用<span class=GramE>下面何</span>者正確喔<span
+lang=EN-US>? (A) </span>當需要大量晶體溶液的時候我們可以考慮合併白蛋白<span lang=EN-US> (B) </span>白蛋白在敗血症是禁忌<span
+lang=EN-US> (C) </span>白蛋白應該取代<span lang=EN-US> Crystalloid </span>成為第一線<span
+lang=EN-US> (D) </span>白蛋白只有在<span lang=EN-US>ARDS </span>的時候才可以用 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG���ݭn�j�q���鷻�G�ɡA�i�H�Ҽ{�X�֥ճJ�ըϥΡC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：當需要大量晶體溶液時，可以考慮合併白蛋白使用。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>44.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>44.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>í�w���Ѧ�g���H�f�H�S������X��<span
-lang=EN-US>,</span>��ĳ<span lang=EN-US>hemoglobulin </span><span class=GramE>�h�֪�</span>�ɭԤ~�����y�O<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>穩定的敗血症成人病人沒有持續出血<span
+lang=EN-US>,</span>建議<span lang=EN-US>hemoglobulin </span><span class=GramE>多少的</span>時候才輸紅血球呢<span
 lang=EN-US>? <br>
 <br>
-</span>���סG<span lang=EN-US>7 <br>
-</span>�ԸѡG��ĳ�����<span lang=EN-US> &lt; 7 g/dL </span>�ɤ~�����y�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>7 <br>
+</span>詳解：建議血紅素<span lang=EN-US> &lt; 7 g/dL </span>時才輸紅血球。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>45.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>45.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C����<span lang=EN-US> Sepsis</span>�B<span
-lang=EN-US>Septic shock </span>���ԭz<span lang=EN-US>,</span>��̬��D<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列關於<span lang=EN-US> Sepsis</span>、<span
+lang=EN-US>Septic shock </span>的敘述<span lang=EN-US>,</span>何者為非<span
 lang=EN-US>? (A) Sepsis is life-threatening organ dysfunction due to a
-dysregulated host response. (B) SOFA </span>�j�󵥩���<span lang=EN-US>,</span>�N��<span
-lang=EN-US> organ dysfunction</span>�C<span lang=EN-US> (C) <span class=SpellE>qSOFA</span>
-</span>�зǥ]�A<span lang=EN-US> altered mental status, respiratory rate
-&gt;=22/min systolic pressure &lt;=100mmHg</span>�C<span lang=EN-US> (D) ICU </span>�h�÷P�V���f�H<span
-lang=EN-US>,</span>�w��<span lang=EN-US> mortality</span>�W<span lang=EN-US>,SOFA</span>��<span
-lang=EN-US> <span class=SpellE>qSOFA</span> </span>�M<span lang=EN-US> SIRS </span>�n�C<span
-lang=EN-US> (E) Septic shock </span>���w�q�O<span lang=EN-US>,septic shock </span>���w�q��<span
-class=GramE>�ݭn�Τ���</span>���~����������ʯߦ�����<span lang=EN-US> 65mmHg </span>�H�W<span
-lang=EN-US>,</span>�άO<span class=GramE>�w�g��`����</span>��G<span lang=EN-US>,</span>�夤<span
-lang=EN-US> lactate </span>�@�פ�<span lang=EN-US>&gt;2mmol/L <br>
+dysregulated host response. (B) SOFA </span>大於等於兩分<span lang=EN-US>,</span>代表<span
+lang=EN-US> organ dysfunction</span>。<span lang=EN-US> (C) <span class=SpellE>qSOFA</span>
+</span>標準包括<span lang=EN-US> altered mental status, respiratory rate
+&gt;=22/min systolic pressure &lt;=100mmHg</span>。<span lang=EN-US> (D) ICU </span>懷疑感染的病人<span
+lang=EN-US>,</span>預測<span lang=EN-US> mortality</span>上<span lang=EN-US>,SOFA</span>比<span
+lang=EN-US> <span class=SpellE>qSOFA</span> </span>和<span lang=EN-US> SIRS </span>好。<span
+lang=EN-US> (E) Septic shock </span>的定義是<span lang=EN-US>,septic shock </span>的定義為<span
+class=GramE>需要用升壓</span>劑才能維持平均動脈血壓到<span lang=EN-US> 65mmHg </span>以上<span
+lang=EN-US>,</span>或是<span class=GramE>已經輸注足夠</span>輸液<span lang=EN-US>,</span>血中<span
+lang=EN-US> lactate </span>濃度仍<span lang=EN-US>&gt;2mmol/L <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG<span lang=EN-US>Septic shock </span>���w�q��<span class=GramE>�ݭn�Τ���</span>���~����������ʯߦ�����<span
-lang=EN-US> 65mmHg </span>�H�W�A�B <span class=GramE>�w�g��`����</span>��G�A�夤<span
-lang=EN-US> lactate </span>�@�פ�<span lang=EN-US> &gt; 2mmol/L</span>�C<span
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：<span lang=EN-US>Septic shock </span>的定義為<span class=GramE>需要用升壓</span>劑才能維持平均動脈血壓到<span
+lang=EN-US> 65mmHg </span>以上，且 <span class=GramE>已經輸注足夠</span>輸液，血中<span
+lang=EN-US> lactate </span>濃度仍<span lang=EN-US> &gt; 2mmol/L</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>46.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>46.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̿��~<span lang=EN-US>?(</span>�D�جO�^��<span
-lang=EN-US>)(108s-14) (A) </span>�h��<span lang=EN-US> sepsis </span>���f�H<span
-lang=EN-US>,<span class=SpellE>qSOFA</span> </span>�j�󵥩����i�H���@<span lang=EN-US>
-screening </span>���u��<span lang=EN-US> (B) </span>�p�G<span lang=EN-US> SOFA </span>��ʤW�ɤj�󵥩���<span
-lang=EN-US>,</span>�N��<span lang=EN-US> organ dysfunction (C) </span>�p�G<span
-lang=EN-US> SOFA </span>���Ƥj�󵥩���<span lang=EN-US>,</span>���`�v�j���O<span
-lang=EN-US>10%</span>�H�W<span lang=EN-US> (D) </span>�p�G�O<span lang=EN-US> septic
-shock </span>���f�H<span lang=EN-US>,</span>���`�v�i��i�H���F<span lang=EN-US>40%</span>�H�W<span
-lang=EN-US> (E) Septic shock </span>���w�q�O<span lang=EN-US>,septic shock </span>���w�q��<span
-class=GramE>�ݭn�Τ���</span>���~����������ʯߦ�����<span lang=EN-US> 65mmHg </span>�H�W<span
-lang=EN-US>,</span>�άO<span class=GramE>�w�g��`����</span>��G<span lang=EN-US>,</span>�夤<span
-lang=EN-US> lactate </span>�@�פ�<span lang=EN-US>&gt;2mmol/L <br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者錯誤<span lang=EN-US>?(</span>題目是英文<span
+lang=EN-US>)(108s-14) (A) </span>懷疑<span lang=EN-US> sepsis </span>的病人<span
+lang=EN-US>,<span class=SpellE>qSOFA</span> </span>大於等於兩分可以當作<span lang=EN-US>
+screening </span>的工具<span lang=EN-US> (B) </span>如果<span lang=EN-US> SOFA </span>急性上升大於等於兩分<span
+lang=EN-US>,</span>代表<span lang=EN-US> organ dysfunction (C) </span>如果<span
+lang=EN-US> SOFA </span>分數大於等於兩分<span lang=EN-US>,</span>死亡率大約是<span
+lang=EN-US>10%</span>以上<span lang=EN-US> (D) </span>如果是<span lang=EN-US> septic
+shock </span>的病人<span lang=EN-US>,</span>死亡率可能可以高達<span lang=EN-US>40%</span>以上<span
+lang=EN-US> (E) Septic shock </span>的定義是<span lang=EN-US>,septic shock </span>的定義為<span
+class=GramE>需要用升壓</span>劑才能維持平均動脈血壓到<span lang=EN-US> 65mmHg </span>以上<span
+lang=EN-US>,</span>或是<span class=GramE>已經輸注足夠</span>輸液<span lang=EN-US>,</span>血中<span
+lang=EN-US> lactate </span>濃度仍<span lang=EN-US>&gt;2mmol/L <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG<span lang=EN-US>Septic shock </span>���w�q�O<span class=GramE>�ݭn�Τ���</span>���~�����<span
-lang=EN-US> MAP &gt; 65mmHg </span>�B �夤<span lang=EN-US> lactate </span>�@�פ�<span
-lang=EN-US> &gt; 2mmol/L</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：<span lang=EN-US>Septic shock </span>的定義是<span class=GramE>需要用升壓</span>劑才能維持<span
+lang=EN-US> MAP &gt; 65mmHg </span>且 血中<span lang=EN-US> lactate </span>濃度仍<span
+lang=EN-US> &gt; 2mmol/L</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraph style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:
 auto;mso-para-margin-left:24.0pt;mso-add-space:auto;mso-pagination:widow-orphan;
-mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>������<span
+mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>不明熱<span
 lang=EN-US> (FUO)<o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>47.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>47.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>(</span><span
-class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���</span></span><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'> 106-1-61)
-</span><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C����������<span
-lang=EN-US>(fever of unknown origin)</span>������<span lang=EN-US>,</span>��̿��~<span
-lang=EN-US>? (A) </span><span class=GramE>�|������</span>������<span lang=EN-US>(nosocomial
-FUO) (B) </span>���ϫ���������<span lang=EN-US>(community FUO) (C) </span>�R���f�r������������<span
-lang=EN-US>(HIV associated FUO) (D) </span>�ݤ��ʥզ�y�C�U��������<span lang=EN-US>(neutropenic
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>(</span><span
+class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>國考</span></span><span
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'> 106-1-61)
+</span><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列有關不明熱<span
+lang=EN-US>(fever of unknown origin)</span>的分類<span lang=EN-US>,</span>何者錯誤<span
+lang=EN-US>? (A) </span><span class=GramE>院內型的</span>不明熱<span lang=EN-US>(nosocomial
+FUO) (B) </span>社區型的不明熱<span lang=EN-US>(community FUO) (C) </span>愛滋病毒相關的不明熱<span
+lang=EN-US>(HIV associated FUO) (D) </span>嗜中性白血球低下的不明熱<span lang=EN-US>(neutropenic
 FUO) <br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span lang=EN-US>FUO </span>�����]�A<span lang=EN-US> Classic,
-Nosocomial, Neutropenic, HIV-associated</span>�A���]�t���ϫ�<span lang=EN-US> FUO</span>�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span lang=EN-US>FUO </span>分類包括<span lang=EN-US> Classic,
+Nosocomial, Neutropenic, HIV-associated</span>，不包含社區型<span lang=EN-US> FUO</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>48.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>48.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�f�H���|�ĤC�Ѷ}�l�o�N<span lang=EN-US>,</span>�L�P�V��H<span
-lang=EN-US>,</span>���ᦳ<span lang=EN-US>Clostridium difficile colitis,</span>�O���<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>病人住院第七天開始發燒<span lang=EN-US>,</span>無感染跡象<span
+lang=EN-US>,</span>爾後有<span lang=EN-US>Clostridium difficile colitis,</span>是何種<span
 lang=EN-US>FUO? <br>
 <br>
-</span>���סG<span lang=EN-US>Nosocomial FUO <br>
-</span>�ԸѡG���|�����o�N�B�J�|�ɥ��P�V�A�ݩ�<span class=GramE>�|������</span>������<span lang=EN-US>
-(Nosocomial FUO)</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>Nosocomial FUO <br>
+</span>詳解：住院期間發燒且入院時未感染，屬於<span class=GramE>院內型的</span>不明熱<span lang=EN-US>
+(Nosocomial FUO)</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>49.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>49.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��ؤ��O<span lang=EN-US> FUO </span>�`�����P�V��]<span
-lang=EN-US>? </span>���֯f<span lang=EN-US>/</span>�ӵߩʤߤ�����<span lang=EN-US>/</span>�x�w��<span
-lang=EN-US>/</span>���������y�߸�����<span lang=EN-US>/</span>�F����߷P�V <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何種不是<span lang=EN-US> FUO </span>常見的感染原因<span
+lang=EN-US>? </span>結核病<span lang=EN-US>/</span>細菌性心內膜炎<span lang=EN-US>/</span>肝膿瘍<span
+lang=EN-US>/</span>腦膜炎雙球菌腦膜炎<span lang=EN-US>/</span>沙門氏菌感染 <span lang=EN-US><br>
 <br>
-</span>���סG���������y�߸����� <span lang=EN-US><br>
-</span>�ԸѡG���������y�߸��������ݩ�<span lang=EN-US> FUO </span>���`���P�V��]�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：腦膜炎雙球菌腦膜炎 <span lang=EN-US><br>
+</span>詳解：腦膜炎雙球菌腦膜炎不屬於<span lang=EN-US> FUO </span>的常見感染原因。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>50.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>50.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>72</span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���k�ʵo�N�@�Ӥ�X���Y�h<span lang=EN-US>,ESR:
-120,</span>�̥i�઺�E�_<span lang=EN-US>? <br>
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>72</span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>歲女性發燒一個月合併頭痛<span lang=EN-US>,ESR:
+120,</span>最可能的診斷<span lang=EN-US>? <br>
 <br>
-</span>���סG���ӭM�ʯߪ� <span lang=EN-US><br>
-</span>�ԸѡG<span lang=EN-US>Giant cell arteritis (GCA) </span>�O�Ѧ~�H<span
-lang=EN-US> FUO </span>���`����]�A���H�Y�h�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：巨細胞動脈炎 <span lang=EN-US><br>
+</span>詳解：<span lang=EN-US>Giant cell arteritis (GCA) </span>是老年人<span
+lang=EN-US> FUO </span>的常見原因，伴隨頭痛。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>51.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>51.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>FUO </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�f�H�h�èȫ�ʲӵߩʤߤ�����<span lang=EN-US>,</span>��G���i���г���<span
-lang=EN-US>,</span>�U�C���<span class=GramE>��</span>����<span lang=EN-US>? <br>
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>FUO </span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>病人懷疑亞急性細菌性心內膜炎<span lang=EN-US>,</span>血液培養反覆陰性<span
+lang=EN-US>,</span>下列何者<span class=GramE>最</span>關鍵<span lang=EN-US>? <br>
 <br>
-</span>���סG�u���w�Ƹg���D��Ŧ�W���i<span lang=EN-US> TEE <br>
-</span>�ԸѡG<span lang=EN-US>TEE </span>��E�_�P�V�ʤߤ��������ʲv���C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：優先安排經食道心臟超音波<span lang=EN-US> TEE <br>
+</span>詳解：<span lang=EN-US>TEE </span>對診斷感染性心內膜炎陽性率高。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>52.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>52.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���󦨤H<span lang=EN-US>FUO</span>���w��<span
-lang=EN-US>,</span>�U�C��̥��T<span lang=EN-US>? (A)</span>�g�������<span class=GramE>�����T�E</span>��<span
-lang=EN-US>,</span>�h�ƹw��}�n<span lang=EN-US> (B)</span><span class=GramE>���T�E</span>�̦��`�v����<span
-lang=EN-US> (C)</span>�Ҧ�<span lang=EN-US>FUO</span>�̲׳��O�c�ʸ~�F<span lang=EN-US>
-(D)</span>�Y����W�L�@�~�j�h�O�P�V�y��<span lang=EN-US> (E) </span>�h�N�N���w�ᤣ�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於成人<span lang=EN-US>FUO</span>的預後<span
+lang=EN-US>,</span>下列何者正確<span lang=EN-US>? (A)</span>經完整評估<span class=GramE>仍未確診</span>者<span
+lang=EN-US>,</span>多數預後良好<span lang=EN-US> (B)</span><span class=GramE>未確診</span>者死亡率極高<span
+lang=EN-US> (C)</span>所有<span lang=EN-US>FUO</span>最終都是惡性腫瘤<span lang=EN-US>
+(D)</span>若持續超過一年大多是感染造成<span lang=EN-US> (E) </span>退燒代表預後不佳 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�j�h�Ʀ��H<span lang=EN-US> FUO </span>�g�L�������<span class=GramE>�����T�E</span>�̡A�w��q�`�}�n�C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：大多數成人<span lang=EN-US> FUO </span>經過完整評估<span class=GramE>仍未確診</span>者，預後通常良好。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>53.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>53.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����<span lang=EN-US>DRUG FEVER</span>��̿��~<span
-lang=EN-US>? (A)</span>�i��O�L�ө���Žո`���`�y��<span lang=EN-US> (B) 25%</span>���f�H�|���ݻĩʲy�L�h�Υ֯l<span
-lang=EN-US> (C)</span>�q�`�b���ī᪺<span lang=EN-US>1-2</span>�P�o��<span lang=EN-US>
-(D)</span>���ī�h�b<span lang=EN-US>72</span>�p�ɤ��h�N<span lang=EN-US> (E) </span>���j�h�Ưf�H���ļƤp�ɤ��N�h�N�F
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於<span lang=EN-US>DRUG FEVER</span>何者錯誤<span
+lang=EN-US>? (A)</span>可能是過敏或體溫調節異常造成<span lang=EN-US> (B) 25%</span>的病人會有嗜酸性球過多或皮疹<span
+lang=EN-US> (C)</span>通常在用藥後的<span lang=EN-US>1-2</span>周發生<span lang=EN-US>
+(D)</span>停藥後多在<span lang=EN-US>72</span>小時內退燒<span lang=EN-US> (E) </span>絕大多數病人停藥數小時內就退燒了
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG<span class=GramE>�Ī�������</span>��h�b<span lang=EN-US> 72 </span>�p�ɤ��h�N�C<span
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：<span class=GramE>藥物熱停藥</span>後多在<span lang=EN-US> 72 </span>小時內退燒。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>54.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>54.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����<span class=GramE>�Ī������</span>���T<span
-lang=EN-US>? (A)</span>���Υi���Ī���h��<span lang=EN-US>72</span>�p�ɤ��h�N<span
-lang=EN-US> (B)</span>�@�w�|�X�{<span class=GramE>��</span>�ĩʨD�W�[�P�֯l<span lang=EN-US>
-(C)</span>�`�`�b���ļƤp�ɫ�Y�X�{<span lang=EN-US> (D)</span>����T�ҦA�ϥθ���<span lang=EN-US>,</span>���i�A<span
-lang=EN-US> rechallenge (E)</span>�E�_�D�n�̧�����ˬd <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於<span class=GramE>藥物熱何者</span>正確<span
+lang=EN-US>? (A)</span>停用可疑藥物後多於<span lang=EN-US>72</span>小時內退燒<span
+lang=EN-US> (B)</span>一定會出現<span class=GramE>嗜</span>酸性求增加與皮疹<span lang=EN-US>
+(C)</span>常常在用藥數小時後即出現<span lang=EN-US> (D)</span>絕對禁忌再使用該藥<span lang=EN-US>,</span>不可再<span
+lang=EN-US> rechallenge (E)</span>診斷主要依抗體學檢查 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG<span class=GramE>�Ī�������</span>�Ī���h��<span lang=EN-US> 72 </span>�p�ɤ��h�N�C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：<span class=GramE>藥物熱停用</span>藥物後多於<span lang=EN-US> 72 </span>小時內退燒。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>55.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>55.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>Which of
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>Which of
 the description is WRONG regarding fever of unknown origin (FUO)? (A) Detailed
 history taking and physical examination are essential in assessment (B) In
 patients with FUO lasting &gt; 1 year, infection is a more likely cause than
 non-infectious causes (C) Fever of unknown origin is defined as fever &gt;
-38.3�XC on several occasions for &gt; 3 weeks, and diagnosis remains uncertain
+38.3°C on several occasions for &gt; 3 weeks, and diagnosis remains uncertain
 after 1 week of investigation (D) Nosocomial FUO is fever in a hospitalized
 patient who was not infected on admission <br>
 <br>
-</span><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���סG<span
+</span><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>答案：<span
 lang=EN-US>B <br>
-</span>�ԸѡG<span lang=EN-US>FUO </span>�Y����W�L�@�~�A�q�`���O<span lang=EN-US> infection </span>�y�����C<span
+</span>詳解：<span lang=EN-US>FUO </span>若持續超過一年，通常不是<span lang=EN-US> infection </span>造成的。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>56.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>56.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����<span lang=EN-US>FUO</span>���ԭz<span
-lang=EN-US>,</span><span class=GramE>�H�U��</span>�̬��D<span lang=EN-US>? (A) </span>�J�Ӫ�<span
-lang=EN-US> history taking </span>�M<span lang=EN-US> PE </span>�ܭ��n<span
-lang=EN-US> (B) Drug fever </span>�嫬�X�{�b�ϥ��Ī���<span lang=EN-US>1~2</span><span
-class=GramE>�g</span><span lang=EN-US> (C)</span>�j�����g�L�J���ˬd��<span lang=EN-US>,</span>�٬O�䤣��E�_���f�H<span
-lang=EN-US>,</span>�w�ᤣ��<span lang=EN-US> (D) FUO </span>�Y����W�L�@�~<span
-lang=EN-US>,</span>�q�`���O<span lang=EN-US> infection (E) Septic thrombophlebitis
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於<span lang=EN-US>FUO</span>的敘述<span
+lang=EN-US>,</span><span class=GramE>以下何</span>者為非<span lang=EN-US>? (A) </span>仔細的<span
+lang=EN-US> history taking </span>和<span lang=EN-US> PE </span>很重要<span
+lang=EN-US> (B) Drug fever </span>典型出現在使用藥物後<span lang=EN-US>1~2</span><span
+class=GramE>週</span><span lang=EN-US> (C)</span>大部分經過仔細檢查後<span lang=EN-US>,</span>還是找不到診斷的病人<span
+lang=EN-US>,</span>預後不佳<span lang=EN-US> (D) FUO </span>若持續超過一年<span
+lang=EN-US>,</span>通常不是<span lang=EN-US> infection (E) Septic thrombophlebitis
 should be considered in nosocomial FUO <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�j�����g�L�J���ˬd��<span lang=EN-US>,</span>�٬O�䤣��E�_���f�H<span lang=EN-US>,</span>�w��q�`�O�n���C<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：大部分經過仔細檢查後<span lang=EN-US>,</span>還是找不到診斷的病人<span lang=EN-US>,</span>預後通常是好的。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>57.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>57.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����<span lang=EN-US> FUO</span>���ԭz<span
-lang=EN-US>,</span><span class=GramE>�H�U��</span>�̬��D<span lang=EN-US>? (A) </span>�ѤH�̱`���y��<span
-lang=EN-US>FUO </span>��<span lang=EN-US> rheumatoid disorder </span>�O<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於<span lang=EN-US> FUO</span>的敘述<span
+lang=EN-US>,</span><span class=GramE>以下何</span>者為非<span lang=EN-US>? (A) </span>老人最常見造成<span
+lang=EN-US>FUO </span>的<span lang=EN-US> rheumatoid disorder </span>是<span
 lang=EN-US> giant cell arteritis (B) major infection causes of FUO include
 occult abscess, tuberculosis, and endocarditis (C) transesophageal
 echocardiography is positive in over 90% of cases of infective endocarditis
-presenting as FUO (D) </span>�̱`���y���o�N��<span lang=EN-US> malignancy </span>�O<span
-lang=EN-US> Lymphoma </span>�M<span lang=EN-US> Leukemia (E) </span>�̱`���y��<span
-lang=EN-US> FUO </span>���P�V��]��<span lang=EN-US> endocarditis <br>
+presenting as FUO (D) </span>最常見造成發燒的<span lang=EN-US> malignancy </span>是<span
+lang=EN-US> Lymphoma </span>和<span lang=EN-US> Leukemia (E) </span>最常見造成<span
+lang=EN-US> FUO </span>的感染原因為<span lang=EN-US> endocarditis <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG�P�V�O<span lang=EN-US> FUO </span>�̱`������]�A���ߤ������ëD�P�V�̤j�v�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：感染是<span lang=EN-US> FUO </span>最常見的原因，但心內膜炎並非感染最大宗。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>58.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>58.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��<span class=GramE>��</span>���O�y��<span
-lang=EN-US> FUO </span>���P�V�`����]<span lang=EN-US>?(108s-15) (A) Occult abscess
-(B) Mycobacteria infection (</span>�]�t<span lang=EN-US>TB) (C) Bacterial
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列哪<span class=GramE>個</span>不是造成<span
+lang=EN-US> FUO </span>的感染常見原因<span lang=EN-US>?(108s-15) (A) Occult abscess
+(B) Mycobacteria infection (</span>包含<span lang=EN-US>TB) (C) Bacterial
 endocarditis (D) Pneumococcal pneumonia (E) Salmonella <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span lang=EN-US>Pneumococcal pneumonia (</span>�ͪ���y�ߪͪ�<span
-lang=EN-US>) </span>���O<span lang=EN-US> FUO </span>���`���P�V��]�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span lang=EN-US>Pneumococcal pneumonia (</span>肺炎鏈球菌肺炎<span
+lang=EN-US>) </span>不是<span lang=EN-US> FUO </span>的常見感染原因。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>59.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>59.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>(</span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�^��X�D<span lang=EN-US>)</span>�U�C����<span
-lang=EN-US> FUO </span>���ԭz��̿��~<span lang=EN-US>?(108s-16) (A) </span>���F�@�~��<span
-lang=EN-US>FUO </span>���C�i��<span lang=EN-US>(less likely)</span>���P�V�ҾɭP<span
-lang=EN-US> (B) Drug fever </span>���k����<span lang=EN-US> Nosocomial FUO (C) </span>���������ԲӪ��ݶE�M�z���ˬd<span
-lang=EN-US> (D) FUO </span>�Y�g�L���K���ˬd�L�ᤴ���E�_��<span lang=EN-US>,</span>�w��j�h�}�n<span
-lang=EN-US> (E) </span>�H�W�ҫD <span lang=EN-US><br>
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>(</span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>英文出題<span lang=EN-US>)</span>下列關於<span
+lang=EN-US> FUO </span>的敘述何者錯誤<span lang=EN-US>?(108s-16) (A) </span>長達一年的<span
+lang=EN-US>FUO </span>較低可能<span lang=EN-US>(less likely)</span>為感染所導致<span
+lang=EN-US> (B) Drug fever </span>應歸類為<span lang=EN-US> Nosocomial FUO (C) </span>評估時應詳細的問診和理學檢查<span
+lang=EN-US> (D) FUO </span>若經過縝密的檢查過後仍未診斷者<span lang=EN-US>,</span>預後大多良好<span
+lang=EN-US> (E) </span>以上皆非 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG�ﶵ<span lang=EN-US> (A), (C), (D) </span>�ҥ��T�A<span lang=EN-US>Drug
-fever </span>���k����<span lang=EN-US> Nosocomial FUO</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：選項<span lang=EN-US> (A), (C), (D) </span>皆正確，<span lang=EN-US>Drug
+fever </span>應歸類為<span lang=EN-US> Nosocomial FUO</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>60.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>60.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>Which of
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>Which of
 the following description is WRONG regarding FUO? (114-43) (A) The most common
 rheumatologic disorders presenting as FUO in older individual is giant cell
 arthritis (B) The most common rheumatologic disorders presenting as FUO in
@@ -4263,4649 +4262,4649 @@ young and middle-aged adults is adult onset Still's disease (C) The most
 frequent occult malignancy to cause fever is hepatoma (D) Eosinophilia and rash
 are present in less than half of cases with drug fever <br>
 <br>
-</span><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���סG<span
+</span><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>答案：<span
 lang=EN-US>C <br>
-</span>�ԸѡG�̱`���y���o�N��<span lang=EN-US> malignancy </span>�O<span lang=EN-US>
-Lymphoma </span>�M<span lang=EN-US> Leukemia,</span>�ӫD<span lang=EN-US> hepatoma</span>�C<span
+</span>詳解：最常見造成發燒的<span lang=EN-US> malignancy </span>是<span lang=EN-US>
+Lymphoma </span>和<span lang=EN-US> Leukemia,</span>而非<span lang=EN-US> hepatoma</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraph style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:
 auto;mso-para-margin-left:24.0pt;mso-add-space:auto;mso-pagination:widow-orphan;
-mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�P�V�ި�P�w��B�z<span
-lang=EN-US> (</span>�ҫ���D<span lang=EN-US>)<o:p></o:p></span></span></p>
+mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>感染管制與針扎處理<span
+lang=EN-US> (</span>課後考題<span lang=EN-US>)<o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>61.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>61.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�H�U��</span></span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�̬��Ů�ǬV�����@�n�I<span lang=EN-US>?
-(A)</span>�t���j���f�Х[<span lang=EN-US> N95</span>�f�n<span lang=EN-US> (B) </span>��H�f�Х[�~��f�n�Y�i<span
-lang=EN-US> (C)</span>�u�ݭn��M��j����<span lang=EN-US> (D) </span>�~��f�n�[�@����Y�i<span
-lang=EN-US> (E) </span>�u�ݭn�Ԭ~�� <span lang=EN-US><br>
+class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>以下何</span></span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>者為空氣傳染的防護要點<span lang=EN-US>?
+(A)</span>負壓隔離病房加<span lang=EN-US> N95</span>口罩<span lang=EN-US> (B) </span>單人病房加外科口罩即可<span
+lang=EN-US> (C)</span>只需要手套跟隔離衣<span lang=EN-US> (D) </span>外科口罩加護目鏡即可<span
+lang=EN-US> (E) </span>只需要勤洗手 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�Ů�ǬV�n��<span lang=EN-US> N95 </span><span class=GramE>��t��</span>�j���f�СC<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：空氣傳染要戴<span lang=EN-US> N95 </span><span class=GramE>跟負壓</span>隔離病房。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>62.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>62.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>������k���ǬV�ʦ�̿��~<span lang=EN-US>?
-(A) </span>�f�H�i�b�X�l�e�@��ѴN��ǬV�O<span lang=EN-US> (B) </span>�ǬV�O�����Ҧ��f�_���m����<span
-lang=EN-US> (C) </span>���k<span class=GramE>�m�֤�</span>�����ת��ǬV�O<span lang=EN-US>
-(D) </span>�P�@�a�x���ǬV�v�i�H���F�K��E��<span lang=EN-US> (E) </span>�a���p�l�����w�G�]���i��y���P�V <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於水痘的傳染性何者錯誤<span lang=EN-US>?
+(A) </span>病人可在出疹前一兩天就具傳染力<span lang=EN-US> (B) </span>傳染力持續到所有病灶結痂為止<span
+lang=EN-US> (C) </span>水痘<span class=GramE>痂皮仍</span>有高度的傳染力<span lang=EN-US>
+(D) </span>同一家庭內傳染率可以高達八到九成<span lang=EN-US> (E) </span>帶狀皰疹的水泡液也有可能造成感染 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span class=GramE>���k�m�֤�</span>��ǬV�ʡC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span class=GramE>水痘痂皮不</span>具傳染性。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>63.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>63.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�@��<span lang=EN-US>25</span>���������v�ǳƶi�J��|�u�@<span
-lang=EN-US>,</span>�L�٨S�o�L���k<span lang=EN-US>,</span>�ӥB�S���L���k�̭]<span lang=EN-US>,</span>���T����ĳ�O<span
-lang=EN-US>? (A) </span>���ݭn�B�z<span lang=EN-US>,</span>���۵M�P�V<span lang=EN-US>
-(B) </span>���ؤ@�����k�̭]<span lang=EN-US> (C)</span>���ӧ����⾯���k�̭]<span lang=EN-US> (D) </span>���رa���p�l�̭]�Y�i<span
-lang=EN-US> (E) </span>�u�ݭn���ؤ@���[�j�w <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>一個<span lang=EN-US>25</span>歲的實習醫師準備進入醫院工作<span
+lang=EN-US>,</span>他還沒得過水痘<span lang=EN-US>,</span>而且沒打過水痘疫苗<span lang=EN-US>,</span>正確的建議是<span
+lang=EN-US>? (A) </span>不需要處理<span lang=EN-US>,</span>等自然感染<span lang=EN-US>
+(B) </span>接種一劑水痘疫苗<span lang=EN-US> (C)</span>應該完成兩劑水痘疫苗<span lang=EN-US> (D) </span>接種帶狀皰疹疫苗即可<span
+lang=EN-US> (E) </span>只需要接種一劑加強針 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�S�o�L���k�i�|�e�O�o���̭]<span lang=EN-US>,</span>�n���⾯�A�����n���j<span lang=EN-US>4</span><span
-class=GramE>�g</span>�H�W�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：沒得過水痘進院前記得打疫苗<span lang=EN-US>,</span>要打兩劑，中間要間隔<span lang=EN-US>4</span><span
+class=GramE>週</span>以上。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>64.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>64.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���@�w�g���ؤ��k�̭]<span lang=EN-US>,</span>�u�@�����S����k�Ӯ�<span
-lang=EN-US>,</span><span class=GramE>�U����</span>�̥��T<span lang=EN-US>? (A) </span>�Y�Ϥw�g����<span
-lang=EN-US>,</span>���i��X�{���L����ǬV�O����}�ʷP�V<span lang=EN-US>,</span>�ݭn�ۧںʴ�<span
-lang=EN-US> (B)</span>�w�g���ت̧������|�Q�ǬV<span lang=EN-US> (C)</span>���ӥߧY���u�|�P<span
-lang=EN-US> (D) </span>�ȻݨC�Ѵ��q���<span lang=EN-US>,</span>��L���ݪ`�N <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>醫護已經接種水痘疫苗<span lang=EN-US>,</span>工作中暴露於水痘個案<span
+lang=EN-US>,</span><span class=GramE>下面何</span>者正確<span lang=EN-US>? (A) </span>即使已經接種<span
+lang=EN-US>,</span>仍可能出現輕微但具傳染力的突破性感染<span lang=EN-US>,</span>需要自我監測<span
+lang=EN-US> (B)</span>已經接種者完全不會被傳染<span lang=EN-US> (C)</span>應該立即停工四周<span
+lang=EN-US> (D) </span>僅需每天測量體溫<span lang=EN-US>,</span>其他不需注意 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�Y�Ϥw���ءA���i��X�{���L����ǬV�O����}�ʷP�V�A�ݭn�ۧںʴ��C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：即使已接種，仍可能出現輕微但具傳染力的突破性感染，需要自我監測。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>65.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>65.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����y��ʸ�<span class=GramE>���轤����</span>�w���ʧ��Ħ�̥��T<span
-lang=EN-US>? (A) </span>�Ҧ���Ĳ�̳��ݭn��<span lang=EN-US> Rifampin (B) </span>�u��ĳ���w�̮a�H�Φ��˱K��Ĳ��<span
-lang=EN-US> (C) </span>�ݭn�P�ɦX�֨�اܥͯ��Ӫv��<span lang=EN-US> (D) </span>��ĳ��<span
-class=GramE>��|���l���G</span>��<span lang=EN-US>,</span>�A�M�w�O�_����<span lang=EN-US> (E)
-</span>�w���ʧ��Ķȭ���@���H�U������ <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於流行性腦<span class=GramE>脊髓膜炎的</span>預防性投藥何者正確<span
+lang=EN-US>? (A) </span>所有接觸者都需要給<span lang=EN-US> Rifampin (B) </span>只建議給患者家人或有親密接觸者<span
+lang=EN-US> (C) </span>需要同時合併兩種抗生素來治療<span lang=EN-US> (D) </span>建議等<span
+class=GramE>鼻咽拭子結果</span>後<span lang=EN-US>,</span>再決定是否給藥<span lang=EN-US> (E)
+</span>預防性投藥僅限於一歲以下的嬰兒 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�w���ʧ��ĥu��ĳ�Φb�w�̮a�H�M�P�w�̦��˱K��Ĳ���H�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：預防性投藥只建議用在患者家人和與患者有親密接觸的人。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>66.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>66.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�@����v�Q<span lang=EN-US> B</span>�x�a�쪺�f�H����G�w��<span
-lang=EN-US>,</span>��v��<span lang=EN-US> anti-HBs&lt;10mIU/mL,</span>�U���B�m��̥��T<span
-lang=EN-US>? (A) </span>���ݳB�z<span lang=EN-US>,</span>�u�ݭn�l��<span lang=EN-US> (B)
-</span>�ߨ赹�@��<span lang=EN-US> HBIG,</span>�B���s�}�l���㪺<span lang=EN-US>B</span>�x�̭]����<span
-lang=EN-US> (C)</span>���ݤ@�Ӥ�A����ˬd<span lang=EN-US> (D) </span>�u���f�A�ܯf�r�Ī��Y�i<span
-lang=EN-US> (E)</span>�ȻݦA���@���̭]<span lang=EN-US>,</span>���ݭn<span lang=EN-US>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>一個醫師被<span lang=EN-US> B</span>肝帶原的病人的血液針扎<span
+lang=EN-US>,</span>醫師的<span lang=EN-US> anti-HBs&lt;10mIU/mL,</span>下面處置何者正確<span
+lang=EN-US>? (A) </span>不需處理<span lang=EN-US>,</span>只需要追蹤<span lang=EN-US> (B)
+</span>立刻給一劑<span lang=EN-US> HBIG,</span>且重新開始完整的<span lang=EN-US>B</span>肝疫苗接種<span
+lang=EN-US> (C)</span>等待一個月再抽血檢查<span lang=EN-US> (D) </span>只給口服抗病毒藥物即可<span
+lang=EN-US> (E)</span>僅需再打一劑疫苗<span lang=EN-US>,</span>不需要<span lang=EN-US>
 HBIG <br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�D<span lang=EN-US> B </span>�x<span class=GramE>�a��B��</span>�`�g�L�̭]�������ͧ���<span
-lang=EN-US> (anti-HBs&lt;10mIU/mL)</span>�A�Q<span class=GramE>�w�����</span>�b<span
-lang=EN-US> 24 </span>�p�ɤ��`�g<span lang=EN-US> HBIG </span>�B�ɪ`�g�@��<span
-lang=EN-US> B </span>�x�̭]�έ��s�}�l���㱵�ءC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：非<span lang=EN-US> B </span>肝<span class=GramE>帶原且有</span>注射過疫苗但未產生抗體<span
+lang=EN-US> (anti-HBs&lt;10mIU/mL)</span>，被<span class=GramE>針扎後應</span>在<span
+lang=EN-US> 24 </span>小時內注射<span lang=EN-US> HBIG </span>且補注射一劑<span
+lang=EN-US> B </span>肝疫苗或重新開始完整接種。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>67.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>67.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̤��O<span lang=EN-US>
-airborne? (A) </span>�¯l<span lang=EN-US> (B) </span>���k<span lang=EN-US> (C) </span>�����ʱa���p�l<span
-lang=EN-US> (D) </span>�w��¯l<span lang=EN-US> (E) </span>���֤��K��� <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者不是<span lang=EN-US>
+airborne? (A) </span>麻疹<span lang=EN-US> (B) </span>水痘<span lang=EN-US> (C) </span>彌漫性帶狀皰疹<span
+lang=EN-US> (D) </span>德國麻疹<span lang=EN-US> (E) </span>結核分枝桿菌 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�Ů�ǬV�e�f�]�A�¯l�B���k�B�j���ʱa���p�l�B<span lang=EN-US>TB</span>�A�w��¯l���O�Ů�ǬV�C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：空氣傳染疾病包括麻疹、水痘、瀰漫性帶狀皰疹、<span lang=EN-US>TB</span>，德國麻疹不是空氣傳染。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>68.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>68.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C�ԭz��̿��~<span lang=EN-US>? (A) </span>�@�e�͵��֯f�w�h��g�찵�ˬd<span
-lang=EN-US>,</span>�~�������ͥ����t���~��f�n�Y�i<span lang=EN-US> (B) </span>�S�o�L���k�B�S���L���k�̭]��<span
-class=GramE>��</span>�ǥ�<span lang=EN-US>,</span>���b�i�|�e���@�������k�̭]<span lang=EN-US>
-(C) </span>�æ��νT�w�P�V�Ů�ǬV�f���f�w<span lang=EN-US>,</span>���|����<span class=GramE>�w�m��t��</span>�j���f��<span
-lang=EN-US> (D)</span>�o��<span class=GramE>�w�����ߨ�</span>�H�y���M�~<span lang=EN-US>,</span>�æV�����D�޳�����<span
-lang=EN-US>,</span>�B�Ԭd�f�H�ܭ����<span lang=EN-US> (E) </span>�p�G�f�w�a��<span
-lang=EN-US>B</span>�x�a��<span lang=EN-US>,</span>�����Q<span class=GramE>�w����餺</span>�O�_�a��<span
-lang=EN-US>B</span>�x�ܭ����ӨM�w�O�_�`�g�̭]�ΧK�̲y�J�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列敘述何者錯誤<span lang=EN-US>? (A) </span>護送肺結核病患去放射科做檢查<span
+lang=EN-US>,</span>途中實習醫生必須配戴外科口罩即可<span lang=EN-US> (B) </span>沒得過水痘且沒打過水痘疫苗的<span
+class=GramE>醫</span>學生<span lang=EN-US>,</span>應在進院前打一劑的水痘疫苗<span lang=EN-US>
+(C) </span>疑似或確定感染空氣傳染病的病患<span lang=EN-US>,</span>住院後應<span class=GramE>安置於負壓</span>隔離病房<span
+lang=EN-US> (D)</span>發生<span class=GramE>針扎應立刻</span>以流水清洗<span lang=EN-US>,</span>並向有關主管單位報備<span
+lang=EN-US>,</span>且詳查病人抗原抗體<span lang=EN-US> (E) </span>如果病患帶有<span
+lang=EN-US>B</span>肝帶原<span lang=EN-US>,</span>應視被<span class=GramE>針扎者體內</span>是否帶有<span
+lang=EN-US>B</span>肝抗原抗體來決定是否注射疫苗及免疫球蛋白 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�S�o�L���k�B�S���L���k�̭]��<span class=GramE>��</span>�ǥ͡A���b�i�|�e���u�⾯�v�����k�̭]�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：沒得過水痘且沒打過水痘疫苗的<span class=GramE>醫</span>學生，應在進院前打「兩劑」的水痘疫苗。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>69.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>69.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C�ԭz��̿��~<span lang=EN-US>? (A) </span>���k�ǬV���Ѫ�E�e���Ѩ�Ҧ�<span
-class=GramE>�f�_�ҵ��m</span>����<span lang=EN-US> (B) </span>���k�i�H�g�Ů�B���j�B��Ĳ�ǬV<span
-lang=EN-US> (C) </span>�ֽ��f�_�s�����X�{<span lang=EN-US>,</span>�i�P�ɬݨ�U���q���֯l�ܤ�<span
-lang=EN-US> (D) </span>�P�V���k�i�H�e�����P�V<span lang=EN-US>,</span>���~�ɴ_�o�a���w�l<span
-lang=EN-US> (E) </span>�]���k�f�w�㰪��<span class=GramE>�ǬV�O�B�i��</span>�o�ͪͪ����ֵo�g<span
-lang=EN-US>,</span>�ҥH�̦n���|�[�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列敘述何者錯誤<span lang=EN-US>? (A) </span>水痘傳染期由初診前五天到所有<span
+class=GramE>病灶皆結痂</span>為止<span lang=EN-US> (B) </span>水痘可以經空氣、飛沫、接觸傳染<span
+lang=EN-US> (C) </span>皮膚病灶連續分批出現<span lang=EN-US>,</span>可同時看到各階段的皮疹變化<span
+lang=EN-US> (D) </span>感染水痘可以呈潛伏期感染<span lang=EN-US>,</span>成年時復發帶狀泡疹<span
+lang=EN-US> (E) </span>因水痘病患具高度<span class=GramE>傳染力且可能</span>發生肺炎等併發症<span
+lang=EN-US>,</span>所以最好住院觀察 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG���k�B�¯l�w�̤@�볣���ݭn���|�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：水痘、麻疹患者一般都不需要住院。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraph style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:
 auto;mso-para-margin-left:24.0pt;mso-add-space:auto;mso-pagination:widow-orphan;
-mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�P�V�ި�P�w��B�z �ҥj�D<span
+mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>感染管制與針扎處理 考古題<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>70.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>70.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̿��~<span lang=EN-US>?(111-42)
-(A) TOCC </span>�����O<span lang=EN-US> Travel</span>�B<span lang=EN-US>Occupation</span>�B<span
-lang=EN-US>Contact</span>�B<span lang=EN-US>Cluster (B) </span>�S�o�L���k�B�S���L���k�̭]�������v����i�J��|�e���ؤ@�����k�̭]�C<span
-lang=EN-US> (C) </span>��Z�����@�P�V�Ů�Ǽ��f���骺�f�H<span lang=EN-US>,</span>�n�t��<span
-lang=EN-US> N95</span>�f�n�C<span lang=EN-US> (D)</span>�o��<span class=GramE>�w�����ߧY</span>�H�y���R�~<span
-lang=EN-US>,</span>�V�D�޾�������<span lang=EN-US>,</span>�æܫ�E����ˬd<span lang=EN-US>,</span>�P�ɷ��W���V��G<span
-lang=EN-US>/</span>��G���ݯf�w�]�n�ˬd<span lang=EN-US>B</span>�x�B<span lang=EN-US>C</span>�x�B<span
-lang=EN-US>HIV</span>�B���r�C<span lang=EN-US> (E) </span>�Y�f�w��<span lang=EN-US> B</span>�x�a��<span
-lang=EN-US>,</span>�Q<span class=GramE>�w�����</span>���O�_��<span lang=EN-US>B</span>�x�ܭ�Χ���ӨM�w�O�_�`�g<span
-lang=EN-US> B</span>�x�K�̲y�J�թά̭]�C <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者錯誤<span lang=EN-US>?(111-42)
+(A) TOCC </span>指的是<span lang=EN-US> Travel</span>、<span lang=EN-US>Occupation</span>、<span
+lang=EN-US>Contact</span>、<span lang=EN-US>Cluster (B) </span>沒得過水痘且沒打過水痘疫苗的實習醫師應於進入醫院前接種一劑水痘疫苗。<span
+lang=EN-US> (C) </span>近距離照護感染空氣傳播病原體的病人<span lang=EN-US>,</span>要配戴<span
+lang=EN-US> N95</span>口罩。<span lang=EN-US> (D)</span>發生<span class=GramE>針扎應立即</span>以流水沖洗<span
+lang=EN-US>,</span>向主管機關報備<span lang=EN-US>,</span>並至急診抽血檢查<span lang=EN-US>,</span>同時當名汙染血液<span
+lang=EN-US>/</span>體液所屬病患也要檢查<span lang=EN-US>B</span>肝、<span lang=EN-US>C</span>肝、<span
+lang=EN-US>HIV</span>、梅毒。<span lang=EN-US> (E) </span>若病患為<span lang=EN-US> B</span>肝帶原<span
+lang=EN-US>,</span>被<span class=GramE>針扎者應</span>視是否有<span lang=EN-US>B</span>肝抗原或抗體來決定是否注射<span
+lang=EN-US> B</span>肝免疫球蛋白或疫苗。 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�S�o�L���k�B�S���L�̭]�������v�����ب⾯���k�̭]�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：沒得過水痘且沒打過疫苗的實習醫師應接種兩劑水痘疫苗。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>71.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>71.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>Which of
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>Which of
 the descriptions is incorrect? (111-43) (A) </span><span style='mso-bidi-font-size:
-12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�͵���<span class=GramE>��</span>�Ů�Ǽ����@<span lang=EN-US>
-(B) </span>�y��ʸ�<span class=GramE>���轤��</span>�B�Iŧ��<span lang=EN-US>B</span><span
-class=GramE>���ݦ�</span>��߷P�V�g<span class=GramE>��</span>���j�Ǽ����@<span lang=EN-US>
-(C)</span>�¯l<span class=GramE>��</span>�Ů�Ǽ����@<span lang=EN-US> (D) </span>�Y����ʩI�l�D�g�Ըs<span
-class=GramE>��</span>���j�[��Ĳ�Ǽ����@<span lang=EN-US> (E) </span>���k�f�H�Y�ֵo�ͪ�������<span
-class=GramE>�w�m��t��</span>�j���f�� <span lang=EN-US><br>
+12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>肺結核<span class=GramE>採</span>空氣傳播防護<span lang=EN-US>
+(B) </span>流行性腦<span class=GramE>脊髓膜炎</span>、侵襲性<span lang=EN-US>B</span><span
+class=GramE>型嗜血</span>桿菌感染症<span class=GramE>採</span>飛沫傳播防護<span lang=EN-US>
+(C)</span>麻疹<span class=GramE>採</span>空氣傳播防護<span lang=EN-US> (D) </span>嚴重急性呼吸道症候群<span
+class=GramE>採</span>飛沫加接觸傳播防護<span lang=EN-US> (E) </span>水痘病人若併發肺炎住不須<span
+class=GramE>安置於負壓</span>隔離病房 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG���k�f�H�Y�ֵo�ͪ��A�ݭn<span class=GramE>�w�m��t��</span>�j���f�СC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：水痘病人若併發肺炎，需要<span class=GramE>安置於負壓</span>隔離病房。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>72.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>72.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>Which of
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>Which of
 the descriptions is incorrect? (110-41) (A) </span><span style='mso-bidi-font-size:
-12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�͵���<span class=GramE>��</span>�Ů�Ǽ����@<span lang=EN-US>
-(B) </span>�y��ʸ�<span class=GramE>���轤��</span>�B�Iŧ��<span lang=EN-US>b</span><span
-class=GramE>���ݦ�</span>��߷P�V�g<span class=GramE>��</span>���j�Ǽ����@<span lang=EN-US>
-(C) </span>�¯l<span class=GramE>��</span>���j�Ǽ����@<span lang=EN-US> (D) </span>�Y����ʩI�l�D�g�Ըs<span
-class=GramE>��</span>���j�[��Ĳ�Ǽ����@<span lang=EN-US> (E) </span>���k�f�H�Y�ֵo�ͪ����|��<span
-class=GramE>�w�m��t��</span>�j���f�� <span lang=EN-US><br>
+12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>肺結核<span class=GramE>採</span>空氣傳播防護<span lang=EN-US>
+(B) </span>流行性腦<span class=GramE>脊髓膜炎</span>、侵襲性<span lang=EN-US>b</span><span
+class=GramE>型嗜血</span>桿菌感染症<span class=GramE>採</span>飛沫傳播防護<span lang=EN-US>
+(C) </span>麻疹<span class=GramE>採</span>飛沫傳播防護<span lang=EN-US> (D) </span>嚴重急性呼吸道症候群<span
+class=GramE>採</span>飛沫加接觸傳播防護<span lang=EN-US> (E) </span>水痘病人若併發肺炎住院應<span
+class=GramE>安置於負壓</span>隔離病房 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�¯l<span class=GramE>��</span>�Ů�Ǽ����@�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：麻疹<span class=GramE>採</span>空氣傳播防護。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>73.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>73.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>Which of
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>Which of
 the description is incorrect? (109-41) (A) </span><span style='mso-bidi-font-size:
-12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�S�o�L���k�B�S���L���k�̭]�������v����i�J��|�e���ؤ@�����k�̭]�C<span lang=EN-US>
-(B) </span>��Z�����@�P�V�Ů�Ǽ��f���骺�f�H<span lang=EN-US>,</span>�n�t��<span lang=EN-US> N95</span>�f�n�C<span
-lang=EN-US> (C) </span>�@�e�͵��֯f�w�e����g�u�ǰ��ˬd<span lang=EN-US>,</span>�~�������v�������~��f�n�C<span
-lang=EN-US> (D)</span>�o��<span class=GramE>�w�����ߧY</span>�H�y���R�~<span lang=EN-US>,</span>�V�D�޾�������<span
-lang=EN-US>,</span>�æܫ�E����ˬd<span lang=EN-US>,</span>�P�ɷ��W���V��G<span lang=EN-US>/</span>��G���ݯf�w�]�n�ˬd<span
-lang=EN-US>B</span>�x�B<span lang=EN-US>C</span>�x�B<span lang=EN-US>HIV</span>�B���r�C<span
-lang=EN-US> (E) </span>�Y�f�w��<span lang=EN-US>B</span>�x�a��<span lang=EN-US>,</span>�Q<span
-class=GramE>�w�����</span>���O�_��<span lang=EN-US>B</span>�x�ܭ�Χ���ӨM�w�O�_�`�g<span
-lang=EN-US>B</span>�x�K�̲y�J�թά̭]�C <span lang=EN-US><br>
+12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>沒得過水痘且沒打過水痘疫苗的實習醫師應於進入醫院前接種一劑水痘疫苗。<span lang=EN-US>
+(B) </span>近距離照護感染空氣傳播病原體的病人<span lang=EN-US>,</span>要配戴<span lang=EN-US> N95</span>口罩。<span
+lang=EN-US> (C) </span>護送肺結核病患前往放射線室做檢查<span lang=EN-US>,</span>途中實習醫師應佩戴外科口罩。<span
+lang=EN-US> (D)</span>發生<span class=GramE>針扎應立即</span>以流水沖洗<span lang=EN-US>,</span>向主管機關報備<span
+lang=EN-US>,</span>並至急診抽血檢查<span lang=EN-US>,</span>同時當名汙染血液<span lang=EN-US>/</span>體液所屬病患也要檢查<span
+lang=EN-US>B</span>肝、<span lang=EN-US>C</span>肝、<span lang=EN-US>HIV</span>、梅毒。<span
+lang=EN-US> (E) </span>若病患為<span lang=EN-US>B</span>肝帶原<span lang=EN-US>,</span>被<span
+class=GramE>針扎者應</span>視是否有<span lang=EN-US>B</span>肝抗原或抗體來決定是否注射<span
+lang=EN-US>B</span>肝免疫球蛋白或疫苗。 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�S�o�L���k�������v�����ب⾯���k�̭]�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：沒得過水痘的實習醫師應接種兩劑水痘疫苗。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>74.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>74.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>Which of
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>Which of
 the following is NOT airborne? (108s-17) (A) </span><span style='mso-bidi-font-size:
-12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�¯l�f�r<span lang=EN-US> (B) </span>�y�P�f�r<span
-lang=EN-US> (C) </span>���k�f�r<span lang=EN-US> (D) </span>�j���ʱa���w�l<span
-lang=EN-US> (E) </span>���֤��K��� <span lang=EN-US><br>
+12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>麻疹病毒<span lang=EN-US> (B) </span>流感病毒<span
+lang=EN-US> (C) </span>水痘病毒<span lang=EN-US> (D) </span>瀰漫性帶狀泡疹<span
+lang=EN-US> (E) </span>結核分枝桿菌 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�y�P�f�r�O���j�Ǽ��A�D�Ů�Ǽ��C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：流感病毒是飛沫傳播，非空氣傳播。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>75.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>75.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>Which of
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>Which of
 the following pathogen is not airborne? (114-45, 113-22, 112-35) (A) </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�¯l�f�r<span lang=EN-US> (B) </span>���k�f�r<span
-lang=EN-US> (C) </span>�j���ʱa��&#30129;�l<span lang=EN-US> (D) </span>�w��¯l<span
-lang=EN-US> (E) </span>���֤��K��� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>麻疹病毒<span lang=EN-US> (B) </span>水痘病毒<span
+lang=EN-US> (C) </span>瀰漫性帶狀&#30129;疹<span lang=EN-US> (D) </span>德國麻疹<span
+lang=EN-US> (E) </span>結核分枝桿菌 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�w��¯l���O�Ů�Ǽ��C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：德國麻疹不是空氣傳播。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>76.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>76.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>Which of
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>Which of
 the following description is incorrect? (114-46, 113-23, 112-37) (A) </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�@�e�͵��֦��|�f�w�e��<span class=GramE>��g�u�����ˬd</span><span
-lang=EN-US>,</span>�~�������v�������~��f�n<span lang=EN-US> (B) </span>�S�o�L���k�B�S���L���k�̭]�������v����i�J��|�e���ؤ@�����k�̭]<span
-lang=EN-US> (C) </span>��Z�����@�P�V�Ů�Ǽ��f���骺�f�H<span lang=EN-US>,</span>���|����<span
-class=GramE>�w�m��t��</span>�j���f��<span lang=EN-US> (D)</span>�o��<span class=GramE>�w�����ߧY</span>�H�y���R�~<span
-lang=EN-US>,</span>�V�D�޾�������<span lang=EN-US>,</span>�æܫ�E����ˬd<span lang=EN-US>,</span>�P�ɷ��W�ìV��G�B��G���ݯf�w�]�n�ˬd<span
-lang=EN-US>B</span>�x�B<span lang=EN-US>C</span>�x�B<span lang=EN-US>HIV</span>�B���r<span
-lang=EN-US> (E) </span>�Y�f�w��<span lang=EN-US>B</span>�x�a��<span lang=EN-US>,</span>�Q<span
-class=GramE>�w�����</span>���O�_��<span lang=EN-US>B</span>�x�ܭ�Χ���ӨM�w�O�_�`�g<span
-lang=EN-US>B</span>�x�K�̲y�J�թά̭] <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>護送肺結核住院病患前往<span class=GramE>放射線部做檢查</span><span
+lang=EN-US>,</span>途中實習醫師必須戴外科口罩<span lang=EN-US> (B) </span>沒得過水痘且沒打過水痘疫苗的實習醫師應於進入醫院前接種一劑水痘疫苗<span
+lang=EN-US> (C) </span>近距離照護感染空氣傳播病原體的病人<span lang=EN-US>,</span>住院時應<span
+class=GramE>安置於負壓</span>隔離病房<span lang=EN-US> (D)</span>發生<span class=GramE>針扎應立即</span>以流水沖洗<span
+lang=EN-US>,</span>向主管機關報備<span lang=EN-US>,</span>並至急診抽血檢查<span lang=EN-US>,</span>同時當名污染血液、體液所屬病患也要檢查<span
+lang=EN-US>B</span>肝、<span lang=EN-US>C</span>肝、<span lang=EN-US>HIV</span>、梅毒<span
+lang=EN-US> (E) </span>若病患為<span lang=EN-US>B</span>肝帶原<span lang=EN-US>,</span>被<span
+class=GramE>針扎者應</span>視是否有<span lang=EN-US>B</span>肝抗原或抗體來決定是否注射<span
+lang=EN-US>B</span>肝免疫球蛋白或疫苗 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�S�o�L���k�������v�����ب⾯���k�̭]�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：沒得過水痘的實習醫師應接種兩劑水痘疫苗。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>77.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>77.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>Which of
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>Which of
 the following description is incorrect? (114-47, 112-36) (A) </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���k���i�ǬV���ѥX�l�e<span lang=EN-US>5</span>��<span
-lang=EN-US>(</span>�q�`���e<span lang=EN-US>1~2</span>��<span lang=EN-US>)</span>��Ҧ�<span
-class=GramE>�f�_�ҵ��m</span>����<span lang=EN-US> (B) </span>���k�i�g�ѥֽ�������Ĳ�B�Ů�ǬV�θg���j�ǬV<span
-lang=EN-US> (C) </span>�ֽ��f�_�s�����X�{<span lang=EN-US>,</span>�G�i�P�ɬݨ�U���q���֯l�ܤ�<span
-lang=EN-US> (D) </span>�]���k�f�w�㰪�ǬV�ʥB�i��o�ͪͪ����ֵo�g<span lang=EN-US>,</span>�̦n���|�[��y<span
-lang=EN-US> (E)</span>�P�V���k��<span lang=EN-US>,</span>�i�H�ܦ����ʷP�V<span lang=EN-US>,</span>�ܦ��~�ɩl�_�o���a���p�l
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>水痘的可傳染期由出疹前<span lang=EN-US>5</span>天<span
+lang=EN-US>(</span>通常為前<span lang=EN-US>1~2</span>天<span lang=EN-US>)</span>到所有<span
+class=GramE>病灶皆結痂</span>為止<span lang=EN-US> (B) </span>水痘可經由皮膚直接接觸、空氣傳染或經飛沫傳染<span
+lang=EN-US> (C) </span>皮膚病灶連續分批出現<span lang=EN-US>,</span>故可同時看到各階段的皮疹變化<span
+lang=EN-US> (D) </span>因水痘病患具高傳染性且可能發生肺炎等併發症<span lang=EN-US>,</span>最好住院觀察為宜<span
+lang=EN-US> (E)</span>感染水痘後<span lang=EN-US>,</span>可以變成潛伏性感染<span lang=EN-US>,</span>至成年時始復發為帶狀皰疹
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG���k�w�̤@�뤣�ݭn���|�[��C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：水痘患者一般不需要住院觀察。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpFirst style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:3'><span style='font-size:13.5pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�ӷ��|�G<span lang=EN-US>0827-</span>��E<span lang=EN-US>-M03.pdf<o:p></o:p></span></span></p>
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>來源四：<span lang=EN-US>0827-</span>急診<span lang=EN-US>-M03.pdf<o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpLast style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:4'><span style='mso-bidi-font-size:
-12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�@�뤤�r�B�z�ҥj�D<span lang=EN-US><o:p></o:p></span></span></p>
+12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>一般中毒處理考古題<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>78.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>78.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���󬡩ʺҪv���Ω󤤬r�@��B�z<span
-lang=EN-US>,</span>�U�C��̿��~<span lang=EN-US>?</span>�i<span lang=EN-US>115-36</span>�B<span
-lang=EN-US>114-1</span>�B<span lang=EN-US>113-45</span>�B<span lang=EN-US>111-16</span>�B<span
-lang=EN-US>110-4</span>�B<span lang=EN-US>109</span>�B<span lang=EN-US>108s</span>�B<span
-lang=EN-US>108</span>�B<span lang=EN-US>107</span>�j<span lang=EN-US> (A)
-Theophylline </span>���r<span lang=EN-US>,</span>�i���Ƨ�P���ʺҪv��<span lang=EN-US> (B) </span>���ʺҥi�Ω�ҾJ���r�w��<span
-lang=EN-US> (C) </span>���ʺ�<span class=GramE>���Y�Q��</span>�l������<span lang=EN-US>
-(D)</span>�w�̦p�h�æ��z����<span lang=EN-US>,</span>�h���i��P���ʺҪv��<span lang=EN-US> (E) </span>���@��<span
-lang=EN-US> slow release </span>�������Ī����r<span lang=EN-US>,</span>�i���Ƨ�P���ʺҪv�� <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於活性碳治療用於中毒一般處理<span
+lang=EN-US>,</span>下列何者錯誤<span lang=EN-US>?</span>【<span lang=EN-US>115-36</span>、<span
+lang=EN-US>114-1</span>、<span lang=EN-US>113-45</span>、<span lang=EN-US>111-16</span>、<span
+lang=EN-US>110-4</span>、<span lang=EN-US>109</span>、<span lang=EN-US>108s</span>、<span
+lang=EN-US>108</span>、<span lang=EN-US>107</span>】<span lang=EN-US> (A)
+Theophylline </span>中毒<span lang=EN-US>,</span>可重複投與活性碳治療<span lang=EN-US> (B) </span>活性碳可用於甲醇中毒患者<span
+lang=EN-US> (C) </span>活性碳<span class=GramE>對於鋰鹽的</span>吸附不佳<span lang=EN-US>
+(D)</span>患者如懷疑有腸阻塞<span lang=EN-US>,</span>則不可投與活性碳治療<span lang=EN-US> (E) </span>對於一些<span
+lang=EN-US> slow release </span>劑型之藥物中毒<span lang=EN-US>,</span>可重複投與活性碳治療 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG���ʺҵL�k<span class=GramE>�l���J</span>��<span lang=EN-US> (</span>�p�ҾJ<span
-lang=EN-US>)</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：活性碳無法<span class=GramE>吸附醇</span>類<span lang=EN-US> (</span>如甲醇<span
+lang=EN-US>)</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>79.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>79.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̤��r���|�y��<span lang=EN-US> <span
-class=SpellE>Osmolal</span> Gap </span>�W��<span lang=EN-US>?</span>�i<span
-lang=EN-US>114-3</span>�B<span lang=EN-US>113-44</span>�B<span lang=EN-US>111-18</span>�B<span
-lang=EN-US>108s</span>�B<span lang=EN-US>108</span>�B<span lang=EN-US>107</span>�j<span
-lang=EN-US> (A) </span>�A�J<span lang=EN-US>(Ethanol) (B)</span>�ҾJ<span
-lang=EN-US>(Methanol) (C)</span>���<span lang=EN-US>(Acetone) (D) </span>�A�Q�i<span
-class=GramE>��</span><span lang=EN-US>(Acetaminophen) (E) </span>�A�G�J<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者中毒不會造成<span lang=EN-US> <span
+class=SpellE>Osmolal</span> Gap </span>上升<span lang=EN-US>?</span>【<span
+lang=EN-US>114-3</span>、<span lang=EN-US>113-44</span>、<span lang=EN-US>111-18</span>、<span
+lang=EN-US>108s</span>、<span lang=EN-US>108</span>、<span lang=EN-US>107</span>】<span
+lang=EN-US> (A) </span>乙醇<span lang=EN-US>(Ethanol) (B)</span>甲醇<span
+lang=EN-US>(Methanol) (C)</span>丙酮<span lang=EN-US>(Acetone) (D) </span>乙醯胺<span
+class=GramE>酚</span><span lang=EN-US>(Acetaminophen) (E) </span>乙二醇<span
 lang=EN-US>(Ethylene glycol) <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�A�Q�i<span class=GramE>��</span><span lang=EN-US> (Acetaminophen) </span>���r���|�y��<span
-lang=EN-US> <span class=SpellE>Osmolal</span> Gap </span>�W�ɡC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：乙醯胺<span class=GramE>酚</span><span lang=EN-US> (Acetaminophen) </span>中毒不會造成<span
+lang=EN-US> <span class=SpellE>Osmolal</span> Gap </span>上升。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>80.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>80.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C�ԭz��̬��D<span lang=EN-US>? </span>�i<span
-lang=EN-US>114-4</span>�B<span lang=EN-US>111-19</span>�B<span lang=EN-US>110-7</span>�B<span
-lang=EN-US>108</span>�B<span lang=EN-US>107</span>�j<span lang=EN-US> (A) </span>�ϥ�<span
-lang=EN-US> pulse oximeter </span>�i����<span lang=EN-US> carboxyhemoglobin (<span
-class=SpellE>HbCO</span>) (B) </span>��<span class=GramE>�R�߮�t</span><span
-lang=EN-US>(PaO2-PvO2)</span>�U��<span lang=EN-US>,</span>�O��ƪ����r���S��<span
-lang=EN-US> (C) </span>�@��ƺҤ��r�X�֦���������<span lang=EN-US>,</span>���ϥΰ�����v��<span
-lang=EN-US> (D) </span>�ܩʦ������g<span lang=EN-US>,</span>�f�w��G�|�e���J�O�Ħ�<span
-lang=EN-US> (E) </span>�Ŭu���Y�B�ä��D�μo���B�z�����B�O�̱`�o�Ͳ��ƲB���r������ <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列敘述何者為非<span lang=EN-US>? </span>【<span
+lang=EN-US>114-4</span>、<span lang=EN-US>111-19</span>、<span lang=EN-US>110-7</span>、<span
+lang=EN-US>108</span>、<span lang=EN-US>107</span>】<span lang=EN-US> (A) </span>使用<span
+lang=EN-US> pulse oximeter </span>可偵測<span lang=EN-US> carboxyhemoglobin (<span
+class=SpellE>HbCO</span>) (B) </span>動<span class=GramE>靜脈氧差</span><span
+lang=EN-US>(PaO2-PvO2)</span>下降<span lang=EN-US>,</span>是氰化物中毒的特色<span
+lang=EN-US> (C) </span>一氧化碳中毒合併有神智改變<span lang=EN-US>,</span>應使用高壓氧治療<span
+lang=EN-US> (D) </span>變性血紅素血症<span lang=EN-US>,</span>病患血液會呈巧克力棕色<span
+lang=EN-US> (E) </span>溫泉源頭、污水道及廢水處理場等處是最常發生硫化氫中毒的場所 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG����<span lang=EN-US> carboxyhemoglobin </span>�ݨϥ�<span lang=EN-US>
-Co-oximeter</span>�A<span lang=EN-US>pulse oximeter </span>�|<span class=GramE>�~�{����X</span>������C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：偵測<span lang=EN-US> carboxyhemoglobin </span>需使用<span lang=EN-US>
+Co-oximeter</span>，<span lang=EN-US>pulse oximeter </span>會<span class=GramE>誤認為氧合</span>血紅素。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>81.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>81.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�Ѭr�����S��<span lang=EN-US>,</span>�U�C��̬��D<span
-lang=EN-US>?(</span>��<span class=GramE>��</span>�D<span lang=EN-US>,</span>����ⶵ<span
-lang=EN-US>)</span>�i<span lang=EN-US>115-37</span>�B<span lang=EN-US>114-2</span>�B<span
-lang=EN-US>113-43</span>�B<span lang=EN-US>111-17</span>�B<span lang=EN-US>110-6</span>�B<span
-lang=EN-US>108s</span>�B<span lang=EN-US>108</span>�B<span lang=EN-US>107</span>�j<span
-lang=EN-US> (A) </span>�i�����Ī��ʤO��<span lang=EN-US> (B) </span>�i�����Ī��P�f����<span
-lang=EN-US> (C) Methylene blue </span>�i�v���ܩʦ����<span lang=EN-US> (D) Naloxone </span>�O<span
-lang=EN-US> opiates </span>���r���Ѭr��<span lang=EN-US> (E) Fomepizole </span>�Ω�ҾJ���r<span
-lang=EN-US>,</span>�D�n�z�L<span lang=EN-US> change catabolism </span>���Ѭr����<span
-lang=EN-US> (F) </span>�ҾJ�i���_�����J�N��<span lang=EN-US>,</span>��w���r<span lang=EN-US>
-(G) </span>�Ѭr���O���r�v�����U�F�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>解毒劑的特性<span lang=EN-US>,</span>下列何者為非<span
+lang=EN-US>?(</span>有<span class=GramE>併</span>題<span lang=EN-US>,</span>應選兩項<span
+lang=EN-US>)</span>【<span lang=EN-US>115-37</span>、<span lang=EN-US>114-2</span>、<span
+lang=EN-US>113-43</span>、<span lang=EN-US>111-17</span>、<span lang=EN-US>110-6</span>、<span
+lang=EN-US>108s</span>、<span lang=EN-US>108</span>、<span lang=EN-US>107</span>】<span
+lang=EN-US> (A) </span>可改變藥物動力學<span lang=EN-US> (B) </span>可改變藥物致病機轉<span
+lang=EN-US> (C) Methylene blue </span>可治療變性血紅素<span lang=EN-US> (D) Naloxone </span>是<span
+lang=EN-US> opiates </span>中毒的解毒劑<span lang=EN-US> (E) Fomepizole </span>用於甲醇中毒<span
+lang=EN-US>,</span>主要透過<span lang=EN-US> change catabolism </span>的解毒機制<span
+lang=EN-US> (F) </span>甲醇可阻斷異丙醇代謝<span lang=EN-US>,</span>減緩中毒<span lang=EN-US>
+(G) </span>解毒劑是中毒治療的萬靈丹 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>F, G <br>
-</span>�ԸѡG<span lang=EN-US>(F) </span>�ҾJ�����O�r���A������_�����J�N�¡A<span lang=EN-US>Fomepizole
-</span>�~�O�Ω���_�ҾJ�N�¡C<span lang=EN-US>(G) </span>�u���ּƬr�����Ѭr���A��������k�O����C<span
+</span>答案：<span lang=EN-US>F, G <br>
+</span>詳解：<span lang=EN-US>(F) </span>甲醇本身是毒物，不能阻斷異丙醇代謝，<span lang=EN-US>Fomepizole
+</span>才是用於阻斷甲醇代謝。<span lang=EN-US>(G) </span>只有少數毒物有解毒劑，支持性療法是關鍵。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>82.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>82.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����<span lang=EN-US> toxidrome</span>���y�z<span
-lang=EN-US>,</span>��̳̬����T<span lang=EN-US>?(</span>����ⶵ<span lang=EN-US>)</span>�i<span
-lang=EN-US>110-5</span>�j<span lang=EN-US> (A) Anticholinergic syndromes </span>�M<span
-lang=EN-US> sympathomimetic syndromes </span>���|�߸��[�֩M��ŤW��<span lang=EN-US>,</span>���O<span
-lang=EN-US> Anticholinergic syndromes </span>�i��|�ֽ�����<span class=GramE>�B�z��</span>���C<span
-lang=EN-US>,</span>�i�ѧP�O�C<span lang=EN-US> (B) Cholinergic syndromes </span>�i��|�߸��ܺC�B�|�����Y�p�C<span
-lang=EN-US> (C) Anticholinergic syndromes </span>�M<span class=GramE>��M���g</span><span
-lang=EN-US>(Serotonin syndrome)</span>���|��������<span lang=EN-US>,</span>��<span
-lang=EN-US> anticholinergic syndromes </span>�i��|��<span lang=EN-US> tremor </span>��<span
-lang=EN-US> Serotonin syndrome </span>���|�C<span lang=EN-US> (D) Toxidrome </span>�ݭn�a����ƩM<span
-lang=EN-US> Brain CT </span>�����U�إߡC<span lang=EN-US> (E) Cholinergic syndromes </span>�|�߸��[�t�[�W�`���I�l�D���c���W�[���g��<span
-lang=EN-US>,</span>�`�`�i��|�ݭn�I�l�D���U�C <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於<span lang=EN-US> toxidrome</span>的描述<span
+lang=EN-US>,</span>何者最為正確<span lang=EN-US>?(</span>應選兩項<span lang=EN-US>)</span>【<span
+lang=EN-US>110-5</span>】<span lang=EN-US> (A) Anticholinergic syndromes </span>和<span
+lang=EN-US> sympathomimetic syndromes </span>都會心跳加快和體溫上升<span lang=EN-US>,</span>但是<span
+lang=EN-US> Anticholinergic syndromes </span>可能會皮膚乾燥<span class=GramE>且腸音</span>降低<span
+lang=EN-US>,</span>可供判別。<span lang=EN-US> (B) Cholinergic syndromes </span>可能會心跳變慢且會瞳孔縮小。<span
+lang=EN-US> (C) Anticholinergic syndromes </span>和<span class=GramE>血清素症</span><span
+lang=EN-US>(Serotonin syndrome)</span>都會神智改變<span lang=EN-US>,</span>但<span
+lang=EN-US> anticholinergic syndromes </span>可能會有<span lang=EN-US> tremor </span>而<span
+lang=EN-US> Serotonin syndrome </span>不會。<span lang=EN-US> (D) Toxidrome </span>需要靠抽血資料和<span
+lang=EN-US> Brain CT </span>來幫助建立。<span lang=EN-US> (E) Cholinergic syndromes </span>會心跳加速加上常有呼吸道分泌物增加的症狀<span
+lang=EN-US>,</span>常常可能會需要呼吸道幫助。 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A, B <br>
-</span>�ԸѡG���x�P�g�Ըs��ƥֽ�<span class=GramE>����B�z��</span>���C���S�I�A�x�P�g�Ըs�|�߸��ܺC�B�����Y�p�C<span
+</span>答案：<span lang=EN-US>A, B <br>
+</span>詳解：抗膽鹼症候群具備皮膚<span class=GramE>乾燥、腸音</span>降低等特點，膽鹼症候群會心跳變慢、瞳孔縮小。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>83.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>83.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����<span lang=EN-US> Enhanced
-elimination </span>�Ω󤤬r�@��B�z<span lang=EN-US>,</span>�U�C��̬��D<span lang=EN-US>?</span>�i<span
-lang=EN-US>115-38</span>�B<span lang=EN-US>109</span>�B<span lang=EN-US>108</span>�B<span
-lang=EN-US>107</span>�j<span lang=EN-US> (A) </span>�w�D�L�R��<span lang=EN-US>
-Phencyclidine </span>���r�i�N���G�P��<span lang=EN-US> (B)</span>�ҾJ���r�i��<span
-lang=EN-US> hemodialysis </span>�v��<span lang=EN-US> (C) </span>���G�P�ƥD�n��<span
-lang=EN-US> sodium bicarbonate </span>�������G<span lang=EN-US> pH7.45~7.55 (D) </span>�����Ĥ��r�@��N���G�P��<span
-lang=EN-US>,</span>�H�Q�ƥX<span lang=EN-US> (E) Theophylline </span>���r�i�ϥ�<span
-lang=EN-US> hemoperfusion </span>�v�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於<span lang=EN-US> Enhanced
+elimination </span>用於中毒一般處理<span lang=EN-US>,</span>下列何者為非<span lang=EN-US>?</span>【<span
+lang=EN-US>115-38</span>、<span lang=EN-US>109</span>、<span lang=EN-US>108</span>、<span
+lang=EN-US>107</span>】<span lang=EN-US> (A) </span>安非他命或<span lang=EN-US>
+Phencyclidine </span>中毒可將尿液鹼化<span lang=EN-US> (B)</span>甲醇中毒可用<span
+lang=EN-US> hemodialysis </span>治療<span lang=EN-US> (C) </span>尿液鹼化主要用<span
+lang=EN-US> sodium bicarbonate </span>維持尿液<span lang=EN-US> pH7.45~7.55 (D) </span>水楊酸中毒一般將尿液鹼化<span
+lang=EN-US>,</span>以利排出<span lang=EN-US> (E) Theophylline </span>中毒可使用<span
+lang=EN-US> hemoperfusion </span>治療 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�w�D�L�R��<span lang=EN-US> Phencyclidine </span>�O�P���Ī��A���ĤƧ��G�C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：安非他命或<span lang=EN-US> Phencyclidine </span>是鹼性藥物，應酸化尿液。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpFirst style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:3'><span style='font-size:13.5pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�ӷ����G<span lang=EN-US>0827-</span>��E<span lang=EN-US>-M37.pdf<o:p></o:p></span></span></p>
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>來源五：<span lang=EN-US>0827-</span>急診<span lang=EN-US>-M37.pdf<o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpLast style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:4'><span style='mso-bidi-font-size:
-12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�x�W�`���r�D�r��<span lang=EN-US><o:p></o:p></span></span></p>
+12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>台灣常見毒蛇咬傷<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>84.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>84.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C�x�W�r�D�ԭz��̿��~<span lang=EN-US>?
-(111-50) (112-43) (113-37) (114-13) (A) </span>�x�W�`�����ͩʬr�D������<span lang=EN-US>,</span>�������a���<span
-lang=EN-US> (B) </span>���j<span class=GramE>�r�D���D�r</span>�@�Τ��X��ʡB���g�ʻP�V�X��<span
-lang=EN-US> (C) </span>�O�W�t�ߪ�M<span class=GramE>�����C�˵��O�X��ʬr�D</span><span
-lang=EN-US>,</span>�ҥH�k���P�@��<span lang=EN-US>(genus) (D) </span>�O�W�t�ߪ�M<span
-class=GramE>�����C�˵��O�X��ʬr�D</span><span lang=EN-US> (E) </span>�x�W���m�D<span
-class=GramE>�|�Q�r�y��</span>�����ˮ`<span lang=EN-US> (F) </span>����D�r�˧����g�����|���ͤ��w<span
-lang=EN-US> (G) </span>����D�M�ʨB�D�ݩ�O�|���ʪ� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列台灣毒蛇敘述何者錯誤<span lang=EN-US>?
+(111-50) (112-43) (113-37) (114-13) (A) </span>台灣常見陸生性毒蛇有六種<span lang=EN-US>,</span>部分有地域性<span
+lang=EN-US> (B) </span>六大<span class=GramE>毒蛇之蛇毒</span>作用分出血性、神經性與混合性<span
+lang=EN-US> (C) </span>臺灣龜殼花和<span class=GramE>赤尾青竹絲是出血性毒蛇</span><span
+lang=EN-US>,</span>所以歸為同一屬<span lang=EN-US>(genus) (D) </span>臺灣龜殼花和<span
+class=GramE>赤尾青竹絲是出血性毒蛇</span><span lang=EN-US> (E) </span>台灣赤練蛇<span
+class=GramE>會噴毒造成</span>眼睛傷害<span lang=EN-US> (F) </span>眼鏡蛇咬傷局部症狀不會產生水泡<span
+lang=EN-US> (G) </span>鎖鏈蛇和百步蛇屬於保育類動物 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C, F <br>
-</span>�ԸѡG<span lang=EN-US>(C) </span>�t�ߪ�M<span class=GramE>�����C�˵��O�X��ʬr�D�A�����̤��O�P�ݡC</span><span
-lang=EN-US>(F) </span>����D�r�˧����g�����ֲ���<span class=GramE>���w��w</span>�A���ëD�����S���C<span
+</span>答案：<span lang=EN-US>C, F <br>
+</span>詳解：<span lang=EN-US>(C) </span>龜殼花和<span class=GramE>赤尾青竹絲是出血性毒蛇，但它們不是同屬。</span><span
+lang=EN-US>(F) </span>眼鏡蛇咬傷局部症狀較少產生<span class=GramE>水泡血泡</span>，但並非完全沒有。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>85.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>85.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C�x�W�r�D�r�˱ԭz��̥��T<span lang=EN-US>?
-(107-97) (111-51) (112-44) (114-14) (115-88) (A)</span>�C�~���j�r�D�r�˶˱w�̦h�r�D���O����D�M����D<span
-lang=EN-US> (B)</span>�C�~���j�r�D�r<span class=GramE>��</span>�˱w���`�v�̰����O����D<span
-lang=EN-US> (C)</span>�@��Ө�<span lang=EN-US>,</span>�O�W<span class=GramE>�����C�˵��r</span>�˪��{�ɯg�����t�ߪ��Y��<span
-lang=EN-US> (D)</span>�@��Ө�<span lang=EN-US>,</span>�O�W�t�ߪ�r�˪��{�ɯg����<span
-class=GramE>�����C�˵�</span>�Y��<span lang=EN-US> (E)</span>�b�x�W<span lang=EN-US>,</span>�����Q�r�D�r��<span
-lang=EN-US>,</span>����ĳ�ϥΧܬr�D��M�v��<span lang=EN-US> (F) </span>�x�W������D�r�˯f�H���O���ͯ��g�ʯg��<span
-lang=EN-US>,</span>�����S���X��ʤ��r���g��<span lang=EN-US> (G) </span><span class=GramE>��</span>�a�t�ߪ�r�˥ثe�S���M�@�ʧܳD�r��M�v��
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列台灣毒蛇咬傷敘述何者正確<span lang=EN-US>?
+(107-97) (111-51) (112-44) (114-14) (115-88) (A)</span>每年六大毒蛇咬傷傷患最多毒蛇的是鎖鏈蛇和眼鏡蛇<span
+lang=EN-US> (B)</span>每年六大毒蛇咬<span class=GramE>傷</span>傷患死亡率最高的是鎖鏈蛇<span
+lang=EN-US> (C)</span>一般而言<span lang=EN-US>,</span>臺灣<span class=GramE>赤尾青竹絲咬</span>傷的臨床症狀比龜殼花嚴重<span
+lang=EN-US> (D)</span>一般而言<span lang=EN-US>,</span>臺灣龜殼花咬傷的臨床症狀比<span
+class=GramE>赤尾青竹絲</span>嚴重<span lang=EN-US> (E)</span>在台灣<span lang=EN-US>,</span>孕婦被毒蛇咬傷<span
+lang=EN-US>,</span>不建議使用抗毒蛇血清治療<span lang=EN-US> (F) </span>台灣的鎖鏈蛇咬傷病人都是產生神經性症狀<span
+lang=EN-US>,</span>完全沒有出血性中毒的症狀<span lang=EN-US> (G) </span><span class=GramE>瑪</span>家龜殼花咬傷目前沒有專一性抗蛇毒血清治療
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D, G <br>
-</span>�ԸѡG<span lang=EN-US>(D) </span>�t�ߪ�r�˪��{�ɯg����<span class=GramE>�����C�˵�</span>�Y���C<span
-lang=EN-US>(G) </span><span class=GramE>��</span>�a�t�ߪ�r�˥ثe�S���M�@�ʧܳD�r��M�v���C<span
+</span>答案：<span lang=EN-US>D, G <br>
+</span>詳解：<span lang=EN-US>(D) </span>龜殼花咬傷的臨床症狀比<span class=GramE>赤尾青竹絲</span>嚴重。<span
+lang=EN-US>(G) </span><span class=GramE>瑪</span>家龜殼花咬傷目前沒有專一性抗蛇毒血清治療。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>86.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>86.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�b���~�Q�r�D�r��<span lang=EN-US>,</span>�U�C�B�m��̤��A��<span
-lang=EN-US>? (111-49) (112-42) (113-38) (115-89) (A) </span>�O���N�R<span
-lang=EN-US>,</span>�����r�D<span lang=EN-US> (B)</span>�i�H�B��<span lang=EN-US>,</span>��֯k�h<span
-lang=EN-US> (C) </span><span class=GramE>��ֱw�Ϭ���</span><span lang=EN-US> (D) </span>�μu���^�a<span
-class=GramE>�]�ϱw��</span><span lang=EN-US> (E) </span>�ɧ֨��U<span class=GramE>�˪ϤW</span>���٫��Τ���<span
-lang=EN-US> (F)</span>�i�H�ϥ�<span class=GramE>�l�m���l�r�G</span> <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>在野外被毒蛇咬傷<span lang=EN-US>,</span>下列處置何者不適當<span
+lang=EN-US>? (111-49) (112-42) (113-38) (115-89) (A) </span>保持冷靜<span
+lang=EN-US>,</span>遠離毒蛇<span lang=EN-US> (B)</span>可以冰敷<span lang=EN-US>,</span>減少疼痛<span
+lang=EN-US> (C) </span><span class=GramE>減少患肢活動</span><span lang=EN-US> (D) </span>用彈性繃帶<span
+class=GramE>包紮患肢</span><span lang=EN-US> (E) </span>盡快取下<span class=GramE>傷肢上</span>的戒指或手環<span
+lang=EN-US> (F)</span>可以使用<span class=GramE>吸吮器吸毒液</span> <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B, F <br>
-</span>�ԸѡG�r�D�r�ˤ��i�H�ϥ�<span class=GramE>�B�ũΧl�m</span>�ˤf�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B, F <br>
+</span>詳解：毒蛇咬傷不可以使用<span class=GramE>冰敷或吸吮</span>傷口。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>87.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>87.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C�x�W�t�ߪ�r�ˤ��r���{�H��̳̤֨�<span
-lang=EN-US>?(111-48)(112-41)(113-39)(114-15) (115-90) (A) </span>�I�l�I��<span
-lang=EN-US> (B) </span>�X��<span lang=EN-US> (C) </span>�~��<span lang=EN-US> (D) </span>��´�a��<span
-lang=EN-US> (E) </span><span class=GramE>��</span>�C <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列台灣龜殼花咬傷中毒的現象何者最少見<span
+lang=EN-US>?(111-48)(112-41)(113-39)(114-15) (115-90) (A) </span>呼吸衰竭<span
+lang=EN-US> (B) </span>出血<span lang=EN-US> (C) </span>腫脹<span lang=EN-US> (D) </span>組織壞死<span
+lang=EN-US> (E) </span><span class=GramE>瘀</span>青 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�t�ߪ�O�X��ʬr�D�A�I�l�I�ܳq�`�O���g�ʬr�D���g���A�t�ߪ�r�˾ɭP�I�l�I��<span lang=EN-US> (&lt;1%) </span>�ݨu���C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：龜殼花是出血性毒蛇，呼吸衰竭通常是神經性毒蛇的症狀，龜殼花咬傷導致呼吸衰竭<span lang=EN-US> (&lt;1%) </span>屬罕見。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>88.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>88.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C���@���t�ߪ�O�u�L�r�D�v<span lang=EN-US>?(111-52)
-(A) </span><span class=GramE>��</span>�a�t�ߪ�<span lang=EN-US> (B) </span>�x�W�t�ߪ�<span
-lang=EN-US> (C) </span>������t�ߪ�<span lang=EN-US> (D) </span>���t�ߪ� <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列哪一種龜殼花是「無毒蛇」<span lang=EN-US>?(111-52)
+(A) </span><span class=GramE>瑪</span>家龜殼花<span lang=EN-US> (B) </span>台灣龜殼花<span
+lang=EN-US> (C) </span>菊池氏龜殼花<span lang=EN-US> (D) </span>擬龜殼花 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG���t�ߪ�O�L�r�D�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：擬龜殼花是無毒蛇。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>89.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>89.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�����x�W����D���y�z<span lang=EN-US>,</span>�U�C��̿��~<span
-lang=EN-US>? (110-50) (109-47) (108-60) (A) </span>�D�n�����b�x�W�F��<span lang=EN-US>
-(B) </span>�ݩ�縳D��r�D<span lang=EN-US> (C) </span>�r�˫�|�ɭP��ʵǰI��<span lang=EN-US> (D)
-</span>�x�W����D�����r�g���M�L������D�@�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>有關台灣鎖鏈蛇的描述<span lang=EN-US>,</span>下列何者錯誤<span
+lang=EN-US>? (110-50) (109-47) (108-60) (A) </span>主要分布在台灣東部<span lang=EN-US>
+(B) </span>屬於蝮蛇科毒蛇<span lang=EN-US> (C) </span>咬傷後會導致急性腎衰竭<span lang=EN-US> (D)
+</span>台灣鎖鏈蛇的中毒症狀和印度鎖鏈蛇一樣 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�x�W<span class=GramE>����D�H�X</span>��ʯg�����D<span lang=EN-US> (</span>����\�ಧ�`�B����B��ʵǰI��<span
-lang=EN-US>)</span>�A�P�L������D�����g�ʤ��r�g�����P�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：台灣<span class=GramE>鎖鏈蛇以出</span>血性症狀為主<span lang=EN-US> (</span>凝血功能異常、溶血、急性腎衰竭<span
+lang=EN-US>)</span>，與印度鎖鏈蛇的神經性中毒症狀不同。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>90.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>90.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ھڥx�W�r�Ī��Ըߤ��߸��<span lang=EN-US>,</span>�U�C���جr�D�r�˭P���v�̰�<span
-lang=EN-US>?(110-51) (109-48) (108-61) (A) </span>����D<span lang=EN-US> (B) </span>����D<span
-lang=EN-US> (C) </span>�B�ʸ`<span lang=EN-US> (D) </span>�ʨB�D <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>根據台灣毒藥物諮詢中心資料<span lang=EN-US>,</span>下列哪種毒蛇咬傷致死率最高<span
+lang=EN-US>?(110-51) (109-48) (108-61) (A) </span>眼鏡蛇<span lang=EN-US> (B) </span>鎖鏈蛇<span
+lang=EN-US> (C) </span>雨傘節<span lang=EN-US> (D) </span>百步蛇 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span class=GramE>�B�ʸ`�r��</span>�P���v�̰��C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span class=GramE>雨傘節咬傷</span>致死率最高。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>91.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>91.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�@��<span lang=EN-US>60 </span>�����k�ʦb���a����Q�r�D�r�˥k�}��<span
-lang=EN-US>,</span>�L�L�k�T�{�O���@�سD<span lang=EN-US>,</span>���E�N��ɵo�{�ˤf�����´���~�B<span
-class=GramE>�k�h�B</span>�o��<span lang=EN-US>,</span>���S������X��B���w<span class=GramE>�Φ�w</span><span
-lang=EN-US>,</span>�P�ɥD�z���h�θ��m�g��<span lang=EN-US>,</span>�ھڳo�ǯf�v�Ψ����ˬd<span
-lang=EN-US>,</span>�A�Y�O�ȯZ��E��v<span lang=EN-US>,</span>�|���Ҽ{�����o�ӯf�H���@�اܳD�r��M<span
-lang=EN-US>?(110-52) (109-49) (108-62) (107-73) [</span>�ݦ��Ҧ�M<span lang=EN-US>,</span>���O���{�ɱ��ҿ�{��<span
-lang=EN-US>,</span>�i�g<span lang=EN-US>!] (A) </span>���t�ߪ��<span class=GramE>�������D</span>�r��M<span
-lang=EN-US> (B) </span>�ܫB�ʸ`<span class=GramE>�ζ��ͭ�</span>�D�r��M<span lang=EN-US>
-(C) </span>�ܦʨB�D�r��M<span lang=EN-US> (D) </span>������D�r��M <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>一位<span lang=EN-US>60 </span>歲的男性在住家附近被毒蛇咬傷右腳踝<span
+lang=EN-US>,</span>他無法確認是哪一種蛇<span lang=EN-US>,</span>到急診就醫時發現傷口附近組織紅腫、<span
+class=GramE>疼痛、</span>發熱<span lang=EN-US>,</span>但沒有明顯出血、水泡<span class=GramE>或血泡</span><span
+lang=EN-US>,</span>同時主述腹痛及腹瀉症狀<span lang=EN-US>,</span>根據這些病史及身體檢查<span
+lang=EN-US>,</span>你若是值班急診醫師<span lang=EN-US>,</span>會先考慮給予這個病人哪一種抗蛇毒血清<span
+lang=EN-US>?(110-52) (109-49) (108-62) (107-73) [</span>看似考血清<span lang=EN-US>,</span>其實是考臨床情境辨認歐<span
+lang=EN-US>,</span>可寫<span lang=EN-US>!] (A) </span>抗龜殼花及<span class=GramE>赤尾給蛇</span>毒血清<span
+lang=EN-US> (B) </span>抗雨傘節<span class=GramE>及飯匙倩</span>蛇毒血清<span lang=EN-US>
+(C) </span>抗百步蛇毒血清<span lang=EN-US> (D) </span>抗鎖鏈蛇毒血清 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�g���L����X����w�A���������ʯg��<span lang=EN-US> (</span>���h���m<span lang=EN-US>)</span>�A�ɦV���g�ʬr�D�]����D<span
-lang=EN-US>/</span>����<span class=GramE>��</span>�^�r�ˡC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：症狀無明顯出血水泡，但有全身性症狀<span lang=EN-US> (</span>腹痛腹瀉<span lang=EN-US>)</span>，傾向神經性毒蛇（眼鏡蛇<span
+lang=EN-US>/</span>飯匙<span class=GramE>倩</span>）咬傷。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>92.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>92.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����D�˦�</span></span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�̥��T<span lang=EN-US>? (110-53)
-(A) </span>�ʨB�D�|���X��ʤ��w<span lang=EN-US>(hemorrhagic bullae) (B) [</span>�B�ʸ`�Ϥ�<span
-lang=EN-US>]</span>�O<span class=GramE>�����C�˵�</span><span lang=EN-US>,</span>�g���P�t�ߪ�����<span
-lang=EN-US> (C)</span>�t�ߪ�r�˱`�|�I�l�I��<span lang=EN-US> (D) [</span>����D�Ϥ�<span
-lang=EN-US>]</span>������D<span lang=EN-US>,</span>�x�W����D�r�˱`���Y�������g�g��<span
-lang=EN-US> (E) </span>�H�W�ҬO <span lang=EN-US><br>
+class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於蛇傷何</span></span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>者正確<span lang=EN-US>? (110-53)
+(A) </span>百步蛇會有出血性水泡<span lang=EN-US>(hemorrhagic bullae) (B) [</span>雨傘節圖片<span
+lang=EN-US>]</span>是<span class=GramE>赤尾青竹絲</span><span lang=EN-US>,</span>症狀與龜殼花類似<span
+lang=EN-US> (C)</span>龜殼花咬傷常會呼吸衰竭<span lang=EN-US> (D) [</span>眼鏡蛇圖片<span
+lang=EN-US>]</span>為眼鏡蛇<span lang=EN-US>,</span>台灣眼鏡蛇咬傷常有嚴重的神經症狀<span
+lang=EN-US> (E) </span>以上皆是 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�ʨB�D�r�˱`���t�X�{�j<span class=GramE>�d���w</span><span lang=EN-US>(</span>�X��ʤ��w<span
-lang=EN-US> hemorrhagic bullae)</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：百步蛇咬傷常迅速出現大<span class=GramE>範圍血泡</span><span lang=EN-US>(</span>出血性水泡<span
+lang=EN-US> hemorrhagic bullae)</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>93.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>93.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�����x�W����D���y�z<span lang=EN-US>,</span>�U�C��̬���<span
-lang=EN-US>? (108s-55) (A) </span>�����b�x�W���q<span lang=EN-US> (B) </span>�ݩ�<span
-class=GramE>�����D��r�D</span><span lang=EN-US> (C) </span>�r�˫�|�ɭP�ֽ��a��<span
-lang=EN-US> (D) </span>�x�W�賡����D�X�r�q��F������D�h <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>有關台灣眼鏡蛇的描述<span lang=EN-US>,</span>下列何者為錯<span
+lang=EN-US>? (108s-55) (A) </span>分布在台灣全島<span lang=EN-US> (B) </span>屬於<span
+class=GramE>蝙蝠蛇科毒蛇</span><span lang=EN-US> (C) </span>咬傷後會導致皮膚壞死<span
+lang=EN-US> (D) </span>台灣西部眼鏡蛇出毒量比東部眼鏡蛇多 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�x�W�賡����D�X�r�q��F������D�֡C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：台灣西部眼鏡蛇出毒量比東部眼鏡蛇少。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>94.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>94.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�x�W�ܬr�D��M���ϥέ�h<span lang=EN-US>,</span>�U�C��̿��~<span
-lang=EN-US>?(108s-56) (A) </span>�����R�ߪ`�g<span lang=EN-US> (B) </span>���ݭn���ֽ�����<span
-lang=EN-US> (C) </span>�p�ľ��q�n�[��<span lang=EN-US> (D) </span>�r�˳���~�Ȱ����N���ݭn�A�l�[���q <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>台灣抗毒蛇血清的使用原則<span lang=EN-US>,</span>下列何者錯誤<span
+lang=EN-US>?(108s-56) (A) </span>全部靜脈注射<span lang=EN-US> (B) </span>不需要做皮膚測試<span
+lang=EN-US> (C) </span>小孩劑量要加倍<span lang=EN-US> (D) </span>咬傷部位腫脹停止後就不需要再追加劑量 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�ܳD�r��M�p�ľ��q��j�H�@�˦h�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：抗蛇毒血清小孩劑量跟大人一樣多。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>95.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>95.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�@��<span lang=EN-US>70</span>�����k�ʦb�����s���a����Q�r�D�r�˥k�}��<span
-lang=EN-US>,</span>�L���ۤv�O�Q<span class=GramE>�B�ʸ`�r</span><span lang=EN-US>,</span>���E�N��ɵo�{�ˤf�����´���~�B<span
-class=GramE>�k�h�B</span>�o��<span lang=EN-US>,</span>�B������X��B<span class=GramE>��</span>�C<span
-lang=EN-US>,</span>�ھڳo�ǯf�v�Ψ����ˬd<span lang=EN-US>,</span>�A�Y�O�ȯZ��E��v<span
-lang=EN-US>,</span>�|���Ҽ{�����o�ӯf�H���@�اܳD�r��M<span lang=EN-US>? (108s-57) (A) </span>���t�ߪ��<span
-class=GramE>��</span>�� �D�r��M<span lang=EN-US> (B) </span>�ܫB�ʸ`<span class=GramE>�ζ��ͭ�</span>�D�r��M<span
-lang=EN-US> (C) </span>�ܦʨB�D�r��M<span lang=EN-US> (D) </span>������D�r��M <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>一位<span lang=EN-US>70</span>歲的男性在陽明山住家附近被毒蛇咬傷右腳踝<span
+lang=EN-US>,</span>他說自己是被<span class=GramE>雨傘節咬</span><span lang=EN-US>,</span>到急診就醫時發現傷口附近組織紅腫、<span
+class=GramE>疼痛、</span>發熱<span lang=EN-US>,</span>且有明顯出血、<span class=GramE>瘀</span>青<span
+lang=EN-US>,</span>根據這些病史及身體檢查<span lang=EN-US>,</span>你若是值班急診醫師<span
+lang=EN-US>,</span>會先考慮給予這個病人哪一種抗蛇毒血清<span lang=EN-US>? (108s-57) (A) </span>抗龜殼花及<span
+class=GramE>赤</span>尾 蛇毒血清<span lang=EN-US> (B) </span>抗雨傘節<span class=GramE>及飯匙倩</span>蛇毒血清<span
+lang=EN-US> (C) </span>抗百步蛇毒血清<span lang=EN-US> (D) </span>抗鎖鏈蛇毒血清 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�f�H�g�������~�B�X��B<span class=GramE>��</span>�C�A�ɦV�X��ʬr�D�]�t�ߪ�<span lang=EN-US>/</span><span
-class=GramE>�����C�˵�</span>�^�r�ˡC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：病人症狀為紅腫、出血、<span class=GramE>瘀</span>青，傾向出血性毒蛇（龜殼花<span lang=EN-US>/</span><span
+class=GramE>赤尾青竹絲</span>）咬傷。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>96.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>96.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̿��~<span lang=EN-US>?
-(107-71) (A) </span><span class=GramE>�����D�쪺</span>����D�r�˫����g�������P縳D�쪺�t�ߪ�r�˰Ϥ�<span
-lang=EN-US> (B) </span>�Y�S���������r�g���i�H�ư��O�r�D�r��<span lang=EN-US> (C) </span>�x�W���ͩʤ��j�r�D�r�G�����r�ʳ̱j���O�B�ʸ`<span
-lang=EN-US> (D) </span>�ʨB�D�B�t�ߪ�M<span class=GramE>����</span>�C<span class=GramE>�˵����㦳�U��</span><span
-lang=EN-US>(pit)</span>�c�y <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者錯誤<span lang=EN-US>?
+(107-71) (A) </span><span class=GramE>蝙蝠蛇科的</span>眼鏡蛇咬傷後初期症狀不易與蝮蛇科的龜殼花咬傷區分<span
+lang=EN-US> (B) </span>若沒有局部中毒症狀可以排除是毒蛇咬傷<span lang=EN-US> (C) </span>台灣陸生性六大毒蛇毒液中單位毒性最強的是雨傘節<span
+lang=EN-US> (D) </span>百步蛇、龜殼花和<span class=GramE>赤尾</span>青<span class=GramE>竹絲都具有頰窩</span><span
+lang=EN-US>(pit)</span>構造 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span class=GramE>�B�ʸ`�r��</span>����S�������g���A�G����ư��r�D�r�ˡC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span class=GramE>雨傘節咬傷</span>初期沒有局部症狀，故不能排除毒蛇咬傷。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>97.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>97.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ܳD�r��M���ϥ�<span lang=EN-US>,</span>�U�C��̥��T<span
-lang=EN-US>?(107-72) (A) </span>�I���e���ݭn���ֽ�����<span lang=EN-US> (B)</span>�ثe�I�����~�|�D�n�O�٦ת`�g<span
-lang=EN-US> (C) </span>�p�Ī����q��j�H�@��<span lang=EN-US> (D) </span>�b�x�W<span
-class=GramE>�I���ܳD</span>�r��M�L�Ӿ��v�ܰ� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>抗蛇毒血清的使用<span lang=EN-US>,</span>下列何者正確<span
+lang=EN-US>?(107-72) (A) </span>施打前都需要做皮膚測試<span lang=EN-US> (B)</span>目前施打的途徑主要是肌肉注射<span
+lang=EN-US> (C) </span>小孩的劑量跟大人一樣<span lang=EN-US> (D) </span>在台灣<span
+class=GramE>施打抗蛇</span>毒血清過敏機率很高 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�ܳD�r��M�����R�ߪ`�g�A���ݭn���ֽ����աA�p�ľ��q��j�H�@�˦h�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：抗蛇毒血清全部靜脈注射，不需要做皮膚測試，小孩劑量跟大人一樣多。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraph style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:
 auto;mso-para-margin-left:24.0pt;mso-add-space:auto;mso-pagination:widow-orphan;
-mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��ʭI�h���y��f��<span
+mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>急性背痛的流行病學<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>98.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>98.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�����ʭI�h<span lang=EN-US>,</span>�U�C��̿��~<span
-lang=EN-US>? (113-17, 110-36) (A)</span>�j��<span class=GramE><span lang=EN-US>8</span>��</span>���H���o�͹L��ʭI�h<span
-lang=EN-US> (B) </span>���e��E�H�ƪ�<span lang=EN-US>2% (C)</span>���u�@�i���ΨD�E���ĤG�`����]�ﶵ<span
-lang=EN-US> (D) </span>�j�h�ݥ~��v�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於急性背痛<span lang=EN-US>,</span>下列何者錯誤<span
+lang=EN-US>? (113-17, 110-36) (A)</span>大於<span class=GramE><span lang=EN-US>8</span>成</span>的人曾發生過急性背痛<span
+lang=EN-US> (B) </span>約占急診人數的<span lang=EN-US>2% (C)</span>為工作告假或求診的第二常見原因選項<span
+lang=EN-US> (D) </span>大多需外科治療 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�j�h�ƫ�ʭI�h<span lang=EN-US> (90%) </span>�ݩ����ʰ��D�A�u���֩�<span lang=EN-US>
-1% </span>���רһݭn��N�v���C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：大多數急性背痛<span lang=EN-US> (90%) </span>屬於機械性問題，只有少於<span lang=EN-US>
+1% </span>的案例需要手術治療。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>99.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>99.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�����ʭI�h<span lang=EN-US>,</span>�U�C��̿��~<span
-lang=EN-US>?(111) (A)</span>�j��<span class=GramE><span lang=EN-US>8</span>��</span>���H���o�͹L��ʭI�h<span
-lang=EN-US> (B) 90%</span>�H�W���U�I�h�ݩ�<span lang=EN-US> Mechanical lower back pain
-(C) </span>�����g�Ըs�b�g�����{��<span lang=EN-US> 48hr </span>���i�����N����<span lang=EN-US>
-(D) </span>�j�h�ݥ~��v�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於急性背痛<span lang=EN-US>,</span>下列何者錯誤<span
+lang=EN-US>?(111) (A)</span>大於<span class=GramE><span lang=EN-US>8</span>成</span>的人曾發生過急性背痛<span
+lang=EN-US> (B) 90%</span>以上的下背痛屬於<span lang=EN-US> Mechanical lower back pain
+(C) </span>馬尾症候群在症狀表現的<span lang=EN-US> 48hr </span>內進行緊急手術減壓<span lang=EN-US>
+(D) </span>大多需外科治療 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�j�h��ʭI�h���ݥ~��v���C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：大多急性背痛不需外科治療。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>100.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>100.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C������ʭI�h���ԭz��̥��T<span
-lang=EN-US>? (112-7) (A) </span>�Ȧ��@�����H�f���o�͹L��ʭI�h<span lang=EN-US> (B) </span>�E���H�W���U�I�h�ݩ�<span
-lang=EN-US> Mechanical lower back pain </span>���w�ᤣ��<span lang=EN-US> (C) </span>�����g�Ըs�b�g�����{��<span
-class=GramE>�@�g</span>���i�����N�ɦ����n���w��<span lang=EN-US> (D) </span>�f�w�j�h���ݥ~���N�v�� <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列有關急性背痛的敘述何者正確<span
+lang=EN-US>? (112-7) (A) </span>僅有一成的人口曾發生過急性背痛<span lang=EN-US> (B) </span>九成以上的下背痛屬於<span
+lang=EN-US> Mechanical lower back pain </span>但預後不佳<span lang=EN-US> (C) </span>馬尾症候群在症狀表現的<span
+class=GramE>一週</span>內進行緊急手術時有較好的預後<span lang=EN-US> (D) </span>病患大多不需外科手術治療 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�f�w�j�h���ݥ~���N�v���C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：病患大多不需外科手術治療。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>101.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>101.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C������ʭI�h���ԭz��̿��~<span
-lang=EN-US>?(115-16, 114-23) (A)</span>�j���K�����H�f���o�͹L��ʭI�h<span lang=EN-US> (B)
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列有關急性背痛的敘述何者錯誤<span
+lang=EN-US>?(115-16, 114-23) (A)</span>大約八成的人口曾發生過急性背痛<span lang=EN-US> (B)
 Source of lower back pain (LBP) is mechanical in 90% and the prognosis is good
 (C) Cauda equine syndrome (CES) results in better prognosis if emergent surgery
-is performed within 48 hours of initial presentation (D) </span>�f�w�j�h�ݥ~���N�v�� <span
+is performed within 48 hours of initial presentation (D) </span>病患大多需外科手術治療 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�f�w�j�h���ݥ~���N�v���C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：病患大多不需外科手術治療。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraph style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:
 auto;mso-para-margin-left:24.0pt;mso-add-space:auto;mso-pagination:widow-orphan;
-mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��ʭI�h�����]<span
+mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>急性背痛的成因<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>102.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>102.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C���ǯe�f�����`�H�I�h���D�D<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列哪些疾病較不常以背痛為主訴<span
 lang=EN-US>?(110-38, 109, 107) (A) Pancreatitis (B) Renal colic (C) Herpes
 zoster (D) Deep vein thrombosis <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�`���R�߮��<span lang=EN-US> (DVT) </span>���`�H�I�h���D�D�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：深部靜脈栓塞<span lang=EN-US> (DVT) </span>不常以背痛為主訴。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>103.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>103.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̯g�����H�I�h���D�D<span lang=EN-US>?(111)
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者症狀不以背痛為主訴<span lang=EN-US>?(111)
 (A) spinal stenosis (B) renal colic (C) aortic dissection (D) deep venous
 thrombosis <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�`���R�߮��<span lang=EN-US> (DVT) </span>���H�I�h���D�D�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：深部靜脈栓塞<span lang=EN-US> (DVT) </span>不以背痛為主訴。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>104.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>104.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C���ǯe�f�����`�H�I�h���D�D<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列哪些疾病較不常以背痛為主訴<span
 lang=EN-US>? (112-9) (A) Spinal stenosis (B) Renal colic (C) Aortic dissection
 (D) Pulmonary embolism <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�ͮ��<span lang=EN-US> (Pulmonary embolism) </span>���`�H�I�h���D�D�C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：肺栓塞<span lang=EN-US> (Pulmonary embolism) </span>不常以背痛為主訴。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>105.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>105.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C���ǯe�f�����`�H�I�h���D�D<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列哪些疾病較不常以背痛為主訴<span
 lang=EN-US>?(114-25) (A) Spinal stenosis (B) Renal colic (C) Aortic dissection
 (D) Deep venous thrombosis <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�`���R�߮��<span lang=EN-US> (DVT) </span>���`�H�I�h���D�D�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：深部靜脈栓塞<span lang=EN-US> (DVT) </span>不常以背痛為主訴。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraph style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:
 auto;mso-para-margin-left:24.0pt;mso-add-space:auto;mso-pagination:widow-orphan;
-mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��ʭI�h���z���ˬd�P���U�ˬd<span
+mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>急性背痛的理學檢查與輔助檢查<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>106.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>106.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����I�h�w�̪��z���ˬd<span lang=EN-US>,</span>�U�C��̹��{�ɵ����L���U<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於背痛患者的理學檢查<span lang=EN-US>,</span>下列何者對臨床評估無幫助<span
 lang=EN-US>?(110-37, 109, 108s, 108) (A) Babinski's sign (B) Straight Leg Raise
 test (C) Brudzinski' s sign (D) Digital rectal examination (E) Contralateral
 Straight Leg Raise test <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>Brudzinski's sign </span>�Ω��˴��������A�M�I�h�L���C<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>Brudzinski's sign </span>用於檢測腦膜炎，和背痛無關。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>107.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>107.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���I�h���z���ˬd<span lang=EN-US>,</span>�U�C��̹���{�ɵ��������U<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>對於背痛的理學檢查<span lang=EN-US>,</span>下列何者對於臨床評估有幫助<span
 lang=EN-US>?(115-17, 111) (A) Forced neurologic examination on L4L5S1 (B) SLRT
 (C) DRE (D) contralateral SLRT (E) All of the above <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG�Ҧ��ﶵ�Ҧ��U��I�h���{�ɵ����C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：所有選項皆有助於背痛的臨床評估。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>108.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>108.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����I�h�w�̪��z���ˬd<span lang=EN-US>,</span>�U�C��̹��{�ɵ��������U<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於背痛患者的理學檢查<span lang=EN-US>,</span>下列何者對臨床評估有幫助<span
 lang=EN-US>? (114-24) (A) Focused neurologic examination on L4L5S1 (B) Straight
 Leg Raise test (SLRT) (C) Digital rectal examination (DRE) (D) Contralateral
 Straight Leg Raise Test (E) all of the above <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG�Ҧ��ﶵ�Ҧ��U��I�h���{�ɵ����C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：所有選項皆有助於背痛的臨床評估。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>109.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>109.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�w���ʭI�h�f�w��Ų�O�E�_<span lang=EN-US>,</span>�U�C�ˬd��̦����U<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>針對急性背痛病患之鑑別診斷<span lang=EN-US>,</span>下列檢查何者有幫助<span
 lang=EN-US>?(113-16, 110-35, 109) (A) Blood biochemistry, CBC/DC CRP (B) Plain
 radiography, L-spine (C) Computerized tomography, spine (D) Magnetic resonance
 imaging, spine (E) All of the above <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG�Ҧ��ˬd�Ҧ��U���ʭI�h��Ų�O�E�_�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：所有檢查皆有助於急性背痛的鑑別診斷。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>110.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>110.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�Y�I�h</span></span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�f�w�L����~�˩Ϊ��鲧�`<span lang=EN-US>,</span>�U�C�ˬd��̸��L���U<span
+class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>若背痛</span></span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>病患無明顯外傷或肢體異常<span lang=EN-US>,</span>下列檢查何者較無幫助<span
 lang=EN-US>? (108s, 108, 107) (A) Blood chemistry, CBC/DC, CRP (B) Plain
 radiology, KUB (C) Computerized tomography, spine (D) Magnetic resonance
 imaging, spine <br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG����<span lang=EN-US> X </span>��<span lang=EN-US> (KUB) </span>���L����~�˩Ϊ��鲧�`���I�h���U���p�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：腹部<span lang=EN-US> X </span>光<span lang=EN-US> (KUB) </span>對於無明顯外傷或肢體異常的背痛幫助較小。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>111.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>111.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�w���ʭI�h��Ų�O�E�_<span lang=EN-US>,</span>�U�C��̦����U<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>針對急性背痛之鑑別診斷<span lang=EN-US>,</span>下列何者有幫助<span
 lang=EN-US>? (115-18, 112-8, 111) (A) detailed history taking (B) plain
 radiography, L-spine (C) computerized tomography, spine (D) Magnetic resonance
 imaging, spine (E) All of the above <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG�Ҧ��ﶵ�Ҧ��U���ʭI�h��Ų�O�E�_�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：所有選項皆有助於急性背痛的鑑別診斷。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraph style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:
 auto;mso-para-margin-left:24.0pt;mso-add-space:auto;mso-pagination:widow-orphan;
-mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�D�ʯ߭������v���D<span
+mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>主動脈剝離的影像題<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>112.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>112.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̬O�D�ʯ߭���<span lang=EN-US>?(110-39)
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者是主動脈剝離<span lang=EN-US>?(110-39)
 (A) (B) (C) (D) <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�D�ʯ߭������S�x�O��ޥX�{<span class=GramE>�u�ġB����</span>�A��<span lang=EN-US> intima
-flap</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：主動脈剝離的特徵是血管出現<span class=GramE>真腔、假腔</span>，有<span lang=EN-US> intima
+flap</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>113.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>113.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C�v����̬O�D�ʯ߭���<span lang=EN-US>(Aortic
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列影像何者是主動脈剝離<span lang=EN-US>(Aortic
 dissection) ? (108s, 108, 107) (A) (B) (C) (D) <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�D�ʯ߭������S�x�O��ޥX�{<span class=GramE>�u�ġB����</span>�A��<span lang=EN-US> intima
-flap</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：主動脈剝離的特徵是血管出現<span class=GramE>真腔、假腔</span>，有<span lang=EN-US> intima
+flap</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpFirst style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:3'><span style='font-size:13.5pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�ӷ����G<span lang=EN-US>0828-</span>��E<span lang=EN-US>-M33-</span>�ɻ~<span
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>來源六：<span lang=EN-US>0828-</span>急診<span lang=EN-US>-M33-</span>勘誤<span
 lang=EN-US>.pdf<o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpLast style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:4'><span style='mso-bidi-font-size:
-12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>��E�Ϋ歫�g�f�H��e �ҥj�D<span lang=EN-US><o:p></o:p></span></span></p>
+12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>轉診及急重症病人轉送 考古題<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>114.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>114.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�̾�<span class=GramE>��E�k��</span>�̾�<span
-lang=EN-US>,</span>�U�C�ԭz���~<span lang=EN-US>? (A) </span>�Y�S����O�B�z�f�w<span
-lang=EN-US>,</span>�N�ɧ���X<span lang=EN-US>,</span>���ݭn�f��í�w<span lang=EN-US> (B) </span>�ݥ��s����e��|<span
-lang=EN-US> (C) </span>�ݷǳ���E���<span lang=EN-US> (D) </span>�ݦV�a�ݸ�����E���i�୷�I<span
-lang=EN-US> (E) </span>�ݴM�D�A�X���H�����@�H�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>依據<span class=GramE>轉診法源</span>依據<span
+lang=EN-US>,</span>下列敘述有誤<span lang=EN-US>? (A) </span>若沒有能力處理病患<span
+lang=EN-US>,</span>就盡快轉出<span lang=EN-US>,</span>不需要病情穩定<span lang=EN-US> (B) </span>需先連絡後送醫院<span
+lang=EN-US> (C) </span>需準備轉診資料<span lang=EN-US> (D) </span>需向家屬解釋轉診的可能風險<span
+lang=EN-US> (E) </span>需尋求適合的隨車醫護人員 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG��|�L�k���ѾA���v���ɡA�������A���B�m�ϯf��í�w�A�~�i��E�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：醫院無法提供適切治療時，應先做適當處置使病情穩定，才可轉診。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>115.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>115.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�f�w���f�p�̵�������E�ż�<span lang=EN-US>1</span>��<span
-lang=EN-US>,</span>�U�C��̬��u�̾A�X�v���H���H��<span lang=EN-US>? (A) </span>�����v<span
-lang=EN-US> (B) </span>��v<span lang=EN-US> (C) EMT II (D) EMT I (E)</span>�@���@�z�v
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>病患的病況依評估為轉診級數<span lang=EN-US>1</span>級<span
+lang=EN-US>,</span>下列何者為「最適合」的隨車人員<span lang=EN-US>? (A) </span>實習醫師<span
+lang=EN-US> (B) </span>醫師<span lang=EN-US> (C) EMT II (D) EMT I (E)</span>一般護理師
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG��E�ż�<span lang=EN-US> I (</span>�f�p�̦M��<span lang=EN-US>) </span>�H�����@�H��������v�@�W�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：轉診級數<span lang=EN-US> I (</span>病況最危急<span lang=EN-US>) </span>隨車救護人員須有醫師一名。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>116.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>116.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̫D��E�����I<span lang=EN-US>?
-(A) </span>�v�����_<span lang=EN-US> (B) </span>�f�H�ͩR�x�H����<span lang=EN-US> (C) </span>�f�H���W��<span
-class=GramE>�޸��Ʋ�</span><span lang=EN-US> (D) </span>�H�����@�H�����V�m����<span
-lang=EN-US> (E) </span>�H�W�ҬO <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者非轉診的風險<span lang=EN-US>?
+(A) </span>治療中斷<span lang=EN-US> (B) </span>病人生命徵象改變<span lang=EN-US> (C) </span>病人身上的<span
+class=GramE>管路滑脫</span><span lang=EN-US> (D) </span>隨車醫護人員的訓練不足<span
+lang=EN-US> (E) </span>以上皆是 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG�v�����_�B�f�H�ͩR�x�H���ܡB<span class=GramE>�޸��Ʋ�</span>�B�H�����@�H���V�m�������Ҭ���E���I�C<span
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：治療中斷、病人生命徵象改變、<span class=GramE>管路滑脫</span>、隨車醫護人員訓練不足等皆為轉診風險。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>117.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>117.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̫D��E�ɻݦҶq������<span lang=EN-US>?
-(A) </span>�A������|<span lang=EN-US> (B) </span>��E�Z���V�u�V��<span lang=EN-US> (C) </span>��Ǥ��߬��Ĥ@����<span
-lang=EN-US> (D) </span>�V�m�����B�X�A���H���H��<span lang=EN-US> (E) </span>�R�������]�� <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者非轉診時需考量的評估<span lang=EN-US>?
+(A) </span>適切的醫院<span lang=EN-US> (B) </span>轉診距離越短越佳<span lang=EN-US> (C) </span>醫學中心為第一首選<span
+lang=EN-US> (D) </span>訓練足夠且合適的隨車人員<span lang=EN-US> (E) </span>充足的氧氣設備 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG��Ǥ��ߤ��@�w�O<span class=GramE>��E����</span>�A�n��ܾA������|�A�æҶq��E�Z���V�u�V�ΡC<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：醫學中心不一定是<span class=GramE>轉診首選</span>，要選擇適切的醫院，並考量轉診距離越短越佳。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>118.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>118.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̡u�D�v���A����E<span lang=EN-US>?
-(A) </span>�S���p����e��|<span lang=EN-US> (B) </span>�S���ǳƯf�w���<span lang=EN-US> (C) </span>�S��<span
-lang=EN-US> Dr.</span>��<span lang=EN-US> Dr.</span>��Z<span lang=EN-US> (D) </span><span
-class=GramE>�N���g</span>�f�w���y�ܰϰ�Φa����|<span lang=EN-US> (E) </span>�S��������E���I <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者「非」不適當轉診<span lang=EN-US>?
+(A) </span>沒有聯絡後送醫院<span lang=EN-US> (B) </span>沒有準備病患資料<span lang=EN-US> (C) </span>沒有<span
+lang=EN-US> Dr.</span>對<span lang=EN-US> Dr.</span>交班<span lang=EN-US> (D) </span><span
+class=GramE>將輕症</span>病患分流至區域或地區醫院<span lang=EN-US> (E) </span>沒有解釋轉診風險 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span class=GramE>�N���g</span>�f�w���y�ܰϰ�Φa����|�O�A��������������E�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span class=GramE>將輕症</span>病患分流至區域或地區醫院是適當的醫療分級轉診。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>119.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>119.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C�Ť���E�����p<span lang=EN-US>,</span>��̬��̾A�X��<span
-lang=EN-US>? (A) </span>���q�N��i��ʸ�����<span lang=EN-US>,</span>�s�ͨ�O�Ť����@���A���g<span
-lang=EN-US> (B) </span>�ѩ󭸯�޳N�W�i<span lang=EN-US>,</span>�]�����褣�ӷ|�W�[���護�I<span
-lang=EN-US> (C) </span>�Ť�<span class=GramE>��E����</span>�A�X���x���بϥ�<span lang=EN-US>
-(D) EMT-I </span>�Y���L�����V�m<span lang=EN-US>,</span>�i����Ť����@�H��<span lang=EN-US> (E)
-</span>���j�~�˭Y���Y�����ְ���f�w����ĳ�i��Ť���E <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列空中轉診的狀況<span lang=EN-US>,</span>何者為最適合的<span
+lang=EN-US>? (A) </span>離島就醫可近性較不佳<span lang=EN-US>,</span>新生兒是空中救護的適應症<span
+lang=EN-US> (B) </span>由於飛航技術增進<span lang=EN-US>,</span>夜間飛航不太會增加飛航風險<span
+lang=EN-US> (C) </span>空中<span class=GramE>轉診不太</span>適合器官捐贈使用<span lang=EN-US>
+(D) EMT-I </span>若受過相關訓練<span lang=EN-US>,</span>可擔任空中救護人員<span lang=EN-US> (E)
+</span>重大外傷若有嚴重骨盆骨折病患不建議進行空中轉診 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG���q�N��i��ʸ����ΡA�s�ͨ�O�Ť����@���A���g�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：離島就醫可近性較不佳，新生兒是空中救護的適應症。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>120.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>120.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C�ﶵ��̥��T<span lang=EN-US>?(</span>����<span
-lang=EN-US>2</span>��<span lang=EN-US>)(</span>�ۤv�Q�����D�رԭz<span lang=EN-US>,</span>��<span
-class=GramE>�D�F�`�H</span><span lang=EN-US>) (A) </span>���q�N��i��ʸ�����<span
-lang=EN-US>,</span>�s�ͨ�O�Ť����@���A���g<span lang=EN-US> (B) </span>�ѩ󭸯�޳N�W�i<span
-lang=EN-US>,</span>�]�����褣�ӷ|�W�[���護�I<span lang=EN-US> (C) </span>���������ҰϤ��������c��������Ү�<span
-lang=EN-US>,</span>����~�@���Y�i<span lang=EN-US> (D) </span><span class=GramE>�u�W����</span>���ɥi�H���λs�@�f��<span
-lang=EN-US> (E) </span>���@�H�����b�W�Z��<span lang=EN-US>,</span>���K���L�H�ͩR���止�M�I<span
-lang=EN-US>,</span>�ϥκ����@�]�ƩάI�����I��<span lang=EN-US>,</span>�]�i�H�A�Υ��k�B�D�k����������W�w <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列選項何者正確<span lang=EN-US>?(</span>應選<span
+lang=EN-US>2</span>項<span lang=EN-US>)(</span>自己想像的題目敘述<span lang=EN-US>,</span>原<span
+class=GramE>題幹亡佚</span><span lang=EN-US>) (A) </span>離島就醫可近性較不佳<span
+lang=EN-US>,</span>新生兒是空中救護的適應症<span lang=EN-US> (B) </span>由於飛航技術增進<span
+lang=EN-US>,</span>夜間飛航不太會增加飛航風險<span lang=EN-US> (C) </span>必須執行轄區內醫療機構緊急醫療考核<span
+lang=EN-US>,</span>惟兩年一次即可<span lang=EN-US> (D) </span><span class=GramE>線上醫療</span>指導可以不用製作病歷<span
+lang=EN-US> (E) </span>救護人員不在上班時<span lang=EN-US>,</span>為免除他人生命之急迫危險<span
+lang=EN-US>,</span>使用緊急救護設備或施予措施者<span lang=EN-US>,</span>也可以適用民法、刑法緊急避難之規定 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A, E <br>
-</span>�ԸѡG<span lang=EN-US>(A) </span>�s�ͨ�O�Ť����@���A���g�C<span lang=EN-US> (E) </span>���@�H����D�ȶԴ����A�κ�������K�d�W�w�C<span
+</span>答案：<span lang=EN-US>A, E <br>
+</span>詳解：<span lang=EN-US>(A) </span>新生兒是空中救護的適應症。<span lang=EN-US> (E) </span>救護人員於非值勤期間適用緊急避難免責規定。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>121.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>121.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C�ﶵ��̥��T<span lang=EN-US>?(</span>�ۤv�Q�����D�رԭz<span
-lang=EN-US>,</span>��<span class=GramE>�D�F�`�H</span><span lang=EN-US>) (A) </span>�@�z�H�����ﭱ�汵�f�H�Y�i<span
-lang=EN-US>,</span>��v���Υ汵�Z<span lang=EN-US> (B) </span>��E�Z���V�u�V��<span
-lang=EN-US> (C) </span>�f�H��E��Ǥ��߬��Ĥ@����<span lang=EN-US>(second to none) (D) </span>�f�H�M������ӥ������e�f�H�h��e��|<span
-lang=EN-US>,</span>�p����e��|�ä����n<span lang=EN-US> (E)</span><span class=GramE>�b������</span>�i�n�D��|<span
-lang=EN-US>,</span>���f�a<span class=GramE>��</span>�A����|��O�P���p<span lang=EN-US>,</span>���Ӥ��H�ڵ�
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列選項何者正確<span lang=EN-US>?(</span>自己想像的題目敘述<span
+lang=EN-US>,</span>原<span class=GramE>題幹亡佚</span><span lang=EN-US>) (A) </span>護理人員面對面交接病人即可<span
+lang=EN-US>,</span>醫師不用交接班<span lang=EN-US> (B) </span>轉診距離越短越佳<span
+lang=EN-US> (C) </span>病人轉診醫學中心為第一首選<span lang=EN-US>(second to none) (D) </span>病人危急時應該先妥善送病人去後送醫院<span
+lang=EN-US>,</span>聯絡後送醫院並不重要<span lang=EN-US> (E)</span><span class=GramE>在場親屬</span>可要求轉院<span
+lang=EN-US>,</span>但病家<span class=GramE>不</span>瞭解醫院能力與狀況<span lang=EN-US>,</span>應該予以拒絕
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG��E�Z���V�u�V�ΡA�H��ֹB�e�ɶ��C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：轉診距離越短越佳，以減少運送時間。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraph style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:
 auto;mso-para-margin-left:24.0pt;mso-add-space:auto;mso-pagination:widow-orphan;
-mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�N�ѧ��ܪ������P�B�m
-�������D<span lang=EN-US> (</span>�D����D<span lang=EN-US>)<o:p></o:p></span></span></p>
+mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>意識改變的評估與處置
+黃金考題<span lang=EN-US> (</span>非選擇題<span lang=EN-US>)<o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>122.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>122.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�@</span></span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�f�H�Y�q�x��<span lang=EN-US>,</span>�Y���ֲ֪�<span
-lang=EN-US>,</span>�N�ѧ���<span lang=EN-US>,</span>�������C<span lang=EN-US>. <br>
+class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>一</span></span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>病人吃電台藥<span lang=EN-US>,</span>吃完累累的<span
+lang=EN-US>,</span>意識改變<span lang=EN-US>,</span>血壓偏低<span lang=EN-US>. <br>
 <br>
-</span>���סG�ǤW�����D<span lang=EN-US>,</span>�����Y���T�J<span lang=EN-US>,</span>��M<span
-lang=EN-US> drop,</span>�ܦ�<span lang=EN-US> adrenal insufficiency,</span>�ҥH<span
-lang=EN-US> cortisol </span>�����y���W�z���� <span lang=EN-US><br>
-</span>�ԸѡG�����A�����T�J���M���ľɭP���ǤW���\�ण���C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：腎上腺問題<span lang=EN-US>,</span>長期吃類固醇<span lang=EN-US>,</span>突然<span
+lang=EN-US> drop,</span>變成<span lang=EN-US> adrenal insufficiency,</span>所以<span
+lang=EN-US> cortisol </span>不足造成上述情形 <span lang=EN-US><br>
+</span>詳解：長期服用類固醇後突然停藥導致的腎上腺功能不足。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>123.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>123.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>29</span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���k�ʾ����ƬG<span lang=EN-US>,</span>�˴��䯫�g�Ǫ��A�o�{<span
-lang=EN-US>,</span>�f�w��k�h��E�ȯ�o�X�n��<span lang=EN-US>,</span>���馳���Y�������L�k�w��<span
-lang=EN-US>,</span>�B������k�h��E�ɤ~�i�}�C�аݨ�<span lang=EN-US> GCS (Glasgow coma scale)</span>�������G����<span
-lang=EN-US>?(110</span>�B<span lang=EN-US>111</span>�B<span lang=EN-US>113</span>�B<span
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>29</span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>歲男性機車事故<span lang=EN-US>,</span>檢測其神經學狀態發現<span
+lang=EN-US>,</span>病患對疼痛刺激僅能發出聲音<span lang=EN-US>,</span>肢體有收縮反應但無法定位<span
+lang=EN-US>,</span>且眼睛於疼痛刺激時才張開。請問其<span lang=EN-US> GCS (Glasgow coma scale)</span>評估結果為何<span
+lang=EN-US>?(110</span>、<span lang=EN-US>111</span>、<span lang=EN-US>113</span>、<span
 lang=EN-US>114) <br>
 <br>
-</span>���סG<span lang=EN-US>E2V2M4 <br>
-</span>�ԸѡG������k�h��E�~�i�}<span lang=EN-US> (E2)</span>�F��k�h�ȯ�o�X�D�u<span lang=EN-US>
-(V2)</span>�F�����k�h�����Y�������L�k�w��<span lang=EN-US> (M4)</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E2V2M4 <br>
+</span>詳解：眼睛對疼痛刺激才張開<span lang=EN-US> (E2)</span>；對疼痛僅能發出呻吟<span lang=EN-US>
+(V2)</span>；肢體對疼痛有收縮反應但無法定位<span lang=EN-US> (M4)</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>124.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>124.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�@�W�G�Q�����k�ʾ����M�h�]���װe�ܫ�E�C�_��b���ײ{���N�ѲM��<span
-lang=EN-US>,</span>���@���e<span class=GramE>��</span>�~����M�f�p����<span lang=EN-US>,</span>�f�w�}�l���ͷN��<span
-class=GramE>���M�s��</span>���C�e�ܫ�E��<span lang=EN-US>,</span>�f�w�z���ˬd�o�{<span
-lang=EN-US>,</span>�k�������X�j�M��������L�O<span lang=EN-US>,GCS</span>������<span
-lang=EN-US>E2V1M3</span>�C�аݸӯf�H���U�ӲĤ@�B���u���p��B�m<span lang=EN-US>? (A)</span>�w���Y���q���_�h���y<span
-lang=EN-US> (B)</span>�|�E���g�~��æw�Ƹ�����N���d<span lang=EN-US> (C)</span>�i���ޤ�<span
-class=GramE>�޴��ޥH</span>�O�@�I�l�D<span lang=EN-US> (D)</span>�إ��R�ߺ޸�<span lang=EN-US>,</span>�I��<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>一名二十五歲女性機車騎士因車禍送至急診。起初在車禍現場意識清醒<span
+lang=EN-US>,</span>救護車送<span class=GramE>醫</span>途中突然病況改變<span lang=EN-US>,</span>病患開始產生意識<span
+class=GramE>不清叫不</span>醒。送至急診時<span lang=EN-US>,</span>病患理學檢查發現<span
+lang=EN-US>,</span>右側瞳孔擴大和左側肢體無力<span lang=EN-US>,GCS</span>評估為<span
+lang=EN-US>E2V1M3</span>。請問該病人接下來第一步應優先如何處置<span lang=EN-US>? (A)</span>安排頭部電腦斷層掃描<span
+lang=EN-US> (B)</span>會診神經外科並安排腦部手術探查<span lang=EN-US> (C)</span>進行氣管內<span
+class=GramE>管插管以</span>保護呼吸道<span lang=EN-US> (D)</span>建立靜脈管路<span lang=EN-US>,</span>施打<span
 lang=EN-US>Mannitol 1 g/Kg <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>GCS E2V1M3 </span>�ݩ���g�A���u���i���ޤ�<span class=GramE>�޴��ޥH</span>�O�@�I�l�D�C<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>GCS E2V1M3 </span>屬於昏迷，應優先進行氣管內<span class=GramE>管插管以</span>保護呼吸道。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>125.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>125.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>24</span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���k�ʳQ�o�{�N�Ѥ��M�Ӱe�ܫ�E<span
-lang=EN-US>,</span>����{�����թ�j<span lang=EN-US>,</span>���y�_Ÿ<span lang=EN-US>,</span>���g�٦פϮg�W�j<span
-lang=EN-US>,</span>���m�_��<span lang=EN-US>,</span>����<span lang=EN-US>
-190/108mmHg,</span>�߸�<span lang=EN-US>126</span>��<span lang=EN-US>/min,</span>���<span
-lang=EN-US> 39�J,</span>�U�C�E�_��̸����i��<span lang=EN-US>? (A)Cholinergic toxidromes
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>24</span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>歲女性被發現意識不清而送至急診<span
+lang=EN-US>,</span>其表現為瞳孔放大<span lang=EN-US>,</span>眼球震顫<span lang=EN-US>,</span>神經肌肉反射增強<span
+lang=EN-US>,</span>腹瀉冒汗<span lang=EN-US>,</span>血壓<span lang=EN-US>
+190/108mmHg,</span>心跳<span lang=EN-US>126</span>次<span lang=EN-US>/min,</span>體溫<span
+lang=EN-US> 39℃,</span>下列診斷何者較不可能<span lang=EN-US>? (A)Cholinergic toxidromes
 (B)Sympathomimetics (C)Serotonin syndrome (D)Neuroleptic Malignant Syndrome <br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�f�H���{�����թ�j�B�߸��[�֡B�������A�P<span lang=EN-US> Cholinergic toxidromes (</span>�����Y�p�B�߸��C<span
-lang=EN-US>)</span>���šC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：病人表現為瞳孔放大、心跳加快、高血壓，與<span lang=EN-US> Cholinergic toxidromes (</span>瞳孔縮小、心跳慢<span
+lang=EN-US>)</span>不符。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>126.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>126.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>60</span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���k��<span lang=EN-US>,1</span>�p�ɫe��M�k������L�O<span
-lang=EN-US>,</span>����<span lang=EN-US> 200/120mmHg,</span>���@��<span lang=EN-US>95%,</span>���<span
-lang=EN-US> 38.1�J</span>�C�q���_�h��ܵL�`���X��<span lang=EN-US>,</span>�g�|�E���g����v��<span
-lang=EN-US>,</span>�E�_����ʯʦ�ʤ���<span lang=EN-US>,</span>�U�C��̱ԭz���A��<span
-lang=EN-US>? (A)</span>�f�H�Y�P�N������귻�Ѿ��v��<span lang=EN-US>,</span>�ݥ����������Ī�<span
-lang=EN-US>,</span>�Y���Y������<span lang=EN-US>&gt; 185mmHg </span>�N���ॴ��귻�Ѿ��C<span
-lang=EN-US> (B)</span>�f�H������귻�Ѿ��v����<span lang=EN-US>,</span>���b<span lang=EN-US>24</span>�p�ɤ�����<span
-lang=EN-US> Aspirin,</span>��ֵu�����A�����������v�C<span lang=EN-US> (C)</span>�o�N�����`�Ͳz����<span
-lang=EN-US>,</span>�����h�N<span lang=EN-US>,</span>�����M�䦳�L��b�P�V<span lang=EN-US>,</span>���n�ɵ����ܥͯ��C<span
-lang=EN-US> (D)</span>���ѻ�ɺ޵������<span lang=EN-US>,</span>�n���������@�צb<span
-lang=EN-US>98%</span>�H�W<span lang=EN-US>,</span>�קK�����i�@�B�ʮ�C <span lang=EN-US><br>
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>60</span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>歲男性<span lang=EN-US>,1</span>小時前突然右側肢體無力<span
+lang=EN-US>,</span>血壓<span lang=EN-US> 200/120mmHg,</span>血氧濃度<span lang=EN-US>95%,</span>體溫<span
+lang=EN-US> 38.1℃</span>。電腦斷層顯示無顱內出血<span lang=EN-US>,</span>經會診神經科醫師後<span
+lang=EN-US>,</span>診斷為急性缺血性中風<span lang=EN-US>,</span>下列何者敘述較適當<span
+lang=EN-US>? (A)</span>病人若同意接受血栓溶解劑治療<span lang=EN-US>,</span>需先給予降壓藥物<span
+lang=EN-US>,</span>若收縮壓持續<span lang=EN-US>&gt; 185mmHg </span>就不能打血栓溶解劑。<span
+lang=EN-US> (B)</span>病人接受血栓溶解劑治療後<span lang=EN-US>,</span>應在<span lang=EN-US>24</span>小時內給予<span
+lang=EN-US> Aspirin,</span>減少短期內再次中風的機率。<span lang=EN-US> (C)</span>發燒為正常生理反應<span
+lang=EN-US>,</span>不須退燒<span lang=EN-US>,</span>但須尋找有無潛在感染<span lang=EN-US>,</span>必要時給予抗生素。<span
+lang=EN-US> (D)</span>應由鼻導管給予氧氣<span lang=EN-US>,</span>積極維持血氧濃度在<span
+lang=EN-US>98%</span>以上<span lang=EN-US>,</span>避免腦部進一步缺氧。 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�I��<span lang=EN-US> rt-PA </span>�v����ʯʦ�ʤ����e�A<span class=GramE>���Y��������</span>�b<span
-lang=EN-US> 185 mmHg </span>�H�U�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：施打<span lang=EN-US> rt-PA </span>治療急性缺血性中風前，<span class=GramE>收縮壓須控制</span>在<span
+lang=EN-US> 185 mmHg </span>以下。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraph style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:
 auto;mso-para-margin-left:24.0pt;mso-add-space:auto;mso-pagination:widow-orphan;
-mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�N�ѧ��ܪ������P�B�m
-�ҥj�D<span lang=EN-US><o:p></o:p></span></span></p>
+mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>意識改變的評估與處置
+考古題<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>127.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>127.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�@��æ���|�e<span lang=EN-US>2</span>�p�ɶ}�l�k��L�O��<span
-lang=EN-US>70</span>���w��<span lang=EN-US>,</span>���g���ˬd<span lang=EN-US> NIH
-Stroke Scale/ Score (NIHSS)</span>��<span lang=EN-US>10</span>��<span lang=EN-US>,</span>�����q���_�h��ܨS���X���H�Ψ�L���`<span
-lang=EN-US>,</span>�w�̨S�������귻�Ѿ����T�үg<span lang=EN-US>,</span>�U�C��̹�ӯf�w�O�̨Ϊ��v��<span
-lang=EN-US>?(110) (111) (A) 24 </span>�p�ɤ����ϥΦ�귻�Ѿ��v��<span lang=EN-US> (B) </span>�ɧֵ����w����귻�Ѿ�<span
-lang=EN-US> (C) </span>�w�Ƹ����ֺϦ@���ˬd�õ��ݵ��G<span lang=EN-US> (D)</span>���W�J���믫��f�� <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>一位疑似到院前<span lang=EN-US>2</span>小時開始右手無力的<span
+lang=EN-US>70</span>歲患者<span lang=EN-US>,</span>神經學檢查<span lang=EN-US> NIH
+Stroke Scale/ Score (NIHSS)</span>為<span lang=EN-US>10</span>分<span lang=EN-US>,</span>腦部電腦斷層顯示沒有出血跡象或其他異常<span
+lang=EN-US>,</span>患者沒有任何血栓溶解劑的禁忌症<span lang=EN-US>,</span>下列何者對該病患是最佳的治療<span
+lang=EN-US>?(110) (111) (A) 24 </span>小時內不使用血栓溶解劑治療<span lang=EN-US> (B) </span>盡快給予針劑血栓溶解劑<span
+lang=EN-US> (C) </span>安排腦部核磁共振檢查並等待結果<span lang=EN-US> (D)</span>馬上入住精神科病房 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�ŦX<span class=GramE>�ɶ������B</span>�L�T�үg����ʯʦ�ʤ����w�̡A���ɧֵ����w����귻�Ѿ��C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：符合<span class=GramE>時間窗內且</span>無禁忌症的急性缺血性中風患者，應盡快給予針劑血栓溶解劑。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>128.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>128.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����f�w�N�Ѥ��M���ˬd�P�B�m��̿��~<span
-lang=EN-US>?(110)(111)(112) (A) </span>���˴���}��<span lang=EN-US> (B)</span>�i�w�Ƹ����q���_�h<span
-class=GramE>�κϮ��y</span>�v�ˬd<span lang=EN-US> (C) </span>�ݰ�<span lang=EN-US>12 </span>�ɵ{�߹q��<span
-lang=EN-US> (D) </span>���˴��夤�q�ѽ�O�_�����`<span lang=EN-US> (E) </span>�ߨ�w�Ƹy�լ���ˬd <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於病患意識不清的檢查與處置何者錯誤<span
+lang=EN-US>?(110)(111)(112) (A) </span>需檢測血糖值<span lang=EN-US> (B)</span>可安排腦部電腦斷層<span
+class=GramE>或磁振造</span>影檢查<span lang=EN-US> (C) </span>需做<span lang=EN-US>12 </span>導程心電圖<span
+lang=EN-US> (D) </span>需檢測血中電解質是否有異常<span lang=EN-US> (E) </span>立刻安排腰椎穿刺檢查 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG�h�ä��ϯ��g�P�V�A�ݥ��ư��`�����ɰ������D��A�~�w�Ƹy�լ��C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：懷疑中樞神經感染，需先排除顱內壓升高等問題後，才安排腰椎穿刺。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>129.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>129.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C����N�ѧ��ܱԭz<span lang=EN-US>,</span>��̿��~<span
-lang=EN-US>?(113)(114) (A)</span>�����i��y��<span lang=EN-US> cerebral edema </span>�y���N�ѧ���<span
-lang=EN-US> (B) </span>�i�w�Ƹ����q���_�h<span class=GramE>�κϮ��y</span>�v�ˬd<span
-lang=EN-US> (C) </span>��ʤ��f�w<span lang=EN-US>,</span>�Y��G����}��<span lang=EN-US>&gt;185mg/dL,</span>��ĳ�}�l�ϥίخq���v��<span
-lang=EN-US> (D) </span>���w�O�Ѥj���ǽ�ӭM��o�ʤ����`��q�ҳy�����{�ɯg��<span lang=EN-US>,</span>�f�w�`�����H�N�ѧ���<span
-lang=EN-US> (E) </span>�f�w�ݰ��٤O���դ���<span lang=EN-US>(Manual Muscle Testing)</span>�ӵ�����B�ʯ��g�\��<span
-lang=EN-US>:</span>�˴����G�����N���٤O���`<span lang=EN-US>,</span>�@���N���٦׵L�O�L�k�B�� <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列關於意識改變敘述<span lang=EN-US>,</span>何者錯誤<span
+lang=EN-US>?(113)(114) (A)</span>中暑可能造成<span lang=EN-US> cerebral edema </span>造成意識改變<span
+lang=EN-US> (B) </span>可安排腦部電腦斷層<span class=GramE>或磁振造</span>影檢查<span
+lang=EN-US> (C) </span>急性中病患<span lang=EN-US>,</span>若血液中血糖值<span lang=EN-US>&gt;185mg/dL,</span>建議開始使用胰島素治療<span
+lang=EN-US> (D) </span>癲癇是由大腦灰質細胞突發性不正常放電所造成的臨床症狀<span lang=EN-US>,</span>病患常有伴隨意識改變<span
+lang=EN-US> (E) </span>病患需做肌力測試分級<span lang=EN-US>(Manual Muscle Testing)</span>來評估其運動神經功能<span
+lang=EN-US>:</span>檢測結果六分代表肌力正常<span lang=EN-US>,</span>一分代表肌肉無力無法運動 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG�٤O���դ���<span lang=EN-US> (MMT) </span>�����O�����A�D�����C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：肌力測試分級<span lang=EN-US> (MMT) </span>滿分是五分，非六分。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>130.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>130.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����f�w�N�Ѥ��M��Ų�O�E�_�ά����z���ˬd<span
-lang=EN-US>,</span>��̿��~<span lang=EN-US>?(110)(111) (A) </span>��<span
-class=GramE>��u�ΧC��u���i��</span>�y���N�Ѥ��M<span lang=EN-US> (B) </span>�Ī����r�i��|�y���N�Ѥ��M<span
-lang=EN-US> (C) </span>�٤O���դ���<span lang=EN-US>(Manual Muscle Testing):</span>���������N���٤O���`<span
-lang=EN-US> (D) </span>�z���ˬd<span lang=EN-US> Kernig's sign </span>�H��<span
-lang=EN-US> Brudzinski's sign </span>�ӷP�׫ܰ�<span lang=EN-US>,</span>���S���ʤ���<span
-lang=EN-US> (E) Generalized seizures </span>�N���۱w�̦b�o�@���L�{�����N�ѳॢ <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於病患意識不清的鑑別診斷及相關理學檢查<span
+lang=EN-US>,</span>何者錯誤<span lang=EN-US>?(110)(111) (A) </span>高<span
+class=GramE>血鈉或低血鈉都可能</span>造成意識不清<span lang=EN-US> (B) </span>藥物中毒可能會造成意識不清<span
+lang=EN-US> (C) </span>肌力測試分級<span lang=EN-US>(Manual Muscle Testing):</span>滿分五分代表肌力正常<span
+lang=EN-US> (D) </span>理學檢查<span lang=EN-US> Kernig's sign </span>以及<span
+lang=EN-US> Brudzinski's sign </span>敏感度很高<span lang=EN-US>,</span>但特異性不高<span
+lang=EN-US> (E) Generalized seizures </span>代表著患者在發作的過程中有意識喪失 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span lang=EN-US>Kernig's sign </span>�H��<span lang=EN-US>
-Brudzinski's sign </span>�ӷP�פ����A���S���ʫܰ��C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span lang=EN-US>Kernig's sign </span>以及<span lang=EN-US>
+Brudzinski's sign </span>敏感度不高，但特異性很高。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>131.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>131.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�b��E�Ǹ�<span lang=EN-US>,</span>�@��<span
-lang=EN-US>52</span>���k��<span class=GramE>�D�D�ݴe</span><span lang=EN-US>,</span>���b���ݰ��߹q�Ϯ�<span
-lang=EN-US>,</span>��M�N�ѧ���<span lang=EN-US>,</span>�y��o<span class=GramE>��</span><span
-lang=EN-US>,</span>�ݮ���<span lang=EN-US>(gasp)</span>�I<span lang=EN-US>,</span>�s����<span
-lang=EN-US>,</span>�Y�A�O�Ĥ@�ӵo�{�즹�f�w����v<span lang=EN-US>,</span>��ӯf�w�̨Ϊ��u���B�m���ӬO<span
-lang=EN-US>?(112)(113) (114) (A) </span>�ߨ�j�s�Фj�a������<span lang=EN-US>,</span>�M��<span
-class=GramE>�}�l����</span><span lang=EN-US>(CPR) (B) </span>�ߨ謰�L��<span lang=EN-US>
-12-lead EKG (C) </span>�ߨ赹�����@�׮��<span lang=EN-US>,BVM bagging (D) </span>�ߨ襴�}�I�l�D<span
-lang=EN-US>,</span>��m��ޤ���<span lang=EN-US> (E) </span>�ߨ赹���hŸ�q��<span lang=EN-US>(200J)
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>在急診室裡<span lang=EN-US>,</span>一位<span
+lang=EN-US>52</span>歲男性<span class=GramE>主訴胸悶</span><span lang=EN-US>,</span>正在等待做心電圖時<span
+lang=EN-US>,</span>突然意識改變<span lang=EN-US>,</span>臉色發<span class=GramE>紺</span><span
+lang=EN-US>,</span>喘息式<span lang=EN-US>(gasp)</span>呼<span lang=EN-US>,</span>叫不醒<span
+lang=EN-US>,</span>若你是第一個發現到此病患的醫師<span lang=EN-US>,</span>對該病患最佳的優先處置應該是<span
+lang=EN-US>?(112)(113) (114) (A) </span>立刻大叫請大家來幫忙<span lang=EN-US>,</span>然後<span
+class=GramE>開始壓胸</span><span lang=EN-US>(CPR) (B) </span>立刻為他做<span lang=EN-US>
+12-lead EKG (C) </span>立刻給予高濃度氧氣<span lang=EN-US>,BVM bagging (D) </span>立刻打開呼吸道<span
+lang=EN-US>,</span>放置氣管內管<span lang=EN-US> (E) </span>立刻給予去顫電擊<span lang=EN-US>(200J)
 <br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG���̴`�s�s<span lang=EN-US> CAB </span>�y�{�A�ߧY�M�D��U��<span class=GramE>�}�l����</span><span
-lang=EN-US> (</span>�ĤG<span class=GramE>��</span>�s�M<span lang=EN-US> C)</span>�C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：應依循叫叫<span lang=EN-US> CAB </span>流程，立即尋求協助並<span class=GramE>開始壓胸</span><span
+lang=EN-US> (</span>第二<span class=GramE>個</span>叫和<span lang=EN-US> C)</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>132.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>132.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����f�w�N�Ѥ��M��Ų�O�E�_�ά����z���ˬd<span
-lang=EN-US>,</span>��̿��~<span lang=EN-US>?(112)(114) (A) </span>�Y�h�ïf�w�����ϯ��g�P�V<span
-lang=EN-US>,</span>����y�լ���ˬd�e<span lang=EN-US>,</span>�����ư������X����`�����ɰ������D��A����<span
-lang=EN-US> (B) </span>�����E���t��<span lang=EN-US>(reticular activating system)</span>����<span
-class=GramE>�F��������</span>�������g�ӭM�M���g�ֺ��۲V�������c<span lang=EN-US> (C) </span>��G����}�ȶW�L<span
-lang=EN-US> 500mg/dL </span>�άO�p��<span lang=EN-US> 60mg/dL,</span>���f�w�i��|���������������{�ɪ��{<span
-lang=EN-US> (D) </span>�z���ˬd<span lang=EN-US> Kernig's sign </span>�H��<span
-lang=EN-US> Brudzinski's sign </span>�ӷP�׫ܰ�<span lang=EN-US>,</span>���S���ʤ���<span
-lang=EN-US> (E) </span>���w�o�@��<span lang=EN-US> Generalized seizures </span>�N���۱w�̦b�o�@���L�{�����N�ѳॢ
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於病患意識不清的鑑別診斷及相關理學檢查<span
+lang=EN-US>,</span>何者錯誤<span lang=EN-US>?(112)(114) (A) </span>若懷疑病患為中樞神經感染<span
+lang=EN-US>,</span>執行腰椎穿刺檢查前<span lang=EN-US>,</span>應先排除腦部出血或顱內壓升高的問題後再執行<span
+lang=EN-US> (B) </span>網狀激活系統<span lang=EN-US>(reticular activating system)</span>為腦<span
+class=GramE>幹腹測中心</span>部分神經細胞和神經纖維相混雜的結構<span lang=EN-US> (C) </span>血液中血糖值超過<span
+lang=EN-US> 500mg/dL </span>或是小於<span lang=EN-US> 60mg/dL,</span>此病患可能會有類似腦中風的臨床表現<span
+lang=EN-US> (D) </span>理學檢查<span lang=EN-US> Kernig's sign </span>以及<span
+lang=EN-US> Brudzinski's sign </span>敏感度很高<span lang=EN-US>,</span>但特異性不高<span
+lang=EN-US> (E) </span>癲癇發作中<span lang=EN-US> Generalized seizures </span>代表著患者在發作的過程中有意識喪失
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span lang=EN-US>Kernig's sign </span>��<span lang=EN-US> Brudzinski's
-sign </span>�ӷP�פ����A���S���ʫܰ��C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span lang=EN-US>Kernig's sign </span>及<span lang=EN-US> Brudzinski's
+sign </span>敏感度不高，但特異性很高。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>133.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>133.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>29 </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���k�ʾ����ƬG<span lang=EN-US>,</span>�˴��䯫�g�Ǫ��A�o�{<span
-lang=EN-US>,</span>�f�w��k�h��E�ȯ�o�X�n��<span lang=EN-US>,</span>���馳���Y�������L�k�w��<span
-lang=EN-US>,</span>�B������k�h��E�ɤ~�i�}�C�аݨ�<span lang=EN-US> GCS (Glasgow coma scale)</span>�������G����<span
-lang=EN-US>?(</span>�������D�����ҥj�ﶵ�S���秹�ҥH�ĥΰݵ��D<span lang=EN-US>)(115) <br>
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>29 </span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>歲男性機車事故<span lang=EN-US>,</span>檢測其神經學狀態發現<span
+lang=EN-US>,</span>病患對疼痛刺激僅能發出聲音<span lang=EN-US>,</span>肢體有收縮反應但無法定位<span
+lang=EN-US>,</span>且眼睛於疼痛刺激時才張開。請問其<span lang=EN-US> GCS (Glasgow coma scale)</span>評估結果為何<span
+lang=EN-US>?(</span>黃金考題有但考古選項沒有拍完所以採用問答題<span lang=EN-US>)(115) <br>
 <br>
-</span>���סG<span lang=EN-US>E2V2M4 <br>
-</span>�ԸѡG������k�h��E�~�i�}<span lang=EN-US> (E2)</span>�F��k�h�ȯ�o�X�D�u<span lang=EN-US>
-(V2)</span>�F�����k�h�����Y�������L�k�w��<span lang=EN-US> (M4)</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E2V2M4 <br>
+</span>詳解：眼睛對疼痛刺激才張開<span lang=EN-US> (E2)</span>；對疼痛僅能發出呻吟<span lang=EN-US>
+(V2)</span>；肢體對疼痛有收縮反應但無法定位<span lang=EN-US> (M4)</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>134.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>134.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�@�W�G�Q�����k�ʾ����M�h�]���װe�ܫ�E�C�_��b���ײ{���N�ѲM��<span
-lang=EN-US>,</span>���@���e<span class=GramE>��</span>�~����M�f�p����<span lang=EN-US>,</span>�f�w�}�l���ͷN��<span
-class=GramE>���M�s��</span>���C�e�ܫ�E��<span lang=EN-US>,</span>�f�w�z���ˬd�o�{<span
-lang=EN-US>,</span>�k�������X�j�M��������L�O<span lang=EN-US>,GCS</span>������<span
-lang=EN-US>E2V1M3</span>�C�аݸӯf�H���U�ӲĤ@�B���u���p��B�m<span lang=EN-US>?(115) (A) </span>�w���Y���q���_�h���y<span
-lang=EN-US> (B) </span>�|�E���g�~��æw�Ƹ�����N���d<span lang=EN-US> (C) </span>�i���ޤ�<span
-class=GramE>�޴��ޥH</span>�O�@�I�l�D<span lang=EN-US> (D) </span>�إ��R�ߺ޸�<span
-lang=EN-US>,</span>�I��<span lang=EN-US>Mannitol 1 g/Kg <br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>一名二十五歲女性機車騎士因車禍送至急診。起初在車禍現場意識清醒<span
+lang=EN-US>,</span>救護車送<span class=GramE>醫</span>途中突然病況改變<span lang=EN-US>,</span>病患開始產生意識<span
+class=GramE>不清叫不</span>醒。送至急診時<span lang=EN-US>,</span>病患理學檢查發現<span
+lang=EN-US>,</span>右側瞳孔擴大和左側肢體無力<span lang=EN-US>,GCS</span>評估為<span
+lang=EN-US>E2V1M3</span>。請問該病人接下來第一步應優先如何處置<span lang=EN-US>?(115) (A) </span>安排頭部電腦斷層掃描<span
+lang=EN-US> (B) </span>會診神經外科並安排腦部手術探查<span lang=EN-US> (C) </span>進行氣管內<span
+class=GramE>管插管以</span>保護呼吸道<span lang=EN-US> (D) </span>建立靜脈管路<span
+lang=EN-US>,</span>施打<span lang=EN-US>Mannitol 1 g/Kg <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>GCS E2V1M3 </span>���g�A���u���i���ޤ�<span class=GramE>�޴��ޥH</span>�O�@�I�l�D�C<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>GCS E2V1M3 </span>昏迷，應優先進行氣管內<span class=GramE>管插管以</span>保護呼吸道。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>135.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>135.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>60 </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���k��<span lang=EN-US>,1</span>�p�ɫe��M�k������L�O<span
-lang=EN-US>,</span>����<span lang=EN-US>200/120mmHg,</span>���@��<span lang=EN-US>95%,</span>���<span
-lang=EN-US> 38.1�J</span>�C�q���_�h��ܵL�`���X��<span lang=EN-US>,</span>�g�|�E���g����v��<span
-lang=EN-US>,</span>�E�_����ʯʦ�ʤ���<span lang=EN-US>,</span>�U�C��̱ԭz���A��<span
-lang=EN-US>?(115) (A) </span>�f�H�Y�P�N������귻�Ѿ��v��<span lang=EN-US>,</span>�ݥ����������Ī�<span
-lang=EN-US>,</span>�Y���Y������<span lang=EN-US>&gt; 185mmHg </span>�N���ॴ��귻�Ѿ��C<span
-lang=EN-US> (B) </span>�f�H������귻�Ѿ��v����<span lang=EN-US>,</span>���b<span lang=EN-US>24</span>�p�ɤ�����<span
-lang=EN-US> Aspirin,</span>��ֵu�����A�����������v�C<span lang=EN-US> (C) </span>�o�N�����`�Ͳz����<span
-lang=EN-US>,</span>�����h�N<span lang=EN-US>,</span>�����M�䦳�L��b�P�V<span lang=EN-US>,</span>���n�ɵ����ܥͯ��C<span
-lang=EN-US> (D) </span>���ѻ�ɺ޵������<span lang=EN-US>,</span>�n���������@�צb<span
-lang=EN-US>98%</span>�H�W<span lang=EN-US>,</span>�קK�����i�@�B�ʮ�C <span lang=EN-US><br>
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>60 </span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>歲男性<span lang=EN-US>,1</span>小時前突然右側肢體無力<span
+lang=EN-US>,</span>血壓<span lang=EN-US>200/120mmHg,</span>血氧濃度<span lang=EN-US>95%,</span>體溫<span
+lang=EN-US> 38.1℃</span>。電腦斷層顯示無顱內出血<span lang=EN-US>,</span>經會診神經科醫師後<span
+lang=EN-US>,</span>診斷為急性缺血性中風<span lang=EN-US>,</span>下列何者敘述較適當<span
+lang=EN-US>?(115) (A) </span>病人若同意接受血栓溶解劑治療<span lang=EN-US>,</span>需先給予降壓藥物<span
+lang=EN-US>,</span>若收縮壓持續<span lang=EN-US>&gt; 185mmHg </span>就不能打血栓溶解劑。<span
+lang=EN-US> (B) </span>病人接受血栓溶解劑治療後<span lang=EN-US>,</span>應在<span lang=EN-US>24</span>小時內給予<span
+lang=EN-US> Aspirin,</span>減少短期內再次中風的機率。<span lang=EN-US> (C) </span>發燒為正常生理反應<span
+lang=EN-US>,</span>不須退燒<span lang=EN-US>,</span>但須尋找有無潛在感染<span lang=EN-US>,</span>必要時給予抗生素。<span
+lang=EN-US> (D) </span>應由鼻導管給予氧氣<span lang=EN-US>,</span>積極維持血氧濃度在<span
+lang=EN-US>98%</span>以上<span lang=EN-US>,</span>避免腦部進一步缺氧。 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�I��<span lang=EN-US> rt-PA </span>�v����ʯʦ�ʤ����e�A<span class=GramE>���Y��������</span>�b<span
-lang=EN-US> 185 mmHg </span>�H�U�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：施打<span lang=EN-US> rt-PA </span>治療急性缺血性中風前，<span class=GramE>收縮壓須控制</span>在<span
+lang=EN-US> 185 mmHg </span>以下。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpFirst style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:3'><span style='font-size:13.5pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�ӷ��C�G<span lang=EN-US>0828-</span>��E<span lang=EN-US>-M12.pdf<o:p></o:p></span></span></p>
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>來源七：<span lang=EN-US>0828-</span>急診<span lang=EN-US>-M12.pdf<o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpLast style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:4'><span style='mso-bidi-font-size:
-12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�S�w���r�ҥj�D<span lang=EN-US><o:p></o:p></span></span></p>
+12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>特定中毒考古題<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>136.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>136.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���Y��<span lang=EN-US>70</span>�������k�æ��ܤJ�Q�U�r������<span
-lang=EN-US>,</span>�]����<span class=GramE>�O</span>�_�a�`��E�N��C�ھگf�H<span class=GramE>�D�D�ܤU</span>�����ƺæ��U���ź��G��<span
-lang=EN-US>,</span>�ܤU��h�����ߤιæR���g��<span lang=EN-US>,</span>��v�h�ïf�H���ک�<span
-class=GramE>��</span><span lang=EN-US>(paraquat)</span>���󾯤��r<span lang=EN-US>,</span>�]�����H<span
-lang=EN-US> sodium dithionite </span>�վ��i��ک�<span class=GramE>��</span>�w�ʸ���C�аݷ��[�J�վ��᧿�G�X�{�U�C����C�⬰���ʤ���<span
-lang=EN-US>?(109-50,110) (A) </span>����<span lang=EN-US> (B) </span>�Ǧ�<span
-lang=EN-US> (C) </span>����<span lang=EN-US> (D) </span>�Ŧ�<span lang=EN-US> (E) </span>�H�W�ҫD
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>有某位<span lang=EN-US>70</span>歲的婦女疑似喝入被下毒之飲料<span
+lang=EN-US>,</span>因此到<span class=GramE>臺</span>北榮總急診就醫。根據病人<span class=GramE>主訴喝下</span>的飲料疑似摻有藍綠色液體<span
+lang=EN-US>,</span>喝下後則有噁心及嘔吐等症狀<span lang=EN-US>,</span>醫師懷疑病人為巴拉<span
+class=GramE>刈</span><span lang=EN-US>(paraquat)</span>除草劑中毒<span lang=EN-US>,</span>因此擬以<span
+lang=EN-US> sodium dithionite </span>試劑進行巴拉<span class=GramE>刈</span>定性試驗。請問當加入試劑後尿液出現下列何種顏色為陽性反應<span
+lang=EN-US>?(109-50,110) (A) </span>紅色<span lang=EN-US> (B) </span>灰色<span
+lang=EN-US> (C) </span>黃色<span lang=EN-US> (D) </span>藍色<span lang=EN-US> (E) </span>以上皆非
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�ک�<span class=GramE>��</span>�w�ʸ���A�Y���G�t��<span lang=EN-US> paraquat </span>�h���G�|�ܦ��Ŧ�C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：巴拉<span class=GramE>刈</span>定性試驗，若尿液含有<span lang=EN-US> paraquat </span>則溶液會變成藍色。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>137.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>137.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���@��������s���f�H�]���e�@�ѱ߶��ܰs��<span
-lang=EN-US>,</span>�j�ѤW�Ȳ��ͩI�l�x���ε��O�ҽk���g���ӴN��<span lang=EN-US>,</span>����ˬd�o�{�f�H�����㪺<span
-lang=EN-US> high anion gap metabolic acidosis,</span>�аݤU�C��̤��O���f�H�i�઺Ų�O�E�_<span
-lang=EN-US>?(109-51,110) (A) </span>�ҾJ<span lang=EN-US>(Methanol)</span>���r<span
-lang=EN-US> (B)</span>�A�J<span lang=EN-US>(Ethanol)</span>���r<span lang=EN-US>
-(C) </span>�ŻĩʻĤ��r<span lang=EN-US>(Lactic acidosis) (D) </span>�A�G�J<span
-lang=EN-US>(<span class=SpellE>Ethyleneglycol</span>)</span>���r<span lang=EN-US>
-(E) </span>�ҭf<span lang=EN-US>(Toluene)</span>���r <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>有一位長期酗酒的病人因為前一天晚間喝酒後<span
+lang=EN-US>,</span>隔天上午產生呼吸困難及視力模糊等症狀而就醫<span lang=EN-US>,</span>抽血檢查發現病人有明顯的<span
+lang=EN-US> high anion gap metabolic acidosis,</span>請問下列何者不是此病人可能的鑑別診斷<span
+lang=EN-US>?(109-51,110) (A) </span>甲醇<span lang=EN-US>(Methanol)</span>中毒<span
+lang=EN-US> (B)</span>乙醇<span lang=EN-US>(Ethanol)</span>中毒<span lang=EN-US>
+(C) </span>乳酸性酸中毒<span lang=EN-US>(Lactic acidosis) (D) </span>乙二醇<span
+lang=EN-US>(<span class=SpellE>Ethyleneglycol</span>)</span>中毒<span lang=EN-US>
+(E) </span>甲苯<span lang=EN-US>(Toluene)</span>中毒 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG<span lang=EN-US>High anion gap metabolic acidosis </span>��Ų�O�E�_<span
-class=GramE>�]�A�J</span>���B�ŻĩʻĤ��r���A���]�A�ҭf�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：<span lang=EN-US>High anion gap metabolic acidosis </span>的鑑別診斷<span
+class=GramE>包括醇</span>類、乳酸性酸中毒等，不包括甲苯。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>138.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>138.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�аݴ����k<span lang=EN-US>(<span
-class=SpellE>panadol</span> acetaminophen)</span>���r���f�H<span lang=EN-US>,</span><span
-class=GramE>��夤</span>�Ī��@�צb���r��<span lang=EN-US>4</span>�p�ɤj��U�C���@�ӼƭȮɴN���������Ѭr���v��<span
-lang=EN-US>,</span>�_�h����<span lang=EN-US>60%</span>���f�H�i��|�]���r�Ӳ���<span
-class=GramE>�Y���x</span>�ˮ`<span lang=EN-US> (ALT&gt; 1000U/L) ? (109-52,110) (A)
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>請問普拿疼<span lang=EN-US>(<span
+class=SpellE>panadol</span> acetaminophen)</span>中毒的病人<span lang=EN-US>,</span><span
+class=GramE>其血中</span>藥物濃度在中毒後<span lang=EN-US>4</span>小時大於下列哪一個數值時就必須給予解毒劑治療<span
+lang=EN-US>,</span>否則約有<span lang=EN-US>60%</span>的病人可能會因中毒而產生<span
+class=GramE>嚴重肝</span>傷害<span lang=EN-US> (ALT&gt; 1000U/L) ? (109-52,110) (A)
 100ug/ml (B) 200ug/ml (C) 50 ug/ml (D) 500ug/ml (E) 150ug/ml <br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�����k���r��<span lang=EN-US> 4 </span>�p�ɦ夤�@�פj��<span lang=EN-US> 200 ug/mL
-(200 line) </span>���������Ѭr���C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：普拿疼中毒後<span lang=EN-US> 4 </span>小時血中濃度大於<span lang=EN-US> 200 ug/mL
+(200 line) </span>必須給予解毒劑。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>139.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>139.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�а�<span lang=EN-US>1994</span>�~�o�ͩ�̪F��<span
-class=GramE>´��������</span>���r�ƥ�<span lang=EN-US>,</span>�g�L<span class=GramE>�O</span>�_�a�`�r����B���v�j�Ǥνå͸p�p�X�լd������<span
-class=GramE>��</span>�餺�t�����r����<span lang=EN-US>,</span>��׭��O�U�C��جr��<span
-lang=EN-US>?(109-53</span>�B<span lang=EN-US>110,111-54) (A) </span>��´�i<span
-lang=EN-US>(histamine) (B) </span>�·��ʨ����r��<span lang=EN-US>(paralytic shellfish
-poison) (C) </span>�e�b�r��<span lang=EN-US>(tetrodotoxin) (D) </span><span
-class=GramE>�����C��</span><span lang=EN-US>(palytoxin) (E) </span>�����G���r��<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>請問<span lang=EN-US>1994</span>年發生於屏東的<span
+class=GramE>織紋螺集體</span>中毒事件<span lang=EN-US>,</span>經過<span class=GramE>臺</span>北榮總毒物科、海洋大學及衛生署聯合調查並檢驗<span
+class=GramE>螺</span>體內含有的毒素後<span lang=EN-US>,</span>其禍首是下列何種毒素<span
+lang=EN-US>?(109-53</span>、<span lang=EN-US>110,111-54) (A) </span>組織胺<span
+lang=EN-US>(histamine) (B) </span>麻痺性貝類毒素<span lang=EN-US>(paralytic shellfish
+poison) (C) </span>河豚毒素<span lang=EN-US>(tetrodotoxin) (D) </span><span
+class=GramE>海葵青素</span><span lang=EN-US>(palytoxin) (E) </span>珊瑚礁魚毒素<span
 lang=EN-US>(ciguatera toxin) <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span class=GramE>´��������</span>���r�ƥ�P�e�b�r��<span lang=EN-US>(tetrodotoxin)</span>�����C<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span class=GramE>織紋螺集體</span>中毒事件與河豚毒素<span lang=EN-US>(tetrodotoxin)</span>有關。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>140.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>140.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��~�ӷs���ݥΪ���<span lang=EN-US>(new
-psychoactive substance)</span>�b�ꤺ���ͥ��ݨæ]���y���h�H���`<span lang=EN-US>,</span>��̦��W���רҫD<span
-lang=EN-US>2016</span>�~<span lang=EN-US>12</span>��o�ͩ�<span lang=EN-US>W Hotel </span>���Y���֤k�l���r���`�Ӯײ��ݡC�ӦW���`�Ӯש󦺤`�e�e�{���N�B���g�B�x�ǰI�ܡB��ٷ��ѤΥ�J���g��<span
-lang=EN-US>,</span>�䧿�G�����o�{�䤤�t���h���ݥ��Ī�Ĵ�p<span lang=EN-US> nitrazepam</span>�B<span
-lang=EN-US>nimetazepam</span>�B<span lang=EN-US>flurazepam </span>���N�ª��B<span
-lang=EN-US>methamphetamine</span>�B<span lang=EN-US>amphetamine</span>�B<span
-lang=EN-US>MDMA(methylene-<span class=SpellE>dioxy</span>-methamphetamine)</span>�B<span
-lang=EN-US>IMDA(methylene-<span class=SpellE>dioxy</span>-amphetamine)</span>�B<span
-lang=EN-US>ketamine </span>�Ψ�N�ª��B<span lang=EN-US>PMA{para-methoxyamphetamine)</span>�B<span
-lang=EN-US>mephedrone</span>�B<span class=SpellE><span lang=EN-US>chloromethcathinone</span></span>�B<span
-lang=EN-US>n-<span class=SpellE>ethylpentylone</span> </span>��<span lang=EN-US>
-methylone </span>���C�аݤW�z����X���Ī�������ӻP�f�H���`�e�����r���x�L��<span lang=EN-US>?
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>近年來新興濫用物質<span lang=EN-US>(new
+psychoactive substance)</span>在國內日趨氾濫並因此造成多人死亡<span lang=EN-US>,</span>其最有名的案例非<span
+lang=EN-US>2016</span>年<span lang=EN-US>12</span>月發生於<span lang=EN-US>W Hotel </span>的某妙齡女子中毒死亡個案莫屬。該名死亡個案於死亡前呈現高燒、昏迷、肝腎衰竭、橫紋肌溶解及休克等症狀<span
+lang=EN-US>,</span>其尿液檢驗後發現其中含有多種濫用藥物譬如<span lang=EN-US> nitrazepam</span>、<span
+lang=EN-US>nimetazepam</span>、<span lang=EN-US>flurazepam </span>之代謝物、<span
+lang=EN-US>methamphetamine</span>、<span lang=EN-US>amphetamine</span>、<span
+lang=EN-US>MDMA(methylene-<span class=SpellE>dioxy</span>-methamphetamine)</span>、<span
+lang=EN-US>IMDA(methylene-<span class=SpellE>dioxy</span>-amphetamine)</span>、<span
+lang=EN-US>ketamine </span>及其代謝物、<span lang=EN-US>PMA{para-methoxyamphetamine)</span>、<span
+lang=EN-US>mephedrone</span>、<span class=SpellE><span lang=EN-US>chloromethcathinone</span></span>、<span
+lang=EN-US>n-<span class=SpellE>ethylpentylone</span> </span>及<span lang=EN-US>
+methylone </span>等。請問上述檢驗出的藥物何者應該與病人死亡前的中毒表徵無關<span lang=EN-US>?
 (109-54,110-58) (A) Methamphetamine (B) MDMA (C) Mephedrone (D) Methylone (E)
 Ketamine <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG<span lang=EN-US>K</span>�L�R���`�y�����g��<span class=GramE>��ʨx</span>�ǰI�ܡA�P�y�z���Y�����r���x���L���C<span
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：<span lang=EN-US>K</span>他命不常造成昏迷或<span class=GramE>急性肝</span>腎衰竭，與描述的嚴重中毒表徵較無關。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>141.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>141.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�b�{�ɤW�n�E�_���һ��Q<span lang=EN-US>(Carbamate)</span>�M�����C<span
-lang=EN-US>(organophosphate)</span>���ξ����r<span lang=EN-US>,</span>�@��ݦw�ƤU�C�������<span
-lang=EN-US>?(111-53) (A) </span>����y�M�A�Q<span class=GramE>�x�&#37238;</span><span
-lang=EN-US>(RBC and plasma cholinesterase) (B) </span>��[<span lang=EN-US> (C) </span>�զ�y�`��<span
-lang=EN-US> (D) </span>����&#37238;<span lang=EN-US>(Amylase) (E) </span>�����l����<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>在臨床上要診斷氨基甲酸鹽<span lang=EN-US>(Carbamate)</span>和有機磷<span
+lang=EN-US>(organophosphate)</span>殺蟲劑中毒<span lang=EN-US>,</span>一般需安排下列何種檢驗<span
+lang=EN-US>?(111-53) (A) </span>紅血球和乙醯<span class=GramE>膽酯&#37238;</span><span
+lang=EN-US>(RBC and plasma cholinesterase) (B) </span>血鉀<span lang=EN-US> (C) </span>白血球總數<span
+lang=EN-US> (D) </span>澱粉&#37238;<span lang=EN-US>(Amylase) (E) </span>陰離子間隙<span
 lang=EN-US>(Anion gap) <br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�E�_<span class=GramE>�����C�M���</span>�һ��Q<span class=GramE>���r�ݴ�</span><span
-lang=EN-US> RBC </span>�M<span lang=EN-US> plasma cholinesterase</span>�C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：診斷<span class=GramE>有機磷和氨基</span>甲酸鹽<span class=GramE>中毒需測</span><span
+lang=EN-US> RBC </span>和<span lang=EN-US> plasma cholinesterase</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>142.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>142.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��طs���ݥ��Ī���L�h�@�~���b�ꤺ�w�y����ʤH���`<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何種新興濫用藥物於過去一年中在國內已造成近百人死亡<span
 lang=EN-US>?(111-55) (A) MDMA (B) bath salt (C) synthetic cannabinoid receptor
 agonist (D) fentanyl analogues (E) PMMA <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG<span lang=EN-US>PMMA (</span>�t���n�Y�Y<span lang=EN-US>) </span>��~�y���h�H���`�C<span
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：<span lang=EN-US>PMMA (</span>另類搖頭丸<span lang=EN-US>) </span>近年造成多人死亡。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>143.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>143.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�а�<span class=GramE>��ʾY�Q���r</span>���f�H�ݭn�w�Ƭ~�Ǫ��ɾ�<span
-lang=EN-US>,</span><span class=GramE>��夤</span>�@�׳q�`�ݤj��<span lang=EN-US>?
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>請問<span class=GramE>急性鋰鹽中毒</span>的病人需要安排洗腎的時機<span
+lang=EN-US>,</span><span class=GramE>其血中</span>濃度通常需大於<span lang=EN-US>?
 (112-45) (A) 1.5 mmol/L (B) 2.5 mmol/L (C) 3.5 mmol/L (D) 4.5 mmol/L (E) 5.5
 mmol/L <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span class=GramE>�Y</span>���l<span lang=EN-US> &gt; 3.5 mmol/L </span>���Ҽ{�~�ǡC<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span class=GramE>鋰</span>離子<span lang=EN-US> &gt; 3.5 mmol/L </span>應考慮洗腎。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>144.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>144.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�аݤU�C��ؤ��r�ίe�f�u���P�ɾɭP�f�H��G��<span
-lang=EN-US> anion gap </span>�ɰ��ΥN�©ʻĤ��r<span lang=EN-US>(i.e., high anion gap
-metabolic acidosis) ? (112-46) (A) K</span>�L�R<span lang=EN-US>(ketamine)</span>���r<span
-lang=EN-US> (B)</span>�ҾJ<span lang=EN-US>(methanol)</span>���r<span lang=EN-US>
-(C) </span>���r�g<span lang=EN-US>(uremia) (D) </span>�K<span lang=EN-US>(iron)</span>���r<span
-lang=EN-US> (E) </span>��ƪ�<span lang=EN-US>(cyanide)</span>���r <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>請問下列何種中毒或疾病罕見同時導致病人血液的<span
+lang=EN-US> anion gap </span>升高及代謝性酸中毒<span lang=EN-US>(i.e., high anion gap
+metabolic acidosis) ? (112-46) (A) K</span>他命<span lang=EN-US>(ketamine)</span>中毒<span
+lang=EN-US> (B)</span>甲醇<span lang=EN-US>(methanol)</span>中毒<span lang=EN-US>
+(C) </span>尿毒症<span lang=EN-US>(uremia) (D) </span>鐵<span lang=EN-US>(iron)</span>中毒<span
+lang=EN-US> (E) </span>氰化物<span lang=EN-US>(cyanide)</span>中毒 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG<span lang=EN-US>K</span>�L�R���r�u���P�ɾɭP<span lang=EN-US> High anion gap
-metabolic acidosis</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：<span lang=EN-US>K</span>他命中毒罕見同時導致<span lang=EN-US> High anion gap
+metabolic acidosis</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>145.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>145.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�аݤU�C����<span lang=EN-US> PMMA(<span
-class=SpellE>paramethoxy</span>-methamphetamine)</span>���ԭz<span lang=EN-US>,</span>��̥��T<span
-lang=EN-US>? (112-47) (A) </span>�L�h��~���w�b�ꤺ�ɭP�W�L�@�d�H�N�~���r���`<span lang=EN-US> (B) </span>��r�ʸ��n�Y�Y<span
-lang=EN-US>(methylenedioxy-methamphetamine, MDMA)</span>�ӱo�z<span lang=EN-US>,</span>�]���۸���<span
-lang=EN-US> MDMA </span>�Ө�<span lang=EN-US>,</span>������e���y����ʤ��r<span lang=EN-US>
-(C) </span>��@�ζ}�l���ɶ����n�Y�Y<span lang=EN-US>(methylenedioxy-methamphetamine, MDMA)</span>�ӱo�C<span
-lang=EN-US>,</span>�]���۸���<span lang=EN-US> MDMA</span>�Ө�<span lang=EN-US>,</span>������|�y����ʤ��r<span
-lang=EN-US> (D) PMMA </span>���r�Უ�ͪ��r�ʯg��<span lang=EN-US>,</span>�D�n����P���g���įg�Ըs<span
-lang=EN-US>(sympathomimetic syndrome)</span>�����x<span lang=EN-US>,</span>�p�o�N�B�߷i�[�t�B�����ɰ��B���չL�j�B�_����<span
-lang=EN-US> (E) </span>�H�W�ҫD <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>請問下列有關<span lang=EN-US> PMMA(<span
+class=SpellE>paramethoxy</span>-methamphetamine)</span>之敘述<span lang=EN-US>,</span>何者正確<span
+lang=EN-US>? (112-47) (A) </span>過去兩年間已在國內導致超過一千人意外中毒死亡<span lang=EN-US> (B) </span>其毒性較搖頭丸<span
+lang=EN-US>(methylenedioxy-methamphetamine, MDMA)</span>來得弱<span lang=EN-US>,</span>因此相較於<span
+lang=EN-US> MDMA </span>而言<span lang=EN-US>,</span>比較不容易造成急性中毒<span lang=EN-US>
+(C) </span>其作用開始的時間較搖頭丸<span lang=EN-US>(methylenedioxy-methamphetamine, MDMA)</span>來得慢<span
+lang=EN-US>,</span>因此相較於<span lang=EN-US> MDMA</span>而言<span lang=EN-US>,</span>比較不會造成急性中毒<span
+lang=EN-US> (D) PMMA </span>中毒後產生的毒性症狀<span lang=EN-US>,</span>主要為交感神經興奮症候群<span
+lang=EN-US>(sympathomimetic syndrome)</span>的表徵<span lang=EN-US>,</span>如發燒、脈搏加速、血壓升高、瞳孔過大、冒汗等<span
+lang=EN-US> (E) </span>以上皆非 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span lang=EN-US>PMMA </span>���r�Უ�ͪ��r�ʯg���A�D�n����P���g���įg�Ըs�����x�C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span lang=EN-US>PMMA </span>中毒後產生的毒性症狀，主要為交感神經興奮症候群的表徵。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>146.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>146.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̤��r���|�y��<span lang=EN-US>
-osmolar gap </span>�W��<span lang=EN-US>? (113-44) (A) </span>�A�J<span lang=EN-US>(ethanol)
-(B)</span>�ҾJ<span lang=EN-US>(methanol) (C)</span>���<span lang=EN-US>(acetone)
-(D) </span>�A�Q�i<span class=GramE>��</span><span lang=EN-US>(acetaminophen) <br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者中毒不會造成<span lang=EN-US>
+osmolar gap </span>上升<span lang=EN-US>? (113-44) (A) </span>乙醇<span lang=EN-US>(ethanol)
+(B)</span>甲醇<span lang=EN-US>(methanol) (C)</span>丙酮<span lang=EN-US>(acetone)
+(D) </span>乙醯胺<span class=GramE>酚</span><span lang=EN-US>(acetaminophen) <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�A�Q�i<span class=GramE>��</span>���r���|�y��<span lang=EN-US> osmolar gap </span>�W�ɡC<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：乙醯胺<span class=GramE>酚</span>中毒不會造成<span lang=EN-US> osmolar gap </span>上升。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>147.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>147.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�b�{�ɤW�n�E�_���һ��Q<span lang=EN-US>(Carbamate)</span>�M�����C<span
-lang=EN-US>(organophosphate)</span>���ξ����r<span lang=EN-US>,</span>��̦����j�U�q<span
-lang=EN-US>?(113-64) (A) </span>�����l����<span lang=EN-US>(anion gap) (B) </span>����y�M�A�Q<span
-class=GramE>�x�&#37238;</span><span lang=EN-US>(RBC or plasma cholinesterase) (C) </span>��[<span
-lang=EN-US> (D) </span>�զ�y�`��<span lang=EN-US> (E) Lipase <br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>在臨床上要診斷氨基甲酸鹽<span lang=EN-US>(Carbamate)</span>和有機磷<span
+lang=EN-US>(organophosphate)</span>殺蟲劑中毒<span lang=EN-US>,</span>何者有較大助益<span
+lang=EN-US>?(113-64) (A) </span>陰離子間隙<span lang=EN-US>(anion gap) (B) </span>紅血球和乙醯<span
+class=GramE>膽酯&#37238;</span><span lang=EN-US>(RBC or plasma cholinesterase) (C) </span>血鉀<span
+lang=EN-US> (D) </span>白血球總數<span lang=EN-US> (E) Lipase <br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�E�_�����C���r�D�n�̾a���q<span lang=EN-US> RBC </span>��<span lang=EN-US> plasma
-cholinesterase</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：診斷有機磷中毒主要依靠測量<span lang=EN-US> RBC </span>或<span lang=EN-US> plasma
+cholinesterase</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>148.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>148.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�аݤU�C��̤��ݩ�s���믫���ƪ���<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>請問下列何者不屬於新興精神活化物質<span
 lang=EN-US>(New Psychoactive Substance) ? (113-65) (A) </span><span
-class=GramE>�p�p</span><span lang=EN-US>(mephedrone) (B) PMMA (C)
-methylone(bk-MDMA) (D) K</span>�L�R<span lang=EN-US>(Ketamine) (E) </span>�����]<span
+class=GramE>喵喵</span><span lang=EN-US>(mephedrone) (B) PMMA (C)
+methylone(bk-MDMA) (D) K</span>他命<span lang=EN-US>(Ketamine) (E) </span>海洛因<span
 lang=EN-US>(Heroin) <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG�����]���ݩ�s���믫���ƪ���C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：海洛因不屬於新興精神活化物質。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>149.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>149.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�b�{�ɤW�n�E�_���һ��Q<span lang=EN-US>(carbamate)</span>�Φ����C<span
-lang=EN-US>(organophosphate </span>���ξ����r<span lang=EN-US>,</span>�@�붷�w�ƤU�C�������<span
-lang=EN-US>?(114-26) (A) </span>����y��<span class=GramE>��ߤA�x�P</span>&#37238;<span
-lang=EN-US>(RBC or plasma cholinesterase) (B) </span>��[<span lang=EN-US> (C) </span>�զ�y�`��<span
-lang=EN-US> (D) </span>����<span lang=EN-US>(amylase) (E) </span>�����l����<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>在臨床上要診斷氨基甲酸鹽<span lang=EN-US>(carbamate)</span>或有機磷<span
+lang=EN-US>(organophosphate </span>殺蟲劑中毒<span lang=EN-US>,</span>一般須安排下列何種檢驗<span
+lang=EN-US>?(114-26) (A) </span>紅血球或<span class=GramE>血漿乙膽鹼</span>&#37238;<span
+lang=EN-US>(RBC or plasma cholinesterase) (B) </span>血鉀<span lang=EN-US> (C) </span>白血球總數<span
+lang=EN-US> (D) </span>澱粉<span lang=EN-US>(amylase) (E) </span>陰離子間隙<span
 lang=EN-US>(anion gap) <br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�E�_�����C���r�D�n�̾a���q<span lang=EN-US> RBC </span>��<span lang=EN-US> plasma
-cholinesterase</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：診斷有機磷中毒主要依靠測量<span lang=EN-US> RBC </span>或<span lang=EN-US> plasma
+cholinesterase</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>150.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>150.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̬��@��ƺ�<span lang=EN-US>(carbon
-monoxide)</span>���r����`��<span class=GramE>�������v�T</span>���ϰ�<span lang=EN-US>,</span>��<span
-class=GramE>�f���b</span>�v���ǤW�Q�ʺ٬��u<span lang=EN-US>Tiger's eye</span>�v<span
-lang=EN-US>? (114-27) (A)</span>�ս�<span lang=EN-US>(white matter) (B) </span>�a�ղy<span
-lang=EN-US>(globus pallidus) (C) </span><span class=GramE>�Q��</span><span
-lang=EN-US>(putamen) (D)</span>�U���C<span lang=EN-US>(hypothalamus) (E) </span>�H�W�ҫD
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者為一氧化碳<span lang=EN-US>(carbon
+monoxide)</span>中毒初期常見<span class=GramE>腦部受影響</span>的區域<span lang=EN-US>,</span>其<span
+class=GramE>病兆在</span>影像學上被暱稱為「<span lang=EN-US>Tiger's eye</span>」<span
+lang=EN-US>? (114-27) (A)</span>白質<span lang=EN-US>(white matter) (B) </span>蒼白球<span
+lang=EN-US>(globus pallidus) (C) </span><span class=GramE>被殼</span><span
+lang=EN-US>(putamen) (D)</span>下視丘<span lang=EN-US>(hypothalamus) (E) </span>以上皆非
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span lang=EN-US>CO </span>���r<span lang=EN-US> CT </span>�v���|�b�a�ղy<span
-lang=EN-US> (globus pallidus) </span>�X�{<span lang=EN-US> Tiger's eye </span>�x���C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span lang=EN-US>CO </span>中毒<span lang=EN-US> CT </span>影像會在蒼白球<span
+lang=EN-US> (globus pallidus) </span>出現<span lang=EN-US> Tiger's eye </span>徵兆。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>151.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>151.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�аݤU�C�����r�~���礧�ԭz<span lang=EN-US>,</span>��̥��T�L�~<span
-lang=EN-US>?(114-28) (A) </span>���G<span class=GramE>��z�o�{</span>�Y���r�~<span
-lang=EN-US>(</span>Ĵ�p�ܰ�<span lang=EN-US>)</span>������Ȥj���<span lang=EN-US>(cut-off
-value)</span>��<span lang=EN-US>[</span>���Y���絲�G�e����<span lang=EN-US>],</span>���ܨ��˪̤@�w���ϥθӶ��r�~<span
-lang=EN-US> (B) </span>���G<span class=GramE>��z�o�{</span>�Y���r�~<span lang=EN-US>(</span>Ĵ�p<span
-lang=EN-US>)</span>������ȧC���<span lang=EN-US>(cut-off value)</span>��<span
-lang=EN-US>[</span>���Y���絲�e����<span lang=EN-US>],</span>���ܨ��˪̤@�w�S���ϥθӶ��r�~<span
-lang=EN-US> (C) </span>�ϥλï��K�̤��R��k<span lang=EN-US>(enzyme immunoassay)</span>��Ū���G�ɶ��p���ԷV<span
-lang=EN-US>,</span>���n�ɶ��ϥ�<span lang=EN-US> GC/MS(</span>��ۼh�R���л�<span
-lang=EN-US>)</span>��<span lang=EN-US> LC-MS/MS(</span>�G�ۼh�R���p���л�<span
-lang=EN-US>)</span>�������k�i��T�{<span lang=EN-US> (D) </span>�ï��K�̤��R��k�@��㦳���ӷP��<span
-lang=EN-US>(Sensitivity)</span>���S����<span lang=EN-US>(specificity),</span>�]�����|�������ʪ����D<span
-lang=EN-US> (E) </span>�H�W�ҥ��T <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>請問下列有關毒品檢驗之敘述<span lang=EN-US>,</span>何者正確無誤<span
+lang=EN-US>?(114-28) (A) </span>尿液<span class=GramE>初篩發現</span>某項毒品<span
+lang=EN-US>(</span>譬如嗎啡<span lang=EN-US>)</span>的檢驗值大於值<span lang=EN-US>(cut-off
+value)</span>時<span lang=EN-US>[</span>水即檢驗結果呈陽性<span lang=EN-US>],</span>表示受檢者一定有使用該項毒品<span
+lang=EN-US> (B) </span>尿液<span class=GramE>初篩發現</span>某項毒品<span lang=EN-US>(</span>譬如<span
+lang=EN-US>)</span>的檢驗值低於值<span lang=EN-US>(cut-off value)</span>時<span
+lang=EN-US>[</span>水即檢驗結呈陰性<span lang=EN-US>],</span>表示受檢者一定沒有使用該項毒品<span
+lang=EN-US> (C) </span>使用酵素免疫分析方法<span lang=EN-US>(enzyme immunoassay)</span>解讀結果時須小心謹慎<span
+lang=EN-US>,</span>必要時須使用<span lang=EN-US> GC/MS(</span>氣相層析質譜儀<span
+lang=EN-US>)</span>或<span lang=EN-US> LC-MS/MS(</span>液相層析串聯質譜儀<span
+lang=EN-US>)</span>等檢驗方法進行確認<span lang=EN-US> (D) </span>酵素免疫分析方法一般具有高敏感度<span
+lang=EN-US>(Sensitivity)</span>高特異性<span lang=EN-US>(specificity),</span>因此不會有偽陽性的問題<span
+lang=EN-US> (E) </span>以上皆正確 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span class=GramE>��z�˴�</span>�i��X�{������<span class=GramE>�ΰ�����</span>�A�ݨϥ�<span
-lang=EN-US> GC/MS </span>��<span lang=EN-US> LC-MS/MS </span>�i��T�{�C<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span class=GramE>初篩檢測</span>可能出現偽陽性<span class=GramE>或偽陰性</span>，需使用<span
+lang=EN-US> GC/MS </span>或<span lang=EN-US> LC-MS/MS </span>進行確認。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>152.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>152.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�аݤU�C��̤��ݩ�s���@�믫���ʤ�����<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>請問下列何者不屬於新興劇精神活性之物質<span
 lang=EN-US>(new psychoactive substance) ? (114-29) (A) </span><span
-class=GramE>�p�p</span><span lang=EN-US>(mephedrone) (B) PMMA (C) <span
-class=SpellE>Ethylone</span> (bk-MDMA) (D) </span><span class=GramE>�_</span>�L�R<span
-lang=EN-US>(ketamine) (E) </span>�j��<span lang=EN-US>(marijuana) <br>
+class=GramE>喵喵</span><span lang=EN-US>(mephedrone) (B) PMMA (C) <span
+class=SpellE>Ethylone</span> (bk-MDMA) (D) </span><span class=GramE>愷</span>他命<span
+lang=EN-US>(ketamine) (E) </span>大麻<span lang=EN-US>(marijuana) <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG�j�¤��ݩ�s���믫���ʪ���C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：大麻不屬於新興精神活性物質。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>153.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>153.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���~<span lang=EN-US>(2024)</span>�o�ͦb�x�_�_�L���Ǫ����魹�~���r�ƥ�<span
-lang=EN-US>,</span>�P�U�C��جr�ʪ��観��<span lang=EN-US>?(115-13) (A) Paraquat (B)
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>今年<span lang=EN-US>(2024)</span>發生在台北寶林茶室的集體食品中毒事件<span
+lang=EN-US>,</span>與下列何種毒性物質有關<span lang=EN-US>?(115-13) (A) Paraquat (B)
 Tetrodotoxin (C) Methanol (D) Mephedrone (E) <span class=SpellE>Bongkrekic</span>
 acid <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG�_�L���Ǥ��r�ƥ�P<span class=GramE>���J�C��</span><span lang=EN-US>(<span
-class=SpellE>Bongkrekic</span> acid)</span>�����C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：寶林茶室中毒事件與<span class=GramE>邦克列酸</span><span lang=EN-US>(<span
+class=SpellE>Bongkrekic</span> acid)</span>有關。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>154.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>154.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�аݤU�C�����f�G<span class=GramE>�ᥭ��</span><span
-lang=EN-US>(benzodiazepine)</span>�Ī����_���ԭz<span lang=EN-US>,</span>��̬��D<span
-lang=EN-US>?(115-14) (A) </span>�f�H�̱`���g�����ϼu�ʥ��v<span lang=EN-US>(rebound
-insomnia) (B) </span>�ּƯf�H�i�ಣ�͵Jļ���w�B��ı�B�����ɰ��B�߷i�[�t�λ��L�o�N���g��<span lang=EN-US> (C) </span>�{�ɤW�ݻP��L�Ī����_�ίS�w���r<span
-lang=EN-US>(</span>�p<span class=GramE>�d���</span><span lang=EN-US>)</span>�B�ΰs����_�g�Ըs���f�g��Ų�O�E�_<span
-lang=EN-US> (D) </span>�f�H�����G�@�뤣�|��<span class=GramE>�X�f�G�ᥭ��</span>�Ī����s�b<span
-lang=EN-US> (E) </span>�v���D�n�ϥζW�u�Ī��f�G<span class=GramE>�ᥭ��</span>�Ī�<span
-lang=EN-US>,</span>�p<span lang=EN-US> midazolam </span>��<span lang=EN-US>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>請問下列有關苯二<span class=GramE>氮平類</span><span
+lang=EN-US>(benzodiazepine)</span>藥物戒斷之敘述<span lang=EN-US>,</span>何者為非<span
+lang=EN-US>?(115-14) (A) </span>病人最常見症狀為反彈性失眠<span lang=EN-US>(rebound
+insomnia) (B) </span>少數病人可能產生焦躁不安、幻覺、血壓升高、脈搏加速及輕微發燒等症狀<span lang=EN-US> (C) </span>臨床上需與其他藥物戒斷或特定中毒<span
+lang=EN-US>(</span>如<span class=GramE>卡西酮</span><span lang=EN-US>)</span>、及酒精戒斷症候群等病症做鑑別診斷<span
+lang=EN-US> (D) </span>病人的尿液一般不會驗<span class=GramE>出苯二氮平類</span>藥物之存在<span
+lang=EN-US> (E) </span>治療主要使用超短效的苯二<span class=GramE>氮平類</span>藥物<span
+lang=EN-US>,</span>如<span lang=EN-US> midazolam </span>或<span lang=EN-US>
 triazolam <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�f�G<span class=GramE>�ᥭ��</span>�Ī����_�ɡA���G��<span class=GramE>�i��X�f�G�ᥭ��</span>�Ī��C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：苯二<span class=GramE>氮平類</span>藥物戒斷時，尿液應<span class=GramE>可驗出苯二氮平類</span>藥物。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>155.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>155.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�аݥH�����o�ͩ�̪F��<span class=GramE>´��������</span>�������r�ƥ�<span
-lang=EN-US>,</span>�䤤�r��]�P�U�C��ؤѵM�r������<span lang=EN-US>?(115-15) (A) </span>��´�i<span
-lang=EN-US>(histamine)</span>�Ϋ��i<span lang=EN-US>(cadaverine). (B) </span>��´�i���<span
-lang=EN-US>(histidine) (C) </span>���a���r��<span lang=EN-US>(ciguatoxin) (D) </span>�e<span
-class=GramE>��</span>�r��<span lang=EN-US>(tetrodotoxin) (E) </span>�H�W�ҫD <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>請問以往曾發生於屏東的<span class=GramE>織紋螺集體</span>食物中毒事件<span
+lang=EN-US>,</span>其中毒原因與下列何種天然毒素有關<span lang=EN-US>?(115-15) (A) </span>組織胺<span
+lang=EN-US>(histamine)</span>及屍胺<span lang=EN-US>(cadaverine). (B) </span>組織胺基酸<span
+lang=EN-US>(histidine) (C) </span>熱帶魚毒素<span lang=EN-US>(ciguatoxin) (D) </span>河<span
+class=GramE>魨</span>毒素<span lang=EN-US>(tetrodotoxin) (E) </span>以上皆非 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span class=GramE>´�������r</span>�P�e�b�r��<span lang=EN-US>(tetrodotoxin)</span>�����C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span class=GramE>織紋螺中毒</span>與河豚毒素<span lang=EN-US>(tetrodotoxin)</span>有關。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpFirst style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:3'><span style='font-size:13.5pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�ӷ��K�G<span lang=EN-US>0828-</span>��E<span lang=EN-US>-M12.pdf<o:p></o:p></span></span></p>
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>來源八：<span lang=EN-US>0828-</span>急診<span lang=EN-US>-M12.pdf<o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpLast style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:4'><span style='mso-bidi-font-size:
-12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�a����ǻP<span lang=EN-US> MSI </span>�ҥj�D<span
+12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>災難醫學與<span lang=EN-US> MSI </span>考古題<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>156.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>156.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�a�����w�q<span lang=EN-US>,</span>�U�C��̬��D<span
-lang=EN-US>? (113-7) (114-30) (A) </span>�a�������|�{�H��<span class=GramE>�@</span><span
-lang=EN-US>,</span>���D�v�T��H��<span lang=EN-US>,</span>�_�h����٤����a��<span lang=EN-US>
-(B) </span>�����ޭP�S�w����έӤH���|���ʪ����_<span lang=EN-US> (C) </span>�y���j�q���g�ٷl�������ҦìV���N�~�ƥ�<span
-lang=EN-US> (D) </span>�Y�a�ϤH�̨���v�T�Ӷ���~�D�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>災難的定義<span lang=EN-US>,</span>下列何者為非<span
+lang=EN-US>? (113-7) (114-30) (A) </span>災難為社會現象之<span class=GramE>一</span><span
+lang=EN-US>,</span>除非影響到人類<span lang=EN-US>,</span>否則不能稱之為災難<span lang=EN-US>
+(B) </span>必須引致特定團體或個人社會活動的中斷<span lang=EN-US> (C) </span>造成大量的經濟損失或環境污染的意外事件<span
+lang=EN-US> (D) </span>某地區人們受到影響而須對外求援 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�g�ٷl�������Ҧ��V�{�סu�ëD�v�c���a�����n��C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：經濟損失或環境汙染程度「並非」構成災難的要件。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>157.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>157.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�����Y������<span lang=EN-US>(Medical
-Severity Index, MSI),</span>�U�C��̬��D<span lang=EN-US>? (111-4) (113-8) (114-31)
-(A) </span>�����Y������<span lang=EN-US>(MSI) &gt;=1,</span>�Y�N���O�a��<span lang=EN-US>
-(B) </span>�a���Y����<span lang=EN-US>(S)=(</span>��<span class=GramE>�ˬ���</span><span
-lang=EN-US>(T1) + </span>��<span class=GramE>�˶���</span><span lang=EN-US>(T2))/</span>��<span
-class=GramE>�˺��</span><span lang=EN-US>(T3) (C) </span>��|�A�Ȥ��e�q<span lang=EN-US>(HTC):</span>�@��O��|���`�ɼƤ�<span
-lang=EN-US> 2% (D) </span>�����Y������<span lang=EN-US>(MSI):</span>�f�H�ƥ�<span
-lang=EN-US> x </span>�a���Y����<span lang=EN-US>/</span>�����A�Ȥ��e�q <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>醫療嚴重指數<span lang=EN-US>(Medical
+Severity Index, MSI),</span>下列何者為非<span lang=EN-US>? (111-4) (113-8) (114-31)
+(A) </span>醫療嚴重指數<span lang=EN-US>(MSI) &gt;=1,</span>即代表是災難<span lang=EN-US>
+(B) </span>災難嚴重度<span lang=EN-US>(S)=(</span>檢<span class=GramE>傷紅級</span><span
+lang=EN-US>(T1) + </span>檢<span class=GramE>傷黃級</span><span lang=EN-US>(T2))/</span>檢<span
+class=GramE>傷綠級</span><span lang=EN-US>(T3) (C) </span>醫院服務之容量<span lang=EN-US>(HTC):</span>一般是醫院的總床數之<span
+lang=EN-US> 2% (D) </span>醫療嚴重指數<span lang=EN-US>(MSI):</span>病人數目<span
+lang=EN-US> x </span>災難嚴重度<span lang=EN-US>/</span>醫療服務之容量 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>HTC </span>�w�q����|�`�ɼƪ�<span lang=EN-US> 3%</span>�C<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>HTC </span>定義為醫院總床數的<span lang=EN-US> 3%</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>158.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>158.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�a��������<span lang=EN-US>,</span>�U�C��̬��D<span
-lang=EN-US>? (113-10) (114-32) (A) </span>�a���]�t�H���a���M�۵M�a��<span lang=EN-US> (B) </span>�D�n�a���M�l�ͨa���s�b���T���]�G���Y<span
-lang=EN-US> (C) </span>�ƦX���a������ӥH�W<span lang=EN-US>(</span>�Φh��<span lang=EN-US>)</span>���W�ߨƥ�o�ͦb�P�@<span
-class=GramE>��</span>����W�y���j������@�ƥ󪺼v�T�M�l��<span lang=EN-US> (D) </span>�饻<span
-lang=EN-US>311</span>�a�_�޵o���S�O�ƦX���a�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>災難的種類<span lang=EN-US>,</span>下列何者為非<span
+lang=EN-US>? (113-10) (114-32) (A) </span>災難包含人為災難和自然災難<span lang=EN-US> (B) </span>主要災難和衍生災難存在明確的因果關係<span
+lang=EN-US> (C) </span>複合式災難指兩個以上<span lang=EN-US>(</span>或多個<span lang=EN-US>)</span>的獨立事件發生在同一<span
+class=GramE>個</span>受體上造成大於任何單一事件的影響和損失<span lang=EN-US> (D) </span>日本<span
+lang=EN-US>311</span>地震引發海嘯是複合式災難 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�饻<span lang=EN-US> 311 </span>�a�_�޵o���S�O�D�n�a���P�l�ͨa���A�D�ƦX���a���C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：日本<span lang=EN-US> 311 </span>地震引發海嘯是主要災難與衍生災難，非複合式災難。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>159.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>159.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�����j�q�˱w<span lang=EN-US>,</span>�U�C��̬��D<span
-lang=EN-US>? (111-7) (113-12) (114-33) (A)</span>�u�x�_���j�q�˯f�w���@��k�v��@�a�`�{���˱w�`�H�Ƥj��<span
-lang=EN-US>12</span>�H<span lang=EN-US> (B) </span>�x�W��|���ƬG���R<span lang=EN-US>,</span>�����a���H���a�~�h<span
-lang=EN-US> (C) </span>��|�ǳƱ��I<span lang=EN-US>,</span>�D�n�O���a�Τj�q�|�~�f�w<span
-lang=EN-US> (D) </span>�˱w�ƥؼW�[��L�k�H���`���覡�h���@��<span lang=EN-US>,</span>�N���H�j�q�˱w���зǥh�B�z
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>有關大量傷患<span lang=EN-US>,</span>下列何者為非<span
+lang=EN-US>? (111-7) (113-12) (114-33) (A)</span>「台北市大量傷病患救護辦法」單一災害現場傷患總人數大於<span
+lang=EN-US>12</span>人<span lang=EN-US> (B) </span>台灣醫院緊急事故分析<span lang=EN-US>,</span>內部災難以火災居多<span
+lang=EN-US> (C) </span>醫院準備措施<span lang=EN-US>,</span>主要是火災及大量院外病患<span
+lang=EN-US> (D) </span>傷患數目增加到無法以平常的方式去救護時<span lang=EN-US>,</span>就應以大量傷患的標準去處理
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�u�x�_���j�q�˯f�w���@��k�v�W�w��@�a�`�{���˱w�`�H�Ƥj��<span lang=EN-US> 15 </span>�H�C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：「台北市大量傷病患救護辦法」規定單一災害現場傷患總人數大於<span lang=EN-US> 15 </span>人。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>160.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>160.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�Y�Ѥ���<span lang=EN-US>,</span>�b�x�W�Y�a�Ϧ��a�Ƥu�t���z��<span
-lang=EN-US>,</span>�@��<span lang=EN-US>120</span>�f�w<span lang=EN-US>,</span>�a���Y����<span
-lang=EN-US>1.0,</span>�ӸӦa�Ϧ�<span lang=EN-US>3</span>�a��|���O��<span lang=EN-US>100</span>�B<span
-lang=EN-US>50</span>�B<span lang=EN-US>50</span>�ɡC�а������Y�����ƬO�h��<span lang=EN-US>?(111-6)
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>某天中午<span lang=EN-US>,</span>在台灣某地區有家化工廠生爆炸<span
+lang=EN-US>,</span>共有<span lang=EN-US>120</span>病患<span lang=EN-US>,</span>災難嚴重度<span
+lang=EN-US>1.0,</span>而該地區有<span lang=EN-US>3</span>家醫院分別有<span lang=EN-US>100</span>、<span
+lang=EN-US>50</span>、<span lang=EN-US>50</span>床。請問醫療嚴重指數是多少<span lang=EN-US>?(111-6)
 (114-34) (A) 7.5 (B) 3.75 (C) 2.5 (D) 1.875 <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>MSI = (N * S) / TC</span>�C<span lang=EN-US>HTC =
-(100+50+50)<i>3% = 6 </i></span><i>�H<span lang=EN-US>/</span>�p�ɡF<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>MSI = (N * S) / TC</span>。<span lang=EN-US>HTC =
+(100+50+50)<i>3% = 6 </i></span><i>人<span lang=EN-US>/</span>小時；<span
 lang=EN-US>TC = 6</span></i><span lang=EN-US>8 <span class=SpellE>hrs</span> =
-48 </span>�H�F<span lang=EN-US>MSI = (120 * 1.0) / 48 = 2.5</span>�C<span
+48 </span>人；<span lang=EN-US>MSI = (120 * 1.0) / 48 = 2.5</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>161.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>161.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����a�`�޲z���ԭz<span lang=EN-US>,</span>��̤����T<span
-lang=EN-US>?(111-5)(113-11) (A) </span>�]�t�a�e��ơB�a�`���ܡB�a�`�_�쭫�ءB��a�W�����|�Ӷ���<span
-lang=EN-US> (B)</span>�a�e��ƥ]�A�Ш|�V�m<span lang=EN-US>,</span>�p�t��<span lang=EN-US>
-(C) </span>��a�W�������c����q<span lang=EN-US>,</span>�p<span lang=EN-US>:</span>��e���T�����a���ئ�����<span
-lang=EN-US> (D) </span>�g�۬y�����c����q<span lang=EN-US>,</span>�p<span lang=EN-US>:</span>���פg��
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於災害管理的敘述<span lang=EN-US>,</span>何者不正確<span
+lang=EN-US>?(111-5)(113-11) (A) </span>包含災前整備、災害應變、災害復原重建、減災規劃等四個項目<span
+lang=EN-US> (B)</span>災前整備包括教育訓練<span lang=EN-US>,</span>如演習<span lang=EN-US>
+(C) </span>減災規劃的結構式手段<span lang=EN-US>,</span>如<span lang=EN-US>:</span>把容易淹水的地方改建成公園<span
+lang=EN-US> (D) </span>土石流的結構式手段<span lang=EN-US>,</span>如<span lang=EN-US>:</span>做擋土牆
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�N���T���B��ئ������ݩ��a�W�����u�D���c����q�v�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：將易淹水處改建成公園屬於減災規劃的「非結構式手段」。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>162.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>162.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̤��O<span lang=EN-US> HICS </span>�����[�c���]�l<span
-lang=EN-US>?(110) (A) </span>���泡��<span lang=EN-US> (B) </span>��Գ���<span
-lang=EN-US> (C)</span>�p������<span lang=EN-US> (D) </span>�]��<span lang=EN-US>/</span>��F����<span
-lang=EN-US> (E)</span>�w������ <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者不是<span lang=EN-US> HICS </span>指揮架構的因子<span
+lang=EN-US>?(110) (A) </span>執行部門<span lang=EN-US> (B) </span>後勤部門<span
+lang=EN-US> (C)</span>計劃部門<span lang=EN-US> (D) </span>財務<span lang=EN-US>/</span>行政部門<span
+lang=EN-US> (E)</span>安全部門 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG�w�������ݩ����<span lang=EN-US> (Support Officers)</span>�A<span lang=EN-US>HICS
-</span>���֤ߥ|����������B��ԡB�p�e�B�]��<span lang=EN-US>/</span>��F�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：安全部門屬於幕僚<span lang=EN-US> (Support Officers)</span>，<span lang=EN-US>HICS
+</span>的核心四部門為執行、後勤、計畫、財務<span lang=EN-US>/</span>行政。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>163.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>163.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�a����Ǭ��U�C������<span lang=EN-US>?
-(108, 108s, 109) (A) </span>�{�����<span lang=EN-US> (B) </span><span class=GramE>�x�}���</span><span
-lang=EN-US> (C) </span>��E���<span lang=EN-US> (D) A+B (E) B+C <br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>災難醫學為下列何種醫學<span lang=EN-US>?
+(108, 108s, 109) (A) </span>臨床醫學<span lang=EN-US> (B) </span><span class=GramE>軍陣醫學</span><span
+lang=EN-US> (C) </span>急診醫學<span lang=EN-US> (D) A+B (E) B+C <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG�a����ǭݨ��E���<span class=GramE>�P�x�}���</span>���u�I�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：災難醫學兼具急診醫學<span class=GramE>與軍陣醫學</span>的優點。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>164.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>164.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�a���������Y������<span lang=EN-US>(MSI)</span>��<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>災難的醫療嚴重指數<span lang=EN-US>(MSI)</span>為<span
 lang=EN-US>?(109) (A) &lt;1 (B) =0 (C) &gt;=1 (D) &lt;0 (E) &gt;0 <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>MSI &gt;= 1 </span>�F��٬��u�a���v���зǡC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>MSI &gt;= 1 </span>達到稱為「災難」的標準。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>165.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>165.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�a���������ɴ���<span lang=EN-US>,</span>�{���˪̩M�˱w�T�����B�z�����<span
-lang=EN-US>? (108, 108s, 109) (A) </span>���ʴ�<span lang=EN-US> (B) </span>�I���<span
-lang=EN-US> (C) </span>��_��<span lang=EN-US> (D) </span>�ϴ���<span lang=EN-US> (E)</span>�p�e��
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>災難反應的時期中<span lang=EN-US>,</span>現場傷者和傷患確切之處理為何期<span
+lang=EN-US>? (108, 108s, 109) (A) </span>活動期<span lang=EN-US> (B) </span>施行期<span
+lang=EN-US> (C) </span>恢復期<span lang=EN-US> (D) </span>救援期<span lang=EN-US> (E)</span>計畫期
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�I����t�d�w���˶ˤ����B��Bí�w�B��e�β{���˱w�T�����B�z�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：施行期負責患者檢傷分類、初步穩定、輸送及現場傷患確切之處理。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>166.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>166.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�b<span lang=EN-US>HICS </span>�������[�c<span
-lang=EN-US>,</span>�U�C��̤��O��[�c���]�l<span lang=EN-US>?(108, 108s, 109) (A) </span>�o���x<span
-lang=EN-US> (B) </span>�w���x<span lang=EN-US> (C) </span>�p���x<span lang=EN-US> (D)
-</span>�޳N�H��<span lang=EN-US> (E)</span>�H�ƺ޲z�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>在<span lang=EN-US>HICS </span>的指揮架構<span
+lang=EN-US>,</span>下列何者不是其架構的因子<span lang=EN-US>?(108, 108s, 109) (A) </span>發言官<span
+lang=EN-US> (B) </span>安全官<span lang=EN-US> (C) </span>聯絡官<span lang=EN-US> (D)
+</span>技術人員<span lang=EN-US> (E)</span>人事管理員 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG<span lang=EN-US>ICS/HICS </span>�������������x�B�w���x�B�p���x�A���]�A�o���x�C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：<span lang=EN-US>ICS/HICS </span>的幕僚有情報官、安全官、聯絡官，不包括發言官。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>167.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>167.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̫D�j�q�˱w���˶˭�h<span lang=EN-US>?
-(107, 108, 108s, 109) (A) </span>�����v�����M�����Ϫ��f�H<span lang=EN-US> (B)</span>���_������<span
-lang=EN-US>,</span>�A����<span lang=EN-US> (C)</span>�b<span class=GramE>�@</span>�ӤH���W���d�[<span
-lang=EN-US> (D) </span>�u��²��B�i�Hí�w�B���ӷl�H�O����Ϥu�@<span lang=EN-US> (E)</span>��Ŧ������P�w���`<span
-lang=EN-US>,</span>����<span class=GramE>��</span>�u�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者非大量傷患的檢傷原則<span lang=EN-US>?
+(107, 108, 108s, 109) (A) </span>首先治療垂危但有救的病人<span lang=EN-US> (B)</span>不斷的走動<span
+lang=EN-US>,</span>再分類<span lang=EN-US> (C)</span>在<span class=GramE>一</span>個人身上停留久<span
+lang=EN-US> (D) </span>只做簡單且可以穩定且不耗損人力的急救工作<span lang=EN-US> (E)</span>心臟停止視同已死亡<span
+lang=EN-US>,</span>為最<span class=GramE>不</span>優先 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�j�q�˱w�˶ˤ����b��@�w�̨��W���d�L�[�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：大量傷患檢傷不應在單一患者身上停留過久。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>168.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>168.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��פj�q�˱w<span lang=EN-US>:</span>�ثe���˱w�H��<span
-lang=EN-US>?(107) (A) &gt;15</span>�H<span lang=EN-US> (B) 5-15</span>�H<span
-lang=EN-US> (C) 1-5</span>�H<span lang=EN-US> (D) &lt;1</span>�H <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>何謂大量傷患<span lang=EN-US>:</span>目前指傷患人數<span
+lang=EN-US>?(107) (A) &gt;15</span>人<span lang=EN-US> (B) 5-15</span>人<span
+lang=EN-US> (C) 1-5</span>人<span lang=EN-US> (D) &lt;1</span>人 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�ھڡu�x�_���j�q�˯f�w���@��k�v<span lang=EN-US>,</span>��@�a�`�{���˱w�`�H�Ƥj��<span
-lang=EN-US>15</span>�H�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：根據「台北市大量傷病患救護辦法」<span lang=EN-US>,</span>單一災害現場傷患總人數大於<span
+lang=EN-US>15</span>人。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>169.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>169.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�j�q�˱w<span lang=EN-US>:</span>���������u�@�O���ѯf�H<span
-lang=EN-US>?(107) (A) </span>�˶ˤ���<span lang=EN-US> (B) </span>�������B�m<span
-lang=EN-US> (C)</span>��e<span lang=EN-US> (D) A+B+C (E)</span>�H�W�ҫD <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>大量傷患<span lang=EN-US>:</span>醫療站的工作是提供病人<span
+lang=EN-US>?(107) (A) </span>檢傷分類<span lang=EN-US> (B) </span>基本醫療處置<span
+lang=EN-US> (C)</span>轉送<span lang=EN-US> (D) A+B+C (E)</span>以上皆非 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG���������u�@�]�A�˶ˤ����B�������B�m�M��e�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：醫療站的工作包括檢傷分類、基本醫療處置和轉送。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>170.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>170.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̤��O<span lang=EN-US> HICS </span>������<span
-lang=EN-US>?(107) (A) </span>����<span lang=EN-US> (B)</span>�p�e<span lang=EN-US>
-(C)</span>���<span lang=EN-US> (D) </span>�s�D<span lang=EN-US> (E) </span>�]�ȤΦ�F <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者不是<span lang=EN-US> HICS </span>的部門<span
+lang=EN-US>?(107) (A) </span>執行<span lang=EN-US> (B)</span>計畫<span lang=EN-US>
+(C)</span>後勤<span lang=EN-US> (D) </span>新聞<span lang=EN-US> (E) </span>財務及行政 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span lang=EN-US>HICS/ICS </span>�֤ߥ|�����]�A����B�p�e�B��ԡB�]��<span lang=EN-US>/</span>��F�A���]�A�s�D�����C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span lang=EN-US>HICS/ICS </span>核心四部門包括執行、計畫、後勤、財務<span lang=EN-US>/</span>行政，不包括新聞部門。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>171.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>171.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�x�W�Y�a�Ϧ��@�a�ƾǤu�t�o���z��<span
-lang=EN-US>,</span>�հ�<span lang=EN-US>:</span>��<span lang=EN-US>MSI</span>����<span
-lang=EN-US>? ��</span>�ɶ�<span lang=EN-US>:</span>�`�]�˱w<span lang=EN-US>:</span>��<span
-lang=EN-US>100</span>�H�ɦ�<span lang=EN-US>:</span>�a����|<span lang=EN-US> 100 </span>��<span
-lang=EN-US>/</span>��a�p��|�U<span lang=EN-US> 50 </span>��<span lang=EN-US> ��</span>���]<span
-lang=EN-US>:</span>�z���Y����<span lang=EN-US> S=1.5 </span>��|��q<span lang=EN-US>
-HTC=200 </span>��<i><span lang=EN-US>3% </span>�]�ߤH�O�u���դѪ��K��<span lang=EN-US>
-TC=HTC</span></i><span lang=EN-US>8 </span>�p��<span lang=EN-US> (A) 1 (B) 2 (C)
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>台灣某地區有一家化學工廠發生爆炸<span
+lang=EN-US>,</span>試問<span lang=EN-US>:</span>其<span lang=EN-US>MSI</span>約為<span
+lang=EN-US>? ◎</span>時間<span lang=EN-US>:</span>深夜傷患<span lang=EN-US>:</span>約<span
+lang=EN-US>100</span>人床位<span lang=EN-US>:</span>地區醫院<span lang=EN-US> 100 </span>床<span
+lang=EN-US>/</span>兩家小醫院各<span lang=EN-US> 50 </span>床<span lang=EN-US> ◎</span>假設<span
+lang=EN-US>:</span>爆炸嚴重度<span lang=EN-US> S=1.5 </span>醫院能量<span lang=EN-US>
+HTC=200 </span>床<i><span lang=EN-US>3% </span>夜晚人力只有白天的八成<span lang=EN-US>
+TC=HTC</span></i><span lang=EN-US>8 </span>小時<span lang=EN-US> (A) 1 (B) 2 (C)
 3.8 (D) 5 <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>MSI = (N * S) / TC</span>�C<span lang=EN-US>TC =
-(100+50+50)*3% * 8 * 0.8 = 38.4 </span>�H�F<span lang=EN-US>MSI = (100 * 1.5) /
-38.4 = 3.9</span>�A��<span lang=EN-US> 3.8</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>MSI = (N * S) / TC</span>。<span lang=EN-US>TC =
+(100+50+50)*3% * 8 * 0.8 = 38.4 </span>人；<span lang=EN-US>MSI = (100 * 1.5) /
+38.4 = 3.9</span>，約<span lang=EN-US> 3.8</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpFirst style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:3'><span style='font-size:13.5pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�ӷ��E�G<span lang=EN-US>0829-</span>��E<span lang=EN-US>-M06-</span><span
-class=GramE>��ʯ�</span>�h�����P�B�m<span class=GramE><span lang=EN-US>�X</span></span><span
-lang=EN-US>AI</span>�X�D<span lang=EN-US>.pdf<o:p></o:p></span></span></p>
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>來源九：<span lang=EN-US>0829-</span>急診<span lang=EN-US>-M06-</span><span
+class=GramE>急性胸</span>痛評估與處置<span class=GramE><span lang=EN-US>—</span></span><span
+lang=EN-US>AI</span>出題<span lang=EN-US>.pdf<o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpLast style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:4'><span class=GramE><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��ʯ�</span></span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�h�����P�B�m<span lang=EN-US> AI</span>�X�D<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>急性胸</span></span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>痛評估與處置<span lang=EN-US> AI</span>出題<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>172.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>172.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C���@���Ī����ݩ�<span class=GramE>��ʫa�߯g</span><span
-lang=EN-US>(ACS)</span>��l�B�m��<span lang=EN-US> MONA </span>�v���k<span lang=EN-US>?(115-57)
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列哪一項藥物不屬於<span class=GramE>急性冠心症</span><span
+lang=EN-US>(ACS)</span>初始處置的<span lang=EN-US> MONA </span>治療法<span lang=EN-US>?(115-57)
 (A) Morphine (B) Oxygen (C) Atropine (D) Nitroglycerin (E) ASA <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>Atropine </span>���ݩ�<span lang=EN-US> MONA </span>�v���k�A<span
-lang=EN-US>MONA </span>��<span lang=EN-US> Morphine, Oxygen, Nitroglycerin </span>�M<span
-lang=EN-US> ASA (Aspirin)</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>Atropine </span>不屬於<span lang=EN-US> MONA </span>治療法，<span
+lang=EN-US>MONA </span>指<span lang=EN-US> Morphine, Oxygen, Nitroglycerin </span>和<span
+lang=EN-US> ASA (Aspirin)</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>173.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>173.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�b��E����<span class=GramE>��ʯ�</span>�h�f�w�����n�ؼЬ���<span
-lang=EN-US>? (A) </span>�T�O�f�w��ɧ֥X�|<span lang=EN-US> (B) </span>���t�B�ǽT�a�E�_�öi�歷�I����<span
-lang=EN-US> (C) </span>�w�ƩҦ��i�઺�ˬd�H�ư��Ҧ��e�f<span lang=EN-US> (D) </span>�ߧY�i��߾ɺޤ�N <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>在急診評估<span class=GramE>急性胸</span>痛病患的首要目標為何<span
+lang=EN-US>? (A) </span>確保病患能盡快出院<span lang=EN-US> (B) </span>迅速且準確地診斷並進行風險分級<span
+lang=EN-US> (C) </span>安排所有可能的檢查以排除所有疾病<span lang=EN-US> (D) </span>立即進行心導管手術 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�b��E�����ݳ����A�f�w���D�n�ؼЬO�u���t�B�ǽT�a�E�_�öi�歷�I���šv�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：在急診評估胸部不適病患的主要目標是「迅速且準確地診斷並進行風險分級」。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>174.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>174.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ھڤ��<span lang=EN-US>,</span>���@����v�b�L�h�����v������<span
-lang=EN-US>,</span>���ӦA�o�ͽ��v�ץ󪺭��I�|��۴���<span lang=EN-US>? (A)</span>�u�������I��O<span
-lang=EN-US> (B)</span>�u���C���I��O<span lang=EN-US> (C)</span>�����I��O�P�C���I��O���@�P<span
-lang=EN-US> (D) </span>��Ŧ���� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>根據文件<span lang=EN-US>,</span>哪一類醫師在過去有賠償紀錄後<span
+lang=EN-US>,</span>未來再發生賠償案件的風險會顯著提高<span lang=EN-US>? (A)</span>只有高風險科別<span
+lang=EN-US> (B)</span>只有低風險科別<span lang=EN-US> (C)</span>高風險科別與低風險科別均一致<span
+lang=EN-US> (D) </span>心臟內科 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�����v�����̻P���ӦA�o�ͪ����I���׬����A�B�o�ح��I���W�Ͷզb�u�����I��O�ΧC���I��O���@�P�v�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：有賠償紀錄者與未來再發生的風險高度相關，且這種風險遞增趨勢在「高風險科別及低風險科別均一致」。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>175.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>175.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��ʯ�</span></span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�h�b��E�����D�n�P�R��]���@�O����<span
-lang=EN-US>? (A) </span>���f�٦ׯk�h<span lang=EN-US> (B) </span><span class=GramE>��ʫa�߯g</span><span
-lang=EN-US> (C) </span>�G���D�f�y<span lang=EN-US> (D) </span>�I�l�D�P�V <span
+class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>急性胸</span></span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>痛在急診中的主要致命原因之一是什麼<span
+lang=EN-US>? (A) </span>骨骼肌肉疼痛<span lang=EN-US> (B) </span><span class=GramE>急性冠心症</span><span
+lang=EN-US> (C) </span>胃食道逆流<span lang=EN-US> (D) </span>呼吸道感染 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span class=GramE>��ʫa�߯g</span><span lang=EN-US>(ACS)</span>�O<span
-class=GramE>��ʯݵh��</span>�̱`���B�P�R����]��<span class=GramE>�@</span><span lang=EN-US>,</span>�ר�]�t��ʤߦٱ��M�D�ʯ߭������¯٥ͩR���e�f�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span class=GramE>急性冠心症</span><span lang=EN-US>(ACS)</span>是<span
+class=GramE>急性胸痛中</span>最常見且致命的原因之<span class=GramE>一</span><span lang=EN-US>,</span>尤其包含急性心肌梗塞和主動脈剝離等威脅生命的疾病。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>176.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>176.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��ʫa�߯g</span></span><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>(ACS)</span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�w�̤�<span lang=EN-US>,</span>�ϥΰ��F�ӫפߦ�<span
-class=GramE>��</span>�t�J���˴�<span lang=EN-US>(<span class=SpellE>hs-cTn</span>)</span>��<span
-lang=EN-US>0/1 </span>�p�ɺ�k���D�n�u�I����<span lang=EN-US>? (A)</span>�i�H�ֳt�W�שҦ��ˬd<span
-lang=EN-US> (B) </span>���E�_�ǽT��<span lang=EN-US>,</span>�w���ư��ζE�_��ʤߦٱ��<span
-lang=EN-US> (C) </span>��֨ϥΤ߹q�Ϫ����n��<span lang=EN-US> (D) </span>�A�Ω�Ҧ���Ŧ�e�f�w�� <span
+class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>急性冠心症</span></span><span
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>(ACS)</span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>患者中<span lang=EN-US>,</span>使用高靈敏度心肌<span
+class=GramE>肌</span>鈣蛋白檢測<span lang=EN-US>(<span class=SpellE>hs-cTn</span>)</span>的<span
+lang=EN-US>0/1 </span>小時算法的主要優點為何<span lang=EN-US>? (A)</span>可以快速規避所有檢查<span
+lang=EN-US> (B) </span>高診斷準確度<span lang=EN-US>,</span>安全排除及診斷急性心肌梗塞<span
+lang=EN-US> (C) </span>減少使用心電圖的重要性<span lang=EN-US> (D) </span>適用於所有心臟疾病患者 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span lang=EN-US>ESC 0/1 </span>�p�ɺ�k�ϥ�<span class=SpellE><span
-lang=EN-US>hs-cTn</span></span>�����ߦٱ��<span lang=EN-US>,</span>���ӷP�ץi�ֳt�B�w�����ư��ζE�_<span
-lang=EN-US> NSTEMI,</span>��֫�E�Ǻ��d�Φ����C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span lang=EN-US>ESC 0/1 </span>小時算法使用<span class=SpellE><span
+lang=EN-US>hs-cTn</span></span>評估心肌梗塞<span lang=EN-US>,</span>高敏感度可快速、安全的排除或診斷<span
+lang=EN-US> NSTEMI,</span>減少急診室滯留及成本。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>177.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>177.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>TIMI </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>������<span lang=EN-US>,</span>�H�U���@�����O���I�]��<span
-lang=EN-US>? (A) </span>�~��<span lang=EN-US>&#8805;65</span>��<span lang=EN-US> (B)</span>�̪�@�g�ϥΪ������F<span
-lang=EN-US> (C)</span>�w���a�߯f<span lang=EN-US>,</span>�U��<span lang=EN-US>&#8805;50% (D)
-</span>�������<span lang=EN-US> PCI </span>�v����<span lang=EN-US>24</span>�p�ɤ� <span
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>TIMI </span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>評分中<span lang=EN-US>,</span>以下哪一項不是風險因素<span
+lang=EN-US>? (A) </span>年齡<span lang=EN-US>&#8805;65</span>歲<span lang=EN-US> (B)</span>最近一週使用阿斯匹靈<span
+lang=EN-US> (C)</span>已知冠心病<span lang=EN-US>,</span>狹窄<span lang=EN-US>&#8805;50% (D)
+</span>近期接受<span lang=EN-US> PCI </span>治療後<span lang=EN-US>24</span>小時內 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span lang=EN-US>TIMI</span>�������I�]�l�]�t�~��<span lang=EN-US>&#8805;65</span>���B�������F�ϥΥv�B�a�߯f�v���C���<span
-lang=EN-US>24</span>�p�ɤ�������ޭ��ت�<span lang=EN-US>(PCI)</span>�Q�ư��b�~�C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span lang=EN-US>TIMI</span>評分風險因子包含年齡<span lang=EN-US>&#8805;65</span>歲、阿斯匹靈使用史、冠心病史等。近期<span
+lang=EN-US>24</span>小時內接受血管重建者<span lang=EN-US>(PCI)</span>被排除在外。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>178.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>178.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>HEART
-Score</span><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��<span
-lang=EN-US>,</span>�Y���Ƭ�<span lang=EN-US>7-10</span>�N�������I<span lang=EN-US>? (A)
-</span>�C���I<span lang=EN-US> (B) </span>�����I<span lang=EN-US> (C)</span>�����I<span
-lang=EN-US>,65-50%</span>�o�ͥD�n���}��Ŧ�ƥ�<span lang=EN-US>(MACE)</span>���v<span
-lang=EN-US> (D) </span>�L�k�w�� <span lang=EN-US><br>
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>HEART
+Score</span><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>中<span
+lang=EN-US>,</span>若分數為<span lang=EN-US>7-10</span>代表什麼風險<span lang=EN-US>? (A)
+</span>低風險<span lang=EN-US> (B) </span>中風險<span lang=EN-US> (C)</span>高風險<span
+lang=EN-US>,65-50%</span>發生主要不良心臟事件<span lang=EN-US>(MACE)</span>機率<span
+lang=EN-US> (D) </span>無法預測 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>HEART Score </span>����<span lang=EN-US>7-10</span>�����ܰ����I��<span
-lang=EN-US>,</span>�o�ͭ��j��Ŧ�ƥ󷧲v�i�F<span lang=EN-US>50-65%</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>HEART Score </span>分數<span lang=EN-US>7-10</span>分表示高風險區<span
+lang=EN-US>,</span>發生重大心臟事件概率可達<span lang=EN-US>50-65%</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>179.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>179.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>STEMI </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���߹q�ϯS�x����<span lang=EN-US>? (A)
-ST </span>�q����U��<span lang=EN-US> (B) T</span>�i�˸m<span lang=EN-US> (C) ST </span>�q��ۤW��<span
-lang=EN-US>&#8805;1mm</span>�ηs�o�ͥ�����Ǿɪ���<span lang=EN-US> (D) </span>�߫ߤ��� <span
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>STEMI </span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>的心電圖特徵為何<span lang=EN-US>? (A)
+ST </span>段明顯下降<span lang=EN-US> (B) T</span>波倒置<span lang=EN-US> (C) ST </span>段顯著上升<span
+lang=EN-US>&#8805;1mm</span>或新發生左束支傳導阻滯<span lang=EN-US> (D) </span>心律不整 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>STEMI </span>�E�_�̾ڬO<span lang=EN-US>ST</span>�q��ۤW��<span
-lang=EN-US>(</span>���P�ɵ{�зǤ��P<span lang=EN-US>)</span>�ηs�o�ͪ�������Ǿɪ���<span
-lang=EN-US> (LBBB)</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>STEMI </span>診斷依據是<span lang=EN-US>ST</span>段顯著上升<span
+lang=EN-US>(</span>不同導程標準不同<span lang=EN-US>)</span>或新發生的左束支傳導阻滯<span
+lang=EN-US> (LBBB)</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>180.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>180.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��ʫa�߯g</span></span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���Ĥ@�u�Ī����U�v���]�t�U�C���X��<span
-lang=EN-US>? (A) </span>�������F�B�v�ĥ̪o�B�ܰ�<span lang=EN-US> (B) </span>�Q�����B��&#21537;��p�B�خq��<span
-lang=EN-US> (C) </span>�@���s�B<span lang=EN-US>�]-</span>���_���B<span lang=EN-US>ACEI
-(D) </span>�t���l���_���B�������F�B�v�ĥ̪o <span lang=EN-US><br>
+class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>急性冠心症</span></span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>的第一線藥物輔助治療包含下列哪幾項<span
+lang=EN-US>? (A) </span>阿斯匹靈、硝酸甘油、嗎啡<span lang=EN-US> (B) </span>利尿劑、氯&#21537;格雷、胰島素<span
+lang=EN-US> (C) </span>護心龍、<span lang=EN-US>β-</span>阻斷劑、<span lang=EN-US>ACEI
+(D) </span>鈣離子阻斷劑、阿斯匹靈、硝酸甘油 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG<span lang=EN-US>MONA </span>���������O�������F<span lang=EN-US>(Aspirin)</span>�B�v�ĥ̪o<span
-lang=EN-US>(Nitroglycerin)</span>�B�ܰ�<span lang=EN-US> (Morphine)</span>�B���<span
-lang=EN-US>(Oxygen)</span>�Ω�<span class=GramE>��ʫa�߯g</span>��ϡC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：<span lang=EN-US>MONA </span>策略指的是阿斯匹靈<span lang=EN-US>(Aspirin)</span>、硝酸甘油<span
+lang=EN-US>(Nitroglycerin)</span>、嗎啡<span lang=EN-US> (Morphine)</span>、氧氣<span
+lang=EN-US>(Oxygen)</span>用於<span class=GramE>急性冠心症</span>急救。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>181.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>181.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���ֱw�̫�ʤߦٱ�몺�g���q�`����<span
-lang=EN-US>? (A) </span><span class=GramE>�嫬��</span>�h<span lang=EN-US> (B) </span>�L�g���ΫD�嫬�g���p�I�l�x���B�w�ֵ�<span
-lang=EN-US> (C) </span>���h��æR<span lang=EN-US> (D)</span>���㥪�W���h <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>高齡患者急性心肌梗塞的症狀通常為何<span
+lang=EN-US>? (A) </span><span class=GramE>典型胸</span>痛<span lang=EN-US> (B) </span>無症狀或非典型症狀如呼吸困難、暈厥等<span
+lang=EN-US> (C) </span>腹痛伴嘔吐<span lang=EN-US> (D)</span>明顯左上腹痛 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG���ֱw��<span lang=EN-US>AMI </span>�`���D�嫬���{<span lang=EN-US>,</span>�p�I�l�x���B�w�֡B�����L�O<span
-lang=EN-US>,</span>�ƦܵL�g���Ϊ��{�ҽk�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：高齡患者<span lang=EN-US>AMI </span>常有非典型表現<span lang=EN-US>,</span>如呼吸困難、暈厥、全身無力<span
+lang=EN-US>,</span>甚至無症狀或表現模糊。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>182.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>182.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�����E���ϥΦM�I����<span lang=EN-US>(</span>�p<span
-lang=EN-US>TIMI</span>�B<span lang=EN-US>HEART)</span>�ܭ��n<span lang=EN-US>? (A)</span>���U�Ϥ��ͩR�¯ٻP�D�M�I�w��<span
-lang=EN-US>,</span>�M�w�v������<span lang=EN-US> (B) </span>��֩Ҧ��f�w���ˬd����<span
-lang=EN-US> (C)</span>�u�Ω��s�ت�<span lang=EN-US>,</span>���Ω��{�ɨM��<span lang=EN-US>
-(D)</span>���U�T�w�f�w�~�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>為何急診中使用危險分級<span lang=EN-US>(</span>如<span
+lang=EN-US>TIMI</span>、<span lang=EN-US>HEART)</span>很重要<span lang=EN-US>? (A)</span>幫助區分生命威脅與非危險患者<span
+lang=EN-US>,</span>決定治療策略<span lang=EN-US> (B) </span>減少所有病患的檢查次數<span
+lang=EN-US> (C)</span>只用於研究目的<span lang=EN-US>,</span>不用於臨床決策<span lang=EN-US>
+(D)</span>幫助確定病患年齡 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�M�I���Ũ�U�P�_�f�w���Ӥߦ�ިƥ��I<span lang=EN-US>,</span>���ɬO�_�[�j�v���ΤJ�|�[��<span
-lang=EN-US>,</span>�קK�|�E�ιL���ˬd�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：危險分級協助判斷病患未來心血管事件風險<span lang=EN-US>,</span>指導是否加強治療或入院觀察<span
+lang=EN-US>,</span>避免漏診及過度檢查。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>183.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>183.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>ACS </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��|�e���`���e�h�֤��<span lang=EN-US>?
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>ACS </span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>到院前死亡約占多少比例<span lang=EN-US>?
 (A) 10% (B) 25% (C) 50% (D) 75% <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>ACS</span>�w�̬��@�b<span lang=EN-US>(52%)</span>�����`�o�ͦb��|�e<span
-lang=EN-US>,</span>�ϬM�X��ʪv�����f�����n�ʡC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>ACS</span>患者約一半<span lang=EN-US>(52%)</span>的死亡發生在到院前<span
+lang=EN-US>,</span>反映出急性治療窗口的重要性。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>184.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>184.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��ʯ�</span></span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�h������<span lang=EN-US>,</span>�߹q�ϵo�{<span
-lang=EN-US>ST</span>�q�U���ΰʺA<span lang=EN-US>T</span>�i�˸m�h���ܦ�ت��p<span lang=EN-US>?
-(A)</span>�����I�D<span lang=EN-US> ST</span>�q�W��<span class=GramE>�a�߯g</span><span
-lang=EN-US>(NSTE-ACS) (B) </span>�D��<span class=GramE>�]�ʯݵh</span><span
-lang=EN-US> (C) ST</span>�q�W�ɫ��ߦٱ��<span lang=EN-US>(STEMI) (D) </span>�ߥ]�� <span
+class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>急性胸</span></span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>痛評估中<span lang=EN-US>,</span>心電圖發現<span
+lang=EN-US>ST</span>段下降或動態<span lang=EN-US>T</span>波倒置多提示何種狀況<span lang=EN-US>?
+(A)</span>高風險非<span lang=EN-US> ST</span>段上升<span class=GramE>冠心症</span><span
+lang=EN-US>(NSTE-ACS) (B) </span>非心<span class=GramE>因性胸痛</span><span
+lang=EN-US> (C) ST</span>段上升型心肌梗塞<span lang=EN-US>(STEMI) (D) </span>心包炎 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG<span lang=EN-US>ST</span>�q�U���ΰʺA<span lang=EN-US>T</span>�i�˸m�q�`�N���ʦ�<span
-lang=EN-US>,</span>���ܰ����I�D<span lang=EN-US>ST</span>�q�W�ɫ�<span lang=EN-US> ACS</span>�C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：<span lang=EN-US>ST</span>段下降或動態<span lang=EN-US>T</span>波倒置通常代表缺血<span
+lang=EN-US>,</span>提示高風險非<span lang=EN-US>ST</span>段上升型<span lang=EN-US> ACS</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>185.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>185.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ھڬ���e�f�ި�P�w�����߲έp<span
-lang=EN-US>,</span><span class=GramE>��ʯ�</span>�h�b��E�f�H�D�D�����ƦW�M��Ҭ���<span
-lang=EN-US>? (A)</span>��<span lang=EN-US>1</span>�W<span lang=EN-US>,</span>�e������E<span
-lang=EN-US> 8.0% (B)</span>��<span lang=EN-US>2</span>�W<span lang=EN-US>,</span>�e������E<span
-lang=EN-US> 5.4% (C)</span>��<span lang=EN-US>3</span>�W<span lang=EN-US>,</span>�e������E<span
-lang=EN-US>3.8% (D)</span>��<span lang=EN-US>4</span>�W<span lang=EN-US>,</span>�e������E<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>根據美國疾病管制與預防中心統計<span
+lang=EN-US>,</span><span class=GramE>急性胸</span>痛在急診病人主訴中的排名和比例為何<span
+lang=EN-US>? (A)</span>第<span lang=EN-US>1</span>名<span lang=EN-US>,</span>占全部急診<span
+lang=EN-US> 8.0% (B)</span>第<span lang=EN-US>2</span>名<span lang=EN-US>,</span>占全部急診<span
+lang=EN-US> 5.4% (C)</span>第<span lang=EN-US>3</span>名<span lang=EN-US>,</span>占全部急診<span
+lang=EN-US>3.8% (D)</span>第<span lang=EN-US>4</span>名<span lang=EN-US>,</span>占全部急診<span
 lang=EN-US> 3.1% <br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�ھڤ����<span lang=EN-US>,</span><span class=GramE>��ʯ�</span>�h����E�f�H�`���D�D��<span
-class=GramE>�@</span><span lang=EN-US>,</span>�b����e������E<span lang=EN-US>5.4%,</span>�ƦW��<span
-lang=EN-US>2</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：根據文件資料<span lang=EN-US>,</span><span class=GramE>急性胸</span>痛為急診病人常見主訴之<span
+class=GramE>一</span><span lang=EN-US>,</span>在美國占全部急診<span lang=EN-US>5.4%,</span>排名第<span
+lang=EN-US>2</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>186.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>186.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�b��E�ݵh�w�̤�<span lang=EN-US>,</span>��ʫ¯٥ͩR�e�f����Ҭ����h��<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>在急診胸痛患者中<span lang=EN-US>,</span>急性威脅生命疾病的比例約為多少<span
 lang=EN-US>? (A) 5.5% (B) 12-20% (C) 50% (D) 85% <br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG��E�ݵh�w�̪��E�_������<span lang=EN-US>:</span>�D�S���ʯݵh�W�L<span lang=EN-US>50%,</span>�ߦ�ޭ�]�e<span
-lang=EN-US>12-20%,</span>�ӫ�ʫ¯٥ͩR���e�f���e<span lang=EN-US>5.5%</span>�C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：急診胸痛患者的診斷分布為<span lang=EN-US>:</span>非特異性胸痛超過<span lang=EN-US>50%,</span>心血管原因占<span
+lang=EN-US>12-20%,</span>而急性威脅生命的疾病約占<span lang=EN-US>5.5%</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>187.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>187.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>STEMI (ST</span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�q�ɰ��ߦٱ��<span lang=EN-US>)</span>���߹q�϶E�_�зǤ�<span
-lang=EN-US>,V2</span>�B<span lang=EN-US>V3</span>�ɵ{<span lang=EN-US>ST</span>�q�ɰ��ݭn�F��h��<span
-lang=EN-US>? (A) &gt;1 mm (B) &gt;1.5 mm (&gt;40</span>��<span lang=EN-US>&gt;2.0mm,&lt;40</span>��<span
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>STEMI (ST</span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>段升高心肌梗塞<span lang=EN-US>)</span>的心電圖診斷標準中<span
+lang=EN-US>,V2</span>、<span lang=EN-US>V3</span>導程<span lang=EN-US>ST</span>段升高需要達到多少<span
+lang=EN-US>? (A) &gt;1 mm (B) &gt;1.5 mm (&gt;40</span>歲<span lang=EN-US>&gt;2.0mm,&lt;40</span>歲<span
 lang=EN-US>&gt;2.5 mm) (C) &gt;2.0 mm (D) &gt;2.5 mm <br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span lang=EN-US>STEMI</span>���E�_�зǬ�<span lang=EN-US>:</span>�@��ɵ{<span
-lang=EN-US>ST</span>�q�ɰ�<span lang=EN-US>&gt;1mm,</span>��<span lang=EN-US>V2</span>�B<span
-lang=EN-US>V3 </span>�ɵ{�ݭn<span lang=EN-US>&gt;1.5mm</span>�F�B�~��<span lang=EN-US>&gt;40</span>���ݭn<span
-lang=EN-US>&gt;2.0mm,&lt;40</span>���ݭn<span lang=EN-US>&gt;2.5mm</span>�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span lang=EN-US>STEMI</span>的診斷標準為<span lang=EN-US>:</span>一般導程<span
+lang=EN-US>ST</span>段升高<span lang=EN-US>&gt;1mm,</span>但<span lang=EN-US>V2</span>、<span
+lang=EN-US>V3 </span>導程需要<span lang=EN-US>&gt;1.5mm</span>；且年齡<span lang=EN-US>&gt;40</span>歲需要<span
+lang=EN-US>&gt;2.0mm,&lt;40</span>歲需要<span lang=EN-US>&gt;2.5mm</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>188.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>188.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���ӷP�ʦٶt�J��<span lang=EN-US>(<span
-class=SpellE>hs-cTn</span>)</span>��<span lang=EN-US>ESC 0/1</span>�p�ɺt��k�i�H�ֳt�����h�֤�Ҫ��w��<span
-lang=EN-US>? (A) 50-60% (B) 68-75% (C) 80-90% (D) 95%</span>�H�W <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>高敏感性肌鈣蛋白<span lang=EN-US>(<span
+class=SpellE>hs-cTn</span>)</span>的<span lang=EN-US>ESC 0/1</span>小時演算法可以快速分類多少比例的患者<span
+lang=EN-US>? (A) 50-60% (B) 68-75% (C) 80-90% (D) 95%</span>以上 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span lang=EN-US>ESC 0/1</span>�p�ɺt��k�ϥ�<span class=SpellE><span
-lang=EN-US>hs-cTn</span></span>�i�H�ֳt�ư��νT�E��<span lang=EN-US>68-75%</span>���w�̡C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span lang=EN-US>ESC 0/1</span>小時演算法使用<span class=SpellE><span
+lang=EN-US>hs-cTn</span></span>可以快速排除或確診約<span lang=EN-US>68-75%</span>的患者。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>189.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>189.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>TIMI </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�����t�Τ�<span lang=EN-US>,</span>�H�U�������O��������<span
-lang=EN-US>? (A)</span>�~��<span lang=EN-US>&#8805;65</span>��<span lang=EN-US> (B) </span>�̪�@�g�ϥιL<span
-lang=EN-US> aspirin (C)</span>����<span lang=EN-US>&lt;90mmHg (D) ST </span>�q����<span
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>TIMI </span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>評分系統中<span lang=EN-US>,</span>以下哪項不是評分項目<span
+lang=EN-US>? (A)</span>年齡<span lang=EN-US>&#8805;65</span>歲<span lang=EN-US> (B) </span>最近一週使用過<span
+lang=EN-US> aspirin (C)</span>血壓<span lang=EN-US>&lt;90mmHg (D) ST </span>段偏移<span
 lang=EN-US>&#8805;0.5mm <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG����<span lang=EN-US>&lt;90mmHg </span>���O<span lang=EN-US> TIMI </span>�������ءA�ӬO�v���T�үg���Ҷq�C<span
-lang=EN-US>TIMI </span>�����]�A�~�֡B<span lang=EN-US>CAD</span>�M�I�]�l�B<span lang=EN-US>ASA</span>�ϥΥv�B�Y���ߵ��h�B<span
-lang=EN-US>ST</span>�q�����B�ߦٻï��ɰ��B�w���a���ʯ߯U��<span lang=EN-US>&#8805;50%</span>�C<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：血壓<span lang=EN-US>&lt;90mmHg </span>不是<span lang=EN-US> TIMI </span>評分項目，而是治療禁忌症的考量。<span
+lang=EN-US>TIMI </span>評分包括年齡、<span lang=EN-US>CAD</span>危險因子、<span lang=EN-US>ASA</span>使用史、嚴重心絞痛、<span
+lang=EN-US>ST</span>段偏移、心肌酵素升高、已知冠狀動脈狹窄<span lang=EN-US>&#8805;50%</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>190.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>190.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>HEART </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�����t�Ϊ�<span lang=EN-US>5</span>�Ӳզ��n�����]�A�U�C����<span
-lang=EN-US>? (A) History(</span>�f�v<span lang=EN-US>) (B)ECG(</span>�߹q��<span
-lang=EN-US>) (C)Age(</span>�~��<span lang=EN-US>) (D) Blood pressure(</span>����<span
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>HEART </span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>評分系統的<span lang=EN-US>5</span>個組成要素不包括下列哪項<span
+lang=EN-US>? (A) History(</span>病史<span lang=EN-US>) (B)ECG(</span>心電圖<span
+lang=EN-US>) (C)Age(</span>年齡<span lang=EN-US>) (D) Blood pressure(</span>血壓<span
 lang=EN-US>) <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span lang=EN-US>HEART </span>������<span lang=EN-US>5</span>�ӭn���զ�<span
-lang=EN-US>: History</span>�B<span lang=EN-US>ECG</span>�B<span lang=EN-US>Age</span>�B<span
-lang=EN-US>Risk factors</span>�B<span lang=EN-US>Troponin</span>�A���]�A�����C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span lang=EN-US>HEART </span>評分由<span lang=EN-US>5</span>個要素組成<span
+lang=EN-US>: History</span>、<span lang=EN-US>ECG</span>、<span lang=EN-US>Age</span>、<span
+lang=EN-US>Risk factors</span>、<span lang=EN-US>Troponin</span>，不包括血壓。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>191.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>191.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���<span lang=EN-US> STEMI</span>�w��<span
-lang=EN-US>,</span>�z�Q��<span lang=EN-US> Door to balloon </span>�ɶ����Ӧb�h�[��<span
-lang=EN-US>? (A) &lt;30</span>����<span lang=EN-US> (B) &lt;60</span>����<span
-lang=EN-US> (C) &lt;90</span>����<span lang=EN-US> (D) &lt;120 </span>���� <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>對於<span lang=EN-US> STEMI</span>患者<span
+lang=EN-US>,</span>理想的<span lang=EN-US> Door to balloon </span>時間應該在多久內<span
+lang=EN-US>? (A) &lt;30</span>分鐘<span lang=EN-US> (B) &lt;60</span>分鐘<span
+lang=EN-US> (C) &lt;90</span>分鐘<span lang=EN-US> (D) &lt;120 </span>分鐘 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>STEMI</span>�w�̪�<span class=GramE>�A��y�ؼ�</span>�ɶ���<span
-lang=EN-US>: Door to balloon (PCI) &lt;90</span>�����C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>STEMI</span>患者的<span class=GramE>再灌流目標</span>時間為<span
+lang=EN-US>: Door to balloon (PCI) &lt;90</span>分鐘。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>192.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>192.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>MONA </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�v���k��<span lang=EN-US>,</span>�H�U��<span
-class=GramE>��</span>�Ī��b����<span lang=EN-US>&lt;90mmHg </span>�����קK�ϥ�<span
-lang=EN-US>? (A) Morphine </span>�M<span lang=EN-US> NTG (B) Oxygen </span>�M<span
-lang=EN-US> ASA (C) </span>��<span lang=EN-US> Morphine (D) </span>��<span
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>MONA </span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>治療法中<span lang=EN-US>,</span>以下哪<span
+class=GramE>個</span>藥物在血壓<span lang=EN-US>&lt;90mmHg </span>時應避免使用<span
+lang=EN-US>? (A) Morphine </span>和<span lang=EN-US> NTG (B) Oxygen </span>和<span
+lang=EN-US> ASA (C) </span>僅<span lang=EN-US> Morphine (D) </span>僅<span
 lang=EN-US>NTG <br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�������L�C<span lang=EN-US>(&lt;90mmHg)</span>�ɡA���קK�ϥ�<span lang=EN-US>morphine
-</span>��<span lang=EN-US>NTG</span>�A�]���G�̷|�Ϧ�����C�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：當血壓過低<span lang=EN-US>(&lt;90mmHg)</span>時，應避免使用<span lang=EN-US>morphine
+</span>或<span lang=EN-US>NTG</span>，因為二者會使血壓更低。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>193.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>193.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���D<span lang=EN-US> ST</span><span
-class=GramE>�q�ɰ��a��</span>�g<span lang=EN-US>(NSTE-ACS)</span>�w��<span lang=EN-US>,</span>�H�U�����v���O����T�Ҫ�<span
-lang=EN-US>? (A) Plavix (B) Heparin (C) t-PA(</span>��귻�Ѿ�<span lang=EN-US>) (D)
-GP IIb/Illa </span>��� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>對於非<span lang=EN-US> ST</span><span
+class=GramE>段升高冠心</span>症<span lang=EN-US>(NSTE-ACS)</span>患者<span lang=EN-US>,</span>以下哪項治療是絕對禁忌的<span
+lang=EN-US>? (A) Plavix (B) Heparin (C) t-PA(</span>血栓溶解劑<span lang=EN-US>) (D)
+GP IIb/Illa </span>抑制劑 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG���D<span lang=EN-US>ST</span><span class=GramE>�q�ɰ��a��</span>�g�w�̡u���i��<span
-lang=EN-US>t-PA!!</span>�v�A<span lang=EN-US>t-PA(</span>��귻�Ѿ�<span lang=EN-US>)</span>�ȾA�Ω�<span
-lang=EN-US>STEMI</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：對於非<span lang=EN-US>ST</span><span class=GramE>段升高冠心</span>症患者「不可用<span
+lang=EN-US>t-PA!!</span>」，<span lang=EN-US>t-PA(</span>血栓溶解劑<span lang=EN-US>)</span>僅適用於<span
+lang=EN-US>STEMI</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>194.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>194.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ھ�<span lang=EN-US> TIMI </span>����<span
-lang=EN-US>,</span>�o��<span lang=EN-US>6-7</span>���w��<span lang=EN-US>14</span>�Ѥ��o�ͤ��}��Ŧ�ƥ󪺭��I����<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>根據<span lang=EN-US> TIMI </span>評分<span
+lang=EN-US>,</span>得分<span lang=EN-US>6-7</span>分患者<span lang=EN-US>14</span>天內發生不良心臟事件的風險為何<span
 lang=EN-US>? (A) 13.2% (B) 19.9% (C) 26.2% (D) 40.9% <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span lang=EN-US>TIMI</span>���I���Ū���ܡA<span lang=EN-US>6-7</span>���ݩ�S�����I�A�o�ͭ��I��<span
-lang=EN-US>40.9%</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span lang=EN-US>TIMI</span>風險分級表顯示，<span lang=EN-US>6-7</span>分屬於特高風險，發生風險為<span
+lang=EN-US>40.9%</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>195.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>195.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�C�~��������h�֤H�]�ݵh���E�N�E<span
-lang=EN-US>,</span><span class=GramE>��</span>��E�`���ƪ��ʤ���̱���H�U���@��<span lang=EN-US>?
-(A) 700</span>�U�H<span lang=EN-US>,5.4% (B) 700</span>�U�H<span lang=EN-US>,8.0%
-(C)500</span>�U�H<span lang=EN-US>,5.4% (D) 700</span>�U�H<span lang=EN-US>,3.8% <br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>每年美國約有多少人因胸痛到急診就診<span
+lang=EN-US>,</span><span class=GramE>佔</span>急診總次數的百分比最接近以下哪一組<span lang=EN-US>?
+(A) 700</span>萬人<span lang=EN-US>,5.4% (B) 700</span>萬人<span lang=EN-US>,8.0%
+(C)500</span>萬人<span lang=EN-US>,5.4% (D) 700</span>萬人<span lang=EN-US>,3.8% <br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG����<span lang=EN-US>CDC </span>�έp�A�C�~����<span lang=EN-US>700</span>�U�H�]�ݵh�N�E<span
-lang=EN-US>,</span>�e�Ҧ���E��<span lang=EN-US>5.4%</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：美國<span lang=EN-US>CDC </span>統計，每年約有<span lang=EN-US>700</span>萬人因胸痛就診<span
+lang=EN-US>,</span>占所有急診的<span lang=EN-US>5.4%</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>196.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>196.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�b��E���N�E���ݵh�w�̤�<span lang=EN-US>,</span>�U�C��<span
-class=GramE>��</span>�϶��̱���P�R��<span lang=EN-US>(life-threatening)</span>�ߦ�ޯf�ܪ����<span
-lang=EN-US>? (A)</span>��<span lang=EN-US>5.5% (B)</span>��<span lang=EN-US>12-20%
-(C)</span>�W�L<span lang=EN-US>50% (D) </span>�p��<span lang=EN-US>1% <br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>在急診部就診的胸痛患者中<span lang=EN-US>,</span>下列哪<span
+class=GramE>個</span>區間最接近致命性<span lang=EN-US>(life-threatening)</span>心血管病變的比例<span
+lang=EN-US>? (A)</span>約<span lang=EN-US>5.5% (B)</span>約<span lang=EN-US>12-20%
+(C)</span>超過<span lang=EN-US>50% (D) </span>小於<span lang=EN-US>1% <br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG��E�ݵh�w�̤���<span lang=EN-US>5.5% </span>�̲׳Q�E�_���i��M�ΥͩR���f�ܡC<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：急診胸痛患者中約<span lang=EN-US>5.5% </span>最終被診斷為可能危及生命的病變。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>197.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>197.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ھ�<span lang=EN-US> 2015 ESC
-0/1 </span>�p�ɪk�h<span lang=EN-US>,</span>�ϥΰ��ӷP�ʤߦ�<span class=GramE>��</span>�t�J��<span
-lang=EN-US>T(<span class=SpellE>hs-cTnT</span>)</span>��<span lang=EN-US>rule-out</span>���P�_�зǬ���<span
-lang=EN-US>? (A) 0 </span>�p��<span lang=EN-US> <span class=SpellE>hs-cTnT</span>
-&lt; 5 ng/L (B) 0 </span>�p��<span lang=EN-US> <span class=SpellE>hs-cTnT</span>
-&lt; 12 ng/L</span>�B<span lang=EN-US>1</span>�p�ɼW�q<span lang=EN-US> &lt;3 ng/L
-(C) 0 </span>�p��<span lang=EN-US> <span class=SpellE>hs-cTnT</span> &#8805; 52 ng/L
-(D)</span>�ŦX<span lang=EN-US>A</span>��<span lang=EN-US>B <br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>根據<span lang=EN-US> 2015 ESC
+0/1 </span>小時法則<span lang=EN-US>,</span>使用高敏感性心肌<span class=GramE>肌</span>鈣蛋白<span
+lang=EN-US>T(<span class=SpellE>hs-cTnT</span>)</span>做<span lang=EN-US>rule-out</span>的判斷標準為何<span
+lang=EN-US>? (A) 0 </span>小時<span lang=EN-US> <span class=SpellE>hs-cTnT</span>
+&lt; 5 ng/L (B) 0 </span>小時<span lang=EN-US> <span class=SpellE>hs-cTnT</span>
+&lt; 12 ng/L</span>且<span lang=EN-US>1</span>小時增量<span lang=EN-US> &lt;3 ng/L
+(C) 0 </span>小時<span lang=EN-US> <span class=SpellE>hs-cTnT</span> &#8805; 52 ng/L
+(D)</span>符合<span lang=EN-US>A</span>或<span lang=EN-US>B <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span lang=EN-US>rule-out </span>�зǬ��u<span lang=EN-US>0 </span>�p��<span
-lang=EN-US> <span class=SpellE>hs-cTnT</span> &lt; 5 ng/L</span>�v �Ρu<span
-lang=EN-US>0 </span>�p��<span lang=EN-US> &lt; 12 ng/L</span>�B<span lang=EN-US>1</span>�p�ɼW�q<span
-lang=EN-US> &lt;3 ng/L</span>�v�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span lang=EN-US>rule-out </span>標準為「<span lang=EN-US>0 </span>小時<span
+lang=EN-US> <span class=SpellE>hs-cTnT</span> &lt; 5 ng/L</span>」 或「<span
+lang=EN-US>0 </span>小時<span lang=EN-US> &lt; 12 ng/L</span>且<span lang=EN-US>1</span>小時增量<span
+lang=EN-US> &lt;3 ng/L</span>」。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>198.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>198.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>TIMI Risk
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>TIMI Risk
 Score (UA/NSTEMI)</span><span style='mso-bidi-font-size:12.0pt;font-family:
-"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:
-TH'>�������ؤ�<span lang=EN-US>,</span>�U�C���@�����ݩ�p������<span lang=EN-US>? (A)</span>�~��<span
-lang=EN-US>&#8805;65 </span>��<span lang=EN-US> (B) </span>�L�h<span lang=EN-US> 24 </span>�p�ɤ�<span
-lang=EN-US>&#8805;2</span>���Y���ߵ��h�o�@<span lang=EN-US> (C)</span>�L�h�ϥΨx��<span lang=EN-US>(Heparin)
-(D) </span>�즸����ߦٻï�<span lang=EN-US>(CK-MB </span>��<span lang=EN-US> Troponin)</span>����
+"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:
+TH'>評分項目中<span lang=EN-US>,</span>下列哪一項不屬於計分指標<span lang=EN-US>? (A)</span>年齡<span
+lang=EN-US>&#8805;65 </span>歲<span lang=EN-US> (B) </span>過去<span lang=EN-US> 24 </span>小時內<span
+lang=EN-US>&#8805;2</span>次嚴重心絞痛發作<span lang=EN-US> (C)</span>過去使用肝素<span lang=EN-US>(Heparin)
+(D) </span>初次檢驗心肌酵素<span lang=EN-US>(CK-MB </span>或<span lang=EN-US> Troponin)</span>陽性
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>TIMI </span>������<span lang=EN-US>7</span>�Ӷ��ؤ����]�t�ϥΨx��<span
-lang=EN-US>(Heparin)</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>TIMI </span>評分的<span lang=EN-US>7</span>個項目中不包含使用肝素<span
+lang=EN-US>(Heparin)</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>199.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>199.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>HEART
-Score </span><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���j�c�����]�t�U�C���@��<span
-lang=EN-US>? (A) History(</span>�f�v<span lang=EN-US>) (B) Vital signs(</span>�ͩR�x�H<span
-lang=EN-US>) (C)ECG(</span>�߹q��<span lang=EN-US>) (D) Troponin (</span>�ߦٻï�<span
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>HEART
+Score </span><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>五大構面不包含下列哪一項<span
+lang=EN-US>? (A) History(</span>病史<span lang=EN-US>) (B) Vital signs(</span>生命徵象<span
+lang=EN-US>) (C)ECG(</span>心電圖<span lang=EN-US>) (D) Troponin (</span>心肌酵素<span
 lang=EN-US>) <br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span lang=EN-US>HEART Score </span>��<span class=GramE>���Ӻc</span>�����O��<span
-lang=EN-US> History</span>�B<span lang=EN-US>ECG</span>�B<span lang=EN-US>Age</span>�B<span
-lang=EN-US>Risk factors</span>�B<span lang=EN-US>Troponin</span>�A���ǤJ�ͩR�x�H�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span lang=EN-US>HEART Score </span>的<span class=GramE>五個構</span>面分別為<span
+lang=EN-US> History</span>、<span lang=EN-US>ECG</span>、<span lang=EN-US>Age</span>、<span
+lang=EN-US>Risk factors</span>、<span lang=EN-US>Troponin</span>，不納入生命徵象。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>200.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>200.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���<span lang=EN-US>ST</span>�q�W�ɫ��ߦٱ��<span
-lang=EN-US>(STEMI)</span>�w��<span lang=EN-US>,</span>��E�u<span lang=EN-US>door-to-balloon
-time</span>�v���v���ؼЮɶ�����<span lang=EN-US>? (A) A.&#8804;90 </span>����<span lang=EN-US>
-(B) B. &#8804;60 </span>����<span lang=EN-US> (C) C. &#8804;120 </span>����<span lang=EN-US>
-(D) D.&#8804;30 </span>���� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>對於<span lang=EN-US>ST</span>段上升型心肌梗塞<span
+lang=EN-US>(STEMI)</span>患者<span lang=EN-US>,</span>急診「<span lang=EN-US>door-to-balloon
+time</span>」的治療目標時間為何<span lang=EN-US>? (A) A.&#8804;90 </span>分鐘<span lang=EN-US>
+(B) B. &#8804;60 </span>分鐘<span lang=EN-US> (C) C. &#8804;120 </span>分鐘<span lang=EN-US>
+(D) D.&#8804;30 </span>分鐘 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG<span lang=EN-US>STEMI</span>�w�̪�<span class=GramE>�A��y�ؼ�</span>�ɶ���<span
-lang=EN-US>: Door to balloon (PCI) </span>��<span lang=EN-US>&#8804;90</span>�����C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：<span lang=EN-US>STEMI</span>患者的<span class=GramE>再灌流目標</span>時間為<span
+lang=EN-US>: Door to balloon (PCI) </span>應<span lang=EN-US>&#8804;90</span>分鐘。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>201.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>201.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����<span lang=EN-US> STEMI </span>���߹q�ϩw�q<span
-lang=EN-US>,</span>�U�C�ԭz��̥��T<span lang=EN-US>? (A) </span>��Ӭ۾F����ɵ{<span
-lang=EN-US> ST</span>�q�W��<span lang=EN-US>&#8805;1mm,</span>�Ψ�Ӭ۾F�ݫe�ɵ{<span lang=EN-US>
-ST</span>�q�W��<span lang=EN-US>&#8805;2mm (B)</span>���@�ɵ{<span lang=EN-US> ST </span>�q�u�n�W��<span
-lang=EN-US>&#8805;0.5mm </span>�Y�i�E�_<span lang=EN-US> (C)</span>�u�n���ʺA��<span
-lang=EN-US>T</span>�i�˸m�Y����<span lang=EN-US> STEMI (D)</span>�ȷs�o��<span
-lang=EN-US> LBBB </span>�Y�i�E�_<span lang=EN-US> STEMI <br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於<span lang=EN-US> STEMI </span>的心電圖定義<span
+lang=EN-US>,</span>下列敘述何者正確<span lang=EN-US>? (A) </span>兩個相鄰肢體導程<span
+lang=EN-US> ST</span>段上升<span lang=EN-US>&#8805;1mm,</span>或兩個相鄰胸前導程<span lang=EN-US>
+ST</span>段上升<span lang=EN-US>&#8805;2mm (B)</span>任一導程<span lang=EN-US> ST </span>段只要上升<span
+lang=EN-US>&#8805;0.5mm </span>即可診斷<span lang=EN-US> (C)</span>只要有動態性<span
+lang=EN-US>T</span>波倒置即視為<span lang=EN-US> STEMI (D)</span>僅新發生<span
+lang=EN-US> LBBB </span>即可診斷<span lang=EN-US> STEMI <br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG<span lang=EN-US>STEMI </span>���߹q�ϯS�x���u�ܤ֨�Ӭ۾F����ɵ{<span lang=EN-US> ST</span>�q�W��<span
-lang=EN-US> &#8805;1mm,</span>�Φܤ֨�Ӭ۾F�ݫe�ɵ{<span lang=EN-US> ST</span>�q�W��<span
-lang=EN-US> &#8805;2mm</span>�v�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：<span lang=EN-US>STEMI </span>的心電圖特徵為「至少兩個相鄰肢體導程<span lang=EN-US> ST</span>段上升<span
+lang=EN-US> &#8805;1mm,</span>或至少兩個相鄰胸前導程<span lang=EN-US> ST</span>段上升<span
+lang=EN-US> &#8805;2mm</span>」。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>202.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>202.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�b<span lang=EN-US>85</span>���H�W���ѤH��ʤߦٱ��<span
-lang=EN-US>(AMI)</span>�w�̤�<span lang=EN-US>,</span>�U�C��ثD�嫬���{�̱`��<span
-lang=EN-US>? (A) </span>��o�ʩI�l��P<span lang=EN-US> (B) </span>����ݵh<span
-lang=EN-US> (C) </span>����Y�h<span lang=EN-US> (D) </span>����<span class=GramE>�</span>�o
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>在<span lang=EN-US>85</span>歲以上的老人急性心肌梗塞<span
+lang=EN-US>(AMI)</span>患者中<span lang=EN-US>,</span>下列何種非典型表現最常見<span
+lang=EN-US>? (A) </span>突發性呼吸急促<span lang=EN-US> (B) </span>明顯胸痛<span
+lang=EN-US> (C) </span>單純頭痛<span lang=EN-US> (D) </span>全身<span class=GramE>瘙</span>癢
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG����<span lang=EN-US> AMI </span>�w�̱`�L����ݵh�A��<span lang=EN-US>35-59% </span>�H��o�ʩI�l��P<span
-lang=EN-US>(dyspnea)</span>���D�n���{�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：高齡<span lang=EN-US> AMI </span>患者常無明顯胸痛，約<span lang=EN-US>35-59% </span>以突發性呼吸急促<span
+lang=EN-US>(dyspnea)</span>為主要表現。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>203.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>203.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�b<span class=GramE>��ʯ�</span>�h�ֳt�E�_�y�{��<span
-lang=EN-US>,</span>�T�{<span class=GramE>�a�߯g</span><span lang=EN-US>(ACS)</span>�ܤֻݱq�U�C�T���ˬd�������X���n��<span
-lang=EN-US>? (A) </span>�ⶵ<span lang=EN-US> (B)</span>�@��<span lang=EN-US> (C) </span>�T��<span
-lang=EN-US> (D) </span>�|�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>在<span class=GramE>急性胸</span>痛快速診斷流程中<span
+lang=EN-US>,</span>確認<span class=GramE>冠心症</span><span lang=EN-US>(ACS)</span>至少需從下列三項檢查中滿足幾項要件<span
+lang=EN-US>? (A) </span>兩項<span lang=EN-US> (B)</span>一項<span lang=EN-US> (C) </span>三項<span
+lang=EN-US> (D) </span>四項 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�ֳt�E�_<span lang=EN-US> ACS </span>�����P�ɦҶq�u�{�ɯg��<span lang=EN-US>(</span>�ݵh<span
-lang=EN-US>)</span>�v�B�u�߹q���ܤ�<span lang=EN-US>(</span>�ʦ�B�l�ˡB���<span lang=EN-US>)</span>�v�Ρu�ߦٻï�����<span
-lang=EN-US>(CK/CK-MB </span>��<span lang=EN-US> Troponin)</span>�v�T�̤������N�ⶵ�C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：快速診斷<span lang=EN-US> ACS </span>必須同時考量「臨床症狀<span lang=EN-US>(</span>胸痛<span
+lang=EN-US>)</span>」、「心電圖變化<span lang=EN-US>(</span>缺血、損傷、梗塞<span lang=EN-US>)</span>」及「心肌酵素改變<span
+lang=EN-US>(CK/CK-MB </span>或<span lang=EN-US> Troponin)</span>」三者中的任意兩項。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>204.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>204.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>HEART
-Score</span><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��<span
-lang=EN-US>,</span>�`��<span lang=EN-US>7-10</span>���w����<span class=GramE>�g</span>���o�ͭ��j���}��Ŧ�ƥ�<span
-lang=EN-US>(MACE)</span>�����I������<span lang=EN-US>? (A) 50-65% (B) 12-16.6% (C)
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>HEART
+Score</span><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>中<span
+lang=EN-US>,</span>總分<span lang=EN-US>7-10</span>分預測六<span class=GramE>週</span>內發生重大不良心臟事件<span
+lang=EN-US>(MACE)</span>的風險介於何者<span lang=EN-US>? (A) 50-65% (B) 12-16.6% (C)
 0.9-1.7% (D) 80-95% <br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG<span lang=EN-US>HEART Score 7-10 </span>���������I<span lang=EN-US>,50-65%
-</span>�|�o��<span lang=EN-US> MACE</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：<span lang=EN-US>HEART Score 7-10 </span>分為高風險<span lang=EN-US>,50-65%
+</span>會發生<span lang=EN-US> MACE</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>205.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>205.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��E�ݵh�Ӯפ�<span lang=EN-US>,</span>�����h�֤�Ҭ��u��ʫ¯٥ͩR���f�p�v<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>急診胸痛個案中<span lang=EN-US>,</span>約有多少比例為「急性威脅生命的病況」<span
 lang=EN-US>? (A) 1% (B) 5.5% (C) 12-20% (D) 50% <br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG��v�����X��E<span class=GramE>�ݵh��</span><span lang=EN-US>5.5% </span>�ݭP�R�ʫ�g<span
-lang=EN-US> (</span>�p<span lang=EN-US> AMI, Aortic dissection, PE)</span>�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：投影片指出急診<span class=GramE>胸痛約</span><span lang=EN-US>5.5% </span>屬致命性急症<span
+lang=EN-US> (</span>如<span lang=EN-US> AMI, Aortic dissection, PE)</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>206.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>206.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��E<span class=GramE>�ݵh�̱`��</span>���E�_�����O�U�C���<span
-lang=EN-US>? (A) </span>�ߦٱ��<span lang=EN-US> (B) </span>�D�ʯ߭���<span lang=EN-US>
-(C) </span>�D�S���ʯݵh<span lang=EN-US> (D) </span>�ͮ�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>急診<span class=GramE>胸痛最常見</span>的診斷分類是下列何者<span
+lang=EN-US>? (A) </span>心肌梗塞<span lang=EN-US> (B) </span>主動脈剝離<span lang=EN-US>
+(C) </span>非特異性胸痛<span lang=EN-US> (D) </span>肺栓塞 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�D�S���ʯݵh<span class=GramE>��</span>��W�L�@�b<span lang=EN-US> (&gt;50%)</span>�C<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：非特異性胸痛<span class=GramE>佔</span>比超過一半<span lang=EN-US> (&gt;50%)</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>207.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>207.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�b��E�����ݵh���u�D�n�ؼСv����<span
-lang=EN-US>? (A)</span>�����Ҧ��v�����ˬd<span lang=EN-US> (B)</span>�ֳt�B���T���E�_�P���I����<span
-lang=EN-US> (C)</span>�ߧY��߾ɺ�<span lang=EN-US> (D) </span>���|�[��@�ߦA���� <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>在急診評估胸痛的「主要目標」為何<span
+lang=EN-US>? (A)</span>完成所有影像學檢查<span lang=EN-US> (B)</span>快速且正確的診斷與風險分級<span
+lang=EN-US> (C)</span>立即行心導管<span lang=EN-US> (D) </span>住院觀察一晚再評估 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG��v�����T�j�աu<span lang=EN-US>Rapid &amp; Accurate diagnosis</span>�v�P�u<span
-lang=EN-US>Risk stratification</span>�v�O�֤ߥؼСC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：投影片明確強調「<span lang=EN-US>Rapid &amp; Accurate diagnosis</span>」與「<span
+lang=EN-US>Risk stratification</span>」是核心目標。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>208.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>208.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�a�߯g</span></span><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>(ACS)</span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�E�_�q�`�ݡu�T�n�󤤨ⶵ�H�W�v<span
-lang=EN-US>;</span>�U�C��̤��O�䤤���@<span lang=EN-US>? (A) </span><span class=GramE>�嫬��</span>�h�g��<span
-lang=EN-US> (B) </span>�߹q�ϯʦ�<span lang=EN-US>/</span>�l��<span lang=EN-US>/</span>����ܤ�<span
-lang=EN-US> (C)</span>�ߦٻï�<span lang=EN-US>(</span>�p<span lang=EN-US>troponin)</span>�ܤ�<span
-lang=EN-US> (D)</span>�ݳ�<span lang=EN-US>X</span>����ܤ�Ŧ�X�j <span lang=EN-US><br>
+class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>冠心症</span></span><span
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>(ACS)</span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>診斷通常需「三要件中兩項以上」<span
+lang=EN-US>;</span>下列何者不是其中之一<span lang=EN-US>? (A) </span><span class=GramE>典型胸</span>痛症狀<span
+lang=EN-US> (B) </span>心電圖缺血<span lang=EN-US>/</span>損傷<span lang=EN-US>/</span>梗塞變化<span
+lang=EN-US> (C)</span>心肌酵素<span lang=EN-US>(</span>如<span lang=EN-US>troponin)</span>變化<span
+lang=EN-US> (D)</span>胸部<span lang=EN-US>X</span>光顯示心臟擴大 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span class=GramE>�T</span>�n�󬰯g���B<span lang=EN-US>ECG</span>�ܤơB�ߦٻï��ܤ�<span
-lang=EN-US>;</span>�ݳ�<span lang=EN-US>X</span>�����ݦ��u�ⶵ�H�W�v�n��C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span class=GramE>三</span>要件為症狀、<span lang=EN-US>ECG</span>變化、心肌酵素變化<span
+lang=EN-US>;</span>胸部<span lang=EN-US>X</span>光不屬此「兩項以上」要件。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>209.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>209.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���ӷP�פߦٶt�J��<span lang=EN-US>(<span
-class=SpellE>hs-cTn</span>) ESC 0/1 </span>�p�ɺt��k���{�ɻ���<span lang=EN-US>,</span>�U�C��̥��T<span
-lang=EN-US>? (A) </span>�ȯ�<span lang=EN-US> rule-in,</span>�L�k<span lang=EN-US>
-rule-out (B)</span>�i�[�t��E�y�{�æw���a�����ư��νT�{<span lang=EN-US> AMI (C)</span>���୰�C��E�ö�<span
-lang=EN-US> (D)</span>�u��Φb�嫬<span lang=EN-US> ST </span>�W�ɤߦٱ�� <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>高敏感度心肌鈣蛋白<span lang=EN-US>(<span
+class=SpellE>hs-cTn</span>) ESC 0/1 </span>小時演算法的臨床價值<span lang=EN-US>,</span>下列何者正確<span
+lang=EN-US>? (A) </span>僅能<span lang=EN-US> rule-in,</span>無法<span lang=EN-US>
+rule-out (B)</span>可加速急診流程並安全地早期排除或確認<span lang=EN-US> AMI (C)</span>不能降低急診壅塞<span
+lang=EN-US> (D)</span>只能用在典型<span lang=EN-US> ST </span>上升心肌梗塞 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�t�Ωʦ^�U���<span lang=EN-US> 0/1h </span>�t��k�㰪�E�_�ǽT��<span lang=EN-US>,</span>�i�w��<span
-lang=EN-US> rule-out </span>�P�ǽT<span lang=EN-US> rule-in</span>�A���U�Y�u���d�ɶ��P���C�����C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：系統性回顧顯示<span lang=EN-US> 0/1h </span>演算法具高診斷準確度<span lang=EN-US>,</span>可安全<span
+lang=EN-US> rule-out </span>與準確<span lang=EN-US> rule-in</span>，有助縮短停留時間與降低成本。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>210.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>210.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̬�<span lang=EN-US>STEMI </span>�����<span
-class=GramE>�A��y��</span>�{�ؼ�<span lang=EN-US>(</span>�g��<span lang=EN-US> &lt;12 </span>�p�ɪ�<span
-lang=EN-US>)? (A) D2B &lt; 120 </span>����<span lang=EN-US>; D2N&lt;60 </span>����<span
-lang=EN-US> (B) D2B &lt; 90 </span>����<span lang=EN-US>; D2N&lt;30 </span>����<span
-lang=EN-US> (C) D2B &lt; 60 </span>����<span lang=EN-US>;D2N&lt;15 </span>����<span
-lang=EN-US> (D) D2B &lt; 150</span>����<span lang=EN-US>;D2N&lt;45 </span>���� <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者為<span lang=EN-US>STEMI </span>的急救<span
+class=GramE>再灌流時</span>程目標<span lang=EN-US>(</span>症狀<span lang=EN-US> &lt;12 </span>小時者<span
+lang=EN-US>)? (A) D2B &lt; 120 </span>分鐘<span lang=EN-US>; D2N&lt;60 </span>分鐘<span
+lang=EN-US> (B) D2B &lt; 90 </span>分鐘<span lang=EN-US>; D2N&lt;30 </span>分鐘<span
+lang=EN-US> (C) D2B &lt; 60 </span>分鐘<span lang=EN-US>;D2N&lt;15 </span>分鐘<span
+lang=EN-US> (D) D2B &lt; 150</span>分鐘<span lang=EN-US>;D2N&lt;45 </span>分鐘 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span class=GramE>�A��y�ؼ�</span>��<span lang=EN-US> Door-to-Balloon &lt;90</span>���B<span
-lang=EN-US>Door-to-Needle &lt;30</span>���C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span class=GramE>再灌流目標</span>為<span lang=EN-US> Door-to-Balloon &lt;90</span>分、<span
+lang=EN-US>Door-to-Needle &lt;30</span>分。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>211.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>211.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����D<span lang=EN-US> ST</span>�q�ɰ���<span
-class=GramE>�a�߯g</span><span lang=EN-US>(NSTE-ACS)</span>�B�m<span lang=EN-US>,</span>�U�C��̥��T<span
-lang=EN-US>? (A) </span>���ߧY�����R��<span lang=EN-US> thrombolysis (t-PA) (B) </span>�u������<span
-lang=EN-US> MONA</span>�B�ܦ�p�O�P�ܾ��v���ð����I����<span lang=EN-US> (C)</span>�@�ߪ����e�ɺޫ�<span
-lang=EN-US>,</span>���ݭ��I����<span lang=EN-US> (D) </span>�T�� ���_�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於非<span lang=EN-US> ST</span>段升高之<span
+class=GramE>冠心症</span><span lang=EN-US>(NSTE-ACS)</span>處置<span lang=EN-US>,</span>下列何者正確<span
+lang=EN-US>? (A) </span>應立即給予靜脈<span lang=EN-US> thrombolysis (t-PA) (B) </span>優先給予<span
+lang=EN-US> MONA</span>、抗血小板與抗凝治療並做風險分級<span lang=EN-US> (C)</span>一律直接送導管室<span
+lang=EN-US>,</span>不需風險分級<span lang=EN-US> (D) </span>禁用 阻斷劑 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span lang=EN-US>NSTE-ACS </span>���i�ϥ�<span lang=EN-US>t-PA</span>�F��ĳ<span
-lang=EN-US> MONA</span>�B<span class=GramE>����</span><span lang=EN-US>/</span>�ܾ��A��<span
-lang=EN-US>TIMI/HEART </span>���I�M�w�O�_�����I�J�v���C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span lang=EN-US>NSTE-ACS </span>不可使用<span lang=EN-US>t-PA</span>；建議<span
+lang=EN-US> MONA</span>、<span class=GramE>雙抗</span><span lang=EN-US>/</span>抗凝，依<span
+lang=EN-US>TIMI/HEART </span>風險決定是否早期侵入治療。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>212.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>212.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ϥεv�ĥ̪o<span lang=EN-US>(NTG)</span>�P�ܰخ�<span
-lang=EN-US>,</span>�U�C��ر��p����ĳ�ϥ�<span lang=EN-US> NTG? (A) </span>�g������<span
-class=GramE>�嫬��</span>�h<span lang=EN-US> (B)</span>�k�߫Ǥߦٱ������<span class=GramE>�߰ʹL�w</span><span
-lang=EN-US>/</span>�L�t<span lang=EN-US> (C) </span>�æ��G���D�f�y<span lang=EN-US> (D) </span>����<span
-lang=EN-US> 150/90 mmHg </span>�������� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>使用硝酸甘油<span lang=EN-US>(NTG)</span>與嗎啡時<span
+lang=EN-US>,</span>下列何種情況不建議使用<span lang=EN-US> NTG? (A) </span>症狀持續的<span
+class=GramE>典型胸</span>痛<span lang=EN-US> (B)</span>右心室心肌梗塞或顯著<span class=GramE>心動過緩</span><span
+lang=EN-US>/</span>過速<span lang=EN-US> (C) </span>疑似胃食道逆流<span lang=EN-US> (D) </span>血壓<span
+lang=EN-US> 150/90 mmHg </span>的高血壓 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�����L�C<span lang=EN-US>(&lt;90mmHg)</span>�B�k�߫Ǳ��B��ۤ߰ʹL�֩�<span
-class=GramE>�L�C��</span>�A�Ҥ��y��<span lang=EN-US> NTG</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：血壓過低<span lang=EN-US>(&lt;90mmHg)</span>、右心室梗塞、顯著心動過快或<span
+class=GramE>過慢時</span>，皆不宜用<span lang=EN-US> NTG</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>213.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>213.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����<span lang=EN-US> HEART </span>���ƪ����I���h<span
-lang=EN-US>,</span>�U�C��̥��T<span lang=EN-US>? (A) 0-3 </span>����<span lang=EN-US>0.9-1.7%</span>��<span
-lang=EN-US>MACE </span>���I<span lang=EN-US> (B) 4-6 </span>����<span lang=EN-US>1-2%</span>��<span
-lang=EN-US>MACE </span>���I<span lang=EN-US> (C) 7-10 </span>����<span lang=EN-US>5-10%</span>��<span
-lang=EN-US>MACE </span>���I<span lang=EN-US> (D) HEART </span>���ƶȵ������`<span
-lang=EN-US>,</span>���t<span lang=EN-US> PCI/CABG <br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於<span lang=EN-US> HEART </span>分數的風險分層<span
+lang=EN-US>,</span>下列何者正確<span lang=EN-US>? (A) 0-3 </span>分約<span lang=EN-US>0.9-1.7%</span>的<span
+lang=EN-US>MACE </span>風險<span lang=EN-US> (B) 4-6 </span>分約<span lang=EN-US>1-2%</span>的<span
+lang=EN-US>MACE </span>風險<span lang=EN-US> (C) 7-10 </span>分約<span lang=EN-US>5-10%</span>的<span
+lang=EN-US>MACE </span>風險<span lang=EN-US> (D) HEART </span>分數僅評估死亡<span
+lang=EN-US>,</span>不含<span lang=EN-US> PCI/CABG <br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG<span lang=EN-US>HEART 0-3 </span>���ݧC���I<span lang=EN-US>(</span>��<span
-lang=EN-US>0.9-1.7%)</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：<span lang=EN-US>HEART 0-3 </span>分屬低風險<span lang=EN-US>(</span>約<span
+lang=EN-US>0.9-1.7%)</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>214.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>214.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�����E�~��<span lang=EN-US> AMI </span>�f�H�u�����X�|�v���v�T<span
-lang=EN-US>,</span>�U�C��̥��T<span lang=EN-US>? (A)</span>�了�`���I�L����v�T<span
-lang=EN-US> (B) </span>���`���I�ϦӸ����|�̧C<span lang=EN-US> (C)</span>���`���I�X�G�W�[�@��<span
-lang=EN-US> (D) </span>�ȼW�[�A�J�|�v<span lang=EN-US>,</span>�P���`�L�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於急診誤把<span lang=EN-US> AMI </span>病人「直接出院」的影響<span
+lang=EN-US>,</span>下列何者正確<span lang=EN-US>? (A)</span>對死亡風險無明顯影響<span
+lang=EN-US> (B) </span>死亡風險反而較住院者低<span lang=EN-US> (C)</span>死亡風險幾乎增加一倍<span
+lang=EN-US> (D) </span>僅增加再入院率<span lang=EN-US>,</span>與死亡無關 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>AMI </span>�f�H�Y�Q�~�P�X�|�A�䦺�`���I�X�G�O���|�̪��⭿�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>AMI </span>病人若被誤判出院，其死亡風險幾乎是住院者的兩倍。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>215.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>215.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ھڬ���e�f�ި�P�w�����ߪ��έp<span
-lang=EN-US>,</span>�b��E<span class=GramE>���ݵh��</span>�Ҧ��N�E�D�D����Ҭ���<span lang=EN-US>?
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>根據美國疾病管制與預防中心的統計<span
+lang=EN-US>,</span>在急診<span class=GramE>中胸痛佔</span>所有就診主訴的比例為何<span lang=EN-US>?
 (A) 8.0% (B) 5.4% (C) 3.8% (D) 3.1% <br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG����e�f�ި�P�w�����߲έp�C�~����<span lang=EN-US>700</span>�U�H�]�ݵh�N�E<span lang=EN-US>,</span><span
-class=GramE>��</span>������E��<span lang=EN-US>5.4%</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：美國疾病管制與預防中心統計每年約有<span lang=EN-US>700</span>萬人因胸痛就診<span lang=EN-US>,</span><span
+class=GramE>佔</span>全部急診的<span lang=EN-US>5.4%</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>216.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>216.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�H�U���@���O�ɭP<span class=GramE>��ʯ�</span>�h���u�P�R�v�f�g<span
-lang=EN-US>? (A) </span>�G�z�D�e�f<span lang=EN-US> (B) </span>���f�٦װ��D<span
-lang=EN-US> (C) </span>�ͮ��<span lang=EN-US> (D) </span>�ֽ����D <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>以下哪一項是導致<span class=GramE>急性胸</span>痛的「致命」病症<span
+lang=EN-US>? (A) </span>胃腸道疾病<span lang=EN-US> (B) </span>骨骼肌肉問題<span
+lang=EN-US> (C) </span>肺栓塞<span lang=EN-US> (D) </span>皮膚問題 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG��ʤߦٱ��B�D�ʯ߭����B�ͮ�뵥�O�¯٥ͩR���f�g�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：急性心肌梗塞、主動脈剝離、肺栓塞等是威脅生命的病症。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>217.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>217.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����E���]��ʤߦٱ��<span lang=EN-US>(AMI)</span>�Q�~�E�Ӧ^�a��i���f�H<span
-lang=EN-US>,</span>�䦺�`���I�P���|�f�H�ۤ�����h��<span lang=EN-US>? (A) </span>�ۦP<span
-lang=EN-US> (B)</span>�W�[<span lang=EN-US>1</span>��<span lang=EN-US> (C)</span>�W�[<span
-lang=EN-US>2</span>��<span lang=EN-US> (D)</span>�W�[<span lang=EN-US>3</span>�� <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>對於急診中因急性心肌梗塞<span lang=EN-US>(AMI)</span>被誤診而回家休養的病人<span
+lang=EN-US>,</span>其死亡風險與住院病人相比約為多少<span lang=EN-US>? (A) </span>相同<span
+lang=EN-US> (B)</span>增加<span lang=EN-US>1</span>倍<span lang=EN-US> (C)</span>增加<span
+lang=EN-US>2</span>倍<span lang=EN-US> (D)</span>增加<span lang=EN-US>3</span>倍 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span class=GramE>�Q�~�q��E</span>�X�|����ʤߦٱ��f�w�A�䦺�`���I�P���|�f�w�ۤ�u�X�G�W�[�@���v�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span class=GramE>被誤從急診</span>出院的急性心肌梗塞病患，其死亡風險與住院病患相比「幾乎增加一倍」。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>218.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>218.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ھڤ��<span lang=EN-US>,</span>�E�_<span
-class=GramE>�a�߯g</span>�ݭn�����H�U���ⶵ�H�W���n��<span lang=EN-US>? (A)</span>�g��<span
-lang=EN-US>(</span>�ݵh<span lang=EN-US>)</span>�B�߹q���ܤơB�ߦٻï��ܤ�<span lang=EN-US>
-(B)</span>�~�֡B�߹q���ܤơB�f�v<span lang=EN-US> (C) </span>�����B�߸��B���<span lang=EN-US> (D)</span>��������B�W���i�B<span
-lang=EN-US>X</span>�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>根據文件<span lang=EN-US>,</span>診斷<span
+class=GramE>冠心症</span>需要滿足以下哪兩項以上的要件<span lang=EN-US>? (A)</span>症狀<span
+lang=EN-US>(</span>胸痛<span lang=EN-US>)</span>、心電圖變化、心肌酵素變化<span lang=EN-US>
+(B)</span>年齡、心電圖變化、病史<span lang=EN-US> (C) </span>血壓、心跳、體溫<span lang=EN-US> (D)</span>身體評估、超音波、<span
+lang=EN-US>X</span>光 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG<span class=GramE>�a�߯g</span>�E�_�n��ݺ����ⶵ�H�W�A�]�A�g��<span lang=EN-US>(</span>�ݵh<span
-lang=EN-US>)</span>�B�߹q���ܤƻP�ߦٻï��ܤơC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：<span class=GramE>冠心症</span>診斷要件需滿足兩項以上，包括症狀<span lang=EN-US>(</span>胸痛<span
+lang=EN-US>)</span>、心電圖變化與心肌酵素變化。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>219.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>219.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ھڤߦٻï��ܤƹ�<span lang=EN-US>,</span>�b��ʤߦٱ��<span
-lang=EN-US>(AMI)</span>�o�@��<span lang=EN-US>2</span>��<span lang=EN-US>3</span>��<span
-lang=EN-US>,</span>����ؤߦٻï��|�P�ɤɰ�<span lang=EN-US>? (A) CK </span>�P<span
-lang=EN-US> Troponin-l (B) Myoglobin </span>�P<span lang=EN-US> CK-MB (C) CK-MB </span>�P<span
-lang=EN-US> Troponin-I (D) Myoglobin </span>�P<span lang=EN-US> Troponin-I <br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>根據心肌酵素變化圖<span lang=EN-US>,</span>在急性心肌梗塞<span
+lang=EN-US>(AMI)</span>發作後<span lang=EN-US>2</span>至<span lang=EN-US>3</span>天<span
+lang=EN-US>,</span>哪兩種心肌酵素會同時升高<span lang=EN-US>? (A) CK </span>與<span
+lang=EN-US> Troponin-l (B) Myoglobin </span>與<span lang=EN-US> CK-MB (C) CK-MB </span>與<span
+lang=EN-US> Troponin-I (D) Myoglobin </span>與<span lang=EN-US> Troponin-I <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�ھڤߦٻï��ܤƹϪ��A��ʤߦٱ��o�@<span lang=EN-US>2-3</span>�ѫ�A<span lang=EN-US>CK-MB
-</span>�P<span lang=EN-US> Trop-I (Troponin-1)</span>�ҷ|�e�{�u���v�����A�C<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：根據心肌酵素變化圖表，急性心肌梗塞發作<span lang=EN-US>2-3</span>天後，<span lang=EN-US>CK-MB
+</span>與<span lang=EN-US> Trop-I (Troponin-1)</span>皆會呈現「高」的狀態。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>220.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>220.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ھڤ��<span lang=EN-US>,</span>�߹q�ϤW�X�{���@���ܤƥi�E�_��<span
-lang=EN-US>ST</span>�q�ɰ�����ʤߦٱ��<span lang=EN-US>(STEMI)? (A) T</span>�i�˸m<span
-lang=EN-US> (B) ST </span>�q�U��<span lang=EN-US> (C) </span>�s�o�ͪ�������Ǿɪ���<span
-lang=EN-US>(LBBB) (D) P</span>�i���� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>根據文件<span lang=EN-US>,</span>心電圖上出現哪一種變化可診斷為<span
+lang=EN-US>ST</span>段升高之急性心肌梗塞<span lang=EN-US>(STEMI)? (A) T</span>波倒置<span
+lang=EN-US> (B) ST </span>段下降<span lang=EN-US> (C) </span>新發生的左束支傳導阻滯<span
+lang=EN-US>(LBBB) (D) P</span>波延長 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>ST</span>�q�ɰ�����ʤߦٱ��<span lang=EN-US>(STEMI)</span>���E�_����]�A<span
-lang=EN-US>ST</span>�q�ɰ��~�A�s�o�ͪ�������Ǿɪ���<span lang=EN-US>(LBBB)</span>�]�O�䤤�@���C<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>ST</span>段升高之急性心肌梗塞<span lang=EN-US>(STEMI)</span>的診斷條件包括<span
+lang=EN-US>ST</span>段升高外，新發生的左束支傳導阻滯<span lang=EN-US>(LBBB)</span>也是其中一項。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>221.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>221.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ھ�<span lang=EN-US> TIMI</span>���I����<span
-lang=EN-US>,</span>�Y�f�w������<span lang=EN-US>6</span>��<span lang=EN-US>7</span>��<span
-lang=EN-US>,</span>��b<span lang=EN-US>14</span>�Ѥ��o�ͦ��`�B�ߦٱ��λݺ��߾ɺ�<span
-lang=EN-US>/</span>�}�M�����I����<span lang=EN-US>? (A) 4.7% (B) 13.2% (C) 26.2% (D)
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>根據<span lang=EN-US> TIMI</span>風險評分<span
+lang=EN-US>,</span>若病患評分為<span lang=EN-US>6</span>或<span lang=EN-US>7</span>分<span
+lang=EN-US>,</span>其在<span lang=EN-US>14</span>天內發生死亡、心肌梗塞或需緊急心導管<span
+lang=EN-US>/</span>開刀的風險為何<span lang=EN-US>? (A) 4.7% (B) 13.2% (C) 26.2% (D)
 40.9% <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�ھ�<span lang=EN-US>TIMI</span>���I�������A����<span lang=EN-US>6/7</span>���ݩ�u�S���v���I�A�o�ͭ��I��<span
-lang=EN-US>40.9%</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：根據<span lang=EN-US>TIMI</span>風險評分表，評分<span lang=EN-US>6/7</span>分屬於「特高」風險，發生風險為<span
+lang=EN-US>40.9%</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>222.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>222.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�H�U���@�����O�Ω�<span class=GramE>��ʫa�߯g</span>��<span
-lang=EN-US>MONA</span>�v���k<span lang=EN-US>? (A) Oxygen (B) Nitroglycerin (NTG)
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>以下哪一項不是用於<span class=GramE>急性冠心症</span>的<span
+lang=EN-US>MONA</span>治療法<span lang=EN-US>? (A) Oxygen (B) Nitroglycerin (NTG)
 (C) Atropine (D) Aspirin (ASA) <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>MONA </span>�v���k�O�w��<span class=GramE>��ʫa�߯g</span>�����U�v���A�N��<span
-lang=EN-US> Morphine</span>�B<span lang=EN-US>Oxygen</span>�B<span lang=EN-US>NTG
-</span>�M<span lang=EN-US> ASA</span>�C<span lang=EN-US>Atropine </span>���ݩ�<span
-lang=EN-US>MONA </span>�v���k�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>MONA </span>治療法是針對<span class=GramE>急性冠心症</span>的輔助治療，代表<span
+lang=EN-US> Morphine</span>、<span lang=EN-US>Oxygen</span>、<span lang=EN-US>NTG
+</span>和<span lang=EN-US> ASA</span>。<span lang=EN-US>Atropine </span>不屬於<span
+lang=EN-US>MONA </span>治療法。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>223.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>223.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�b��E����<span class=GramE>��ʯ�</span>�h�f�w�����n�ؼЬ���<span
-lang=EN-US>? (A) </span>�T�O�f�w��ɧ֥X�|<span lang=EN-US> (B) </span>���t�B�ǽT�a�E�_�öi�歷�I����<span
-lang=EN-US> (C) </span>�w�ƩҦ��i�઺�ˬd�H�ư��Ҧ��e�f<span lang=EN-US> (D) </span>�ߧY�i��߾ɺޤ�N <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>在急診評估<span class=GramE>急性胸</span>痛病患的首要目標為何<span
+lang=EN-US>? (A) </span>確保病患能盡快出院<span lang=EN-US> (B) </span>迅速且準確地診斷並進行風險分級<span
+lang=EN-US> (C) </span>安排所有可能的檢查以排除所有疾病<span lang=EN-US> (D) </span>立即進行心導管手術 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�b��E�����ݳ����A�f�w���D�n�ؼЬO�u���t�B�ǽT�a�E�_�öi�歷�I���šv�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：在急診評估胸部不適病患的主要目標是「迅速且準確地診斷並進行風險分級」。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>224.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>224.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ھڤ��<span lang=EN-US>,</span>���@����v�b�L�h�����v������<span
-lang=EN-US>,</span>���ӦA�o�ͽ��v�ץ󪺭��I�|��۴���<span lang=EN-US>? (A)</span>�u�������I��O<span
-lang=EN-US> (B)</span>�u���C���I��O<span lang=EN-US> (C)</span>�����I��O�P�C���I��O���@�P<span
-lang=EN-US> (D) </span>��Ŧ���� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>根據文件<span lang=EN-US>,</span>哪一類醫師在過去有賠償紀錄後<span
+lang=EN-US>,</span>未來再發生賠償案件的風險會顯著提高<span lang=EN-US>? (A)</span>只有高風險科別<span
+lang=EN-US> (B)</span>只有低風險科別<span lang=EN-US> (C)</span>高風險科別與低風險科別均一致<span
+lang=EN-US> (D) </span>心臟內科 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�����v�����̻P���ӦA�o�ͪ����I���׬���<span lang=EN-US>,</span>�B�o�ح��I���W�Ͷզb�u�����I��O�ΧC���I��O���@�P�v�C<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：有賠償紀錄者與未來再發生的風險高度相關<span lang=EN-US>,</span>且這種風險遞增趨勢在「高風險科別及低風險科別均一致」。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>225.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>225.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��ʯ�</span></span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�h�O��E�f�H�`�����D�D��<span class=GramE>�@</span><span
-lang=EN-US>,</span>�U�C�ԭz��̿��~<span lang=EN-US>?(111-64)(114-8)(115-7) (A) </span>�̥D�D����<span
-lang=EN-US>,</span>���ĤG�`�����D�D<span lang=EN-US>,</span>�Ȧ��󸡵h<span lang=EN-US> (B) </span>�̥D�D����<span
-lang=EN-US>,</span>�ݵh<span class=GramE>��</span>������E<span class=GramE>�D�D��</span><span
-lang=EN-US>5-6% (C) </span>�k��<span lang=EN-US>&gt;65</span>���w��<span
-class=GramE>�ݵh�D�D</span>����v<span lang=EN-US>,</span>����k��<span lang=EN-US>&gt;65</span>���w��<span
-lang=EN-US> (D) </span>�k��<span lang=EN-US>&lt;65</span>���w��<span class=GramE>�ݵh�D�D</span>����v<span
-lang=EN-US>,</span>�M�k��<span lang=EN-US>&lt;65</span>���w�̤�v�t���h <span lang=EN-US><br>
+class=GramE><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>急性胸</span></span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>痛是急診病人常見的主訴之<span class=GramE>一</span><span
+lang=EN-US>,</span>下列敘述何者錯誤<span lang=EN-US>?(111-64)(114-8)(115-7) (A) </span>依主訴分類<span
+lang=EN-US>,</span>為第二常見之主訴<span lang=EN-US>,</span>僅次於腹痛<span lang=EN-US> (B) </span>依主訴分類<span
+lang=EN-US>,</span>胸痛<span class=GramE>佔</span>全部急診<span class=GramE>主訴約</span><span
+lang=EN-US>5-6% (C) </span>男性<span lang=EN-US>&gt;65</span>歲患者<span
+class=GramE>胸痛主訴</span>的比率<span lang=EN-US>,</span>高於女性<span lang=EN-US>&gt;65</span>歲患者<span
+lang=EN-US> (D) </span>男性<span lang=EN-US>&lt;65</span>歲患者<span class=GramE>胸痛主訴</span>的比率<span
+lang=EN-US>,</span>和女性<span lang=EN-US>&lt;65</span>歲患者比率差不多 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span class=GramE>�ݵh�D�D</span>��v�A<span lang=EN-US>65</span>���H�U�k�k�۪�A<span
-lang=EN-US>65</span>���H�W�k�ʲ��h<span lang=EN-US> (</span>�k��<span lang=EN-US> &gt;65
-</span>��<span lang=EN-US> = 9.0%</span>�A�k��<span lang=EN-US> &gt;65 </span>��<span
-lang=EN-US> = 6.6%)</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span class=GramE>胸痛主訴</span>比率，<span lang=EN-US>65</span>歲以下男女相近，<span
+lang=EN-US>65</span>歲以上女性略多<span lang=EN-US> (</span>女性<span lang=EN-US> &gt;65
+</span>歲<span lang=EN-US> = 9.0%</span>，男性<span lang=EN-US> &gt;65 </span>歲<span
+lang=EN-US> = 6.6%)</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>226.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>226.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ھڷs�[�Y����s���<span lang=EN-US>,</span>���~���f�H<span
-lang=EN-US>(&lt;65)</span>�۸����֯f�H<span lang=EN-US>(&gt;65),</span>��ʤߦٱ�몺�{�ɪ��{<span
-lang=EN-US>,</span>�U�C�ԭz��̿��~<span lang=EN-US>?(111-65)(112-57)(114-12)(115-9)
-(A) </span>�ߦٱ�����O<span lang=EN-US>,</span>���~���f�H�H<span lang=EN-US>Q-wave MI (ST
-elevation MI)</span>���h<span lang=EN-US>,</span><span class=GramE>����</span><span
-lang=EN-US>75%;</span>���֯f�H�h��<span class=GramE>��</span>�@�b<span lang=EN-US> (B) </span>���֯f�H���M�O<span
-class=GramE>�嫬��</span>�h�����{<span class=GramE>��</span>�j�h��<span lang=EN-US> (C) </span>���~���f�H��ʤߦٱ��H�k�ʸ��h<span
-lang=EN-US>,</span>���֯f�H�h�k�k��v�t���h<span lang=EN-US> (D) </span>�~���f�H�o�f��N�E�ɶ�<span
-lang=EN-US>,</span><span class=GramE>�]�@��</span>�ʤΤu�@�]��<span lang=EN-US>,</span>�۸����֯f�H�q�`���ߴN��
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>根據新加坡的研究顯示<span lang=EN-US>,</span>較年輕病人<span
+lang=EN-US>(&lt;65)</span>相較於高齡病人<span lang=EN-US>(&gt;65),</span>急性心肌梗塞的臨床表現<span
+lang=EN-US>,</span>下列敘述何者錯誤<span lang=EN-US>?(111-65)(112-57)(114-12)(115-9)
+(A) </span>心肌梗塞類別<span lang=EN-US>,</span>較年輕病人以<span lang=EN-US>Q-wave MI (ST
+elevation MI)</span>較多<span lang=EN-US>,</span><span class=GramE>約估</span><span
+lang=EN-US>75%;</span>高齡病人則約<span class=GramE>佔</span>一半<span lang=EN-US> (B) </span>高齡病人仍然是<span
+class=GramE>典型胸</span>痛的表現<span class=GramE>佔</span>大多數<span lang=EN-US> (C) </span>較年輕病人急性心肌梗塞以男性較多<span
+lang=EN-US>,</span>高齡病人則男女比率差不多<span lang=EN-US> (D) </span>年輕病人發病後就診時間<span
+lang=EN-US>,</span><span class=GramE>因耐受</span>性及工作因素<span lang=EN-US>,</span>相較於高齡病人通常較晚就醫
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�~���f�H��<span class=GramE>����ԯݵh</span>�A�o�f��N�E�ɶ��۸����֯f�H�q�`����<span
-lang=EN-US> (</span>�~���H<span lang=EN-US> 5 </span>�p�ɡA�Ѧ~�H<span lang=EN-US> 8 </span>�p��<span
-lang=EN-US>)</span>�A���֯f�H�]�g��������B�N�夣�K���]���������~�N��C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：年輕病人較<span class=GramE>不能忍胸痛</span>，發病後就診時間相較於高齡病人通常較早<span
+lang=EN-US> (</span>年輕人<span lang=EN-US> 5 </span>小時，老年人<span lang=EN-US> 8 </span>小時<span
+lang=EN-US>)</span>，高齡病人因症狀不明顯、就醫不便等因素較易延誤就醫。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>227.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>227.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�����F�ӫפߦ�<span class=GramE>��</span>�t�J��<span
-lang=EN-US>I</span>��<span lang=EN-US>T(high sensitivity cardiac troponin I or
-T, <span class=SpellE>hs-cTn</span> I or T)</span>����<span lang=EN-US>,</span>�w��]<span
-class=GramE>�ݵh�ܫ�E</span><span lang=EN-US>,</span>�E�_�ߦٱ�몺���T��<span lang=EN-US>,</span>�U�C�ԭz��̿��~<span
-lang=EN-US>? (113-30)(114-9) (A) </span>����<span class=SpellE><span lang=EN-US>hs-cTn</span></span><span
-lang=EN-US> l</span>��<span class=SpellE><span lang=EN-US>hs-cTnT</span></span><span
-lang=EN-US>,</span>���F�ӫסB�S���׬ҶW�L<span lang=EN-US>90%,</span>���ܰ���<span
-class=GramE>��</span>�E�_�v<span lang=EN-US> (B) </span>����<span class=SpellE><span
-lang=EN-US>hs-cTn</span></span><span lang=EN-US> l</span>��<span class=SpellE><span
-lang=EN-US>hs-cTnT</span></span><span lang=EN-US>,</span>�i�H���T�a<span lang=EN-US>rule-in</span>���������f�H<span
-lang=EN-US>,</span>�æw���a<span lang=EN-US>rule out</span>���⦨���f�H<span lang=EN-US>
-(C) </span>�H���C��E�ö�Ϋ�E�`���d�ɶ�<span lang=EN-US>,</span>�ô�������`��O<span lang=EN-US>
-(D) </span>�b�w���a�ư�<span class=GramE>��ʤ߶몺</span>���s�f�H<span lang=EN-US>,</span>�Ȧ���<span
-lang=EN-US>0.1%</span>�f�H�b<span lang=EN-US>30</span>�Ѥ��E�_<span lang=EN-US>AMI</span>�Φ��`
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於高靈敏度心肌<span class=GramE>肌</span>鈣蛋白<span
+lang=EN-US>I</span>或<span lang=EN-US>T(high sensitivity cardiac troponin I or
+T, <span class=SpellE>hs-cTn</span> I or T)</span>檢驗<span lang=EN-US>,</span>針對因<span
+class=GramE>胸痛至急診</span><span lang=EN-US>,</span>診斷心肌梗塞的正確性<span lang=EN-US>,</span>下列敘述何者錯誤<span
+lang=EN-US>? (113-30)(114-9) (A) </span>不論<span class=SpellE><span lang=EN-US>hs-cTn</span></span><span
+lang=EN-US> l</span>或<span class=SpellE><span lang=EN-US>hs-cTnT</span></span><span
+lang=EN-US>,</span>其靈敏度、特異度皆超過<span lang=EN-US>90%,</span>有很高的<span
+class=GramE>的</span>診斷率<span lang=EN-US> (B) </span>不論<span class=SpellE><span
+lang=EN-US>hs-cTn</span></span><span lang=EN-US> l</span>或<span class=SpellE><span
+lang=EN-US>hs-cTnT</span></span><span lang=EN-US>,</span>可以正確地<span lang=EN-US>rule-in</span>約五成的病人<span
+lang=EN-US>,</span>並安全地<span lang=EN-US>rule out</span>約兩成的病人<span lang=EN-US>
+(C) </span>以降低急診壅塞及急診總停留時間<span lang=EN-US>,</span>並減少醫療總花費<span lang=EN-US>
+(D) </span>在安全地排除<span class=GramE>急性心塞的</span>那群病人<span lang=EN-US>,</span>僅有約<span
+lang=EN-US>0.1%</span>病人在<span lang=EN-US>30</span>天內診斷<span lang=EN-US>AMI</span>或死亡
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG���~�C������<span lang=EN-US> 2 </span>��<span lang=EN-US> rule-in, 5 </span>��<span
-lang=EN-US> rule-out, </span>�Ѿl�f�H�d�U�[��C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：錯誤。應為約<span lang=EN-US> 2 </span>成<span lang=EN-US> rule-in, 5 </span>成<span
+lang=EN-US> rule-out, </span>剩餘病人留下觀察。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>228.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>228.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��<span lang=EN-US>HEART score
-for MACE,</span>�U�C���@�Ӷ��ؤ��O��W����<span lang=EN-US>? (114-11)(115-11) (A) </span>���a����ޯU��<span
-lang=EN-US>&gt;50%</span>���f�v<span lang=EN-US> (B) </span>�߹q��<span lang=EN-US>ST</span>�q<span
-lang=EN-US>deviation (C)</span>�H�~��<span lang=EN-US>45</span>���B<span lang=EN-US>65</span>�����ɪ�����<span
-lang=EN-US> (D) </span>�H�M�I�]�l���ƶq<span lang=EN-US>1-2</span>���B�j�󵥩�<span
-lang=EN-US>3</span>������ <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>於<span lang=EN-US>HEART score
+for MACE,</span>下列哪一個項目不是單獨評分<span lang=EN-US>? (114-11)(115-11) (A) </span>有冠狀血管狹窄<span
+lang=EN-US>&gt;50%</span>的病史<span lang=EN-US> (B) </span>心電圖<span lang=EN-US>ST</span>段<span
+lang=EN-US>deviation (C)</span>以年紀<span lang=EN-US>45</span>歲、<span lang=EN-US>65</span>為分界的分類<span
+lang=EN-US> (D) </span>以危險因子的數量<span lang=EN-US>1-2</span>項、大於等於<span
+lang=EN-US>3</span>項分類 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�a����ޯU����v<span lang=EN-US>(&gt;50%)</span>�O�Ω�<span lang=EN-US> TIMI </span>�������ءA���ݩ�<span
-lang=EN-US> HEART Score </span>����W�������ءC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：冠狀血管狹窄比率<span lang=EN-US>(&gt;50%)</span>是用於<span lang=EN-US> TIMI </span>評分項目，不屬於<span
+lang=EN-US> HEART Score </span>的單獨評分項目。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>229.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>229.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C���@�ث�E�ݵh�f�H�w���ߦٱ�몺���I�����u��<span
-lang=EN-US>,</span>�E�_�O<span lang=EN-US>(AUC, area under the ROC curve)</span>����<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列哪一種急診胸痛病人預測心肌梗塞的風險評估工具<span
+lang=EN-US>,</span>診斷力<span lang=EN-US>(AUC, area under the ROC curve)</span>較高<span
 lang=EN-US>? (112-58)(115-10) (A) EDACS (Emergency Department Assessment of
 Chest Pain Score) (B) HEART Score for Major Cardiac Events (C) TIMI for Risk
 Score for UA/NSTEMI (D) T-MACS (Troponin-only Manchester Acute Coronary
 Syndromes) <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span lang=EN-US>T-MACS </span>�E�_�O<span lang=EN-US> AUC </span>��<span
-lang=EN-US> 0.96</span>�A�O��󤤴��Ϊ������u�㤤�̰����C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span lang=EN-US>T-MACS </span>診斷力<span lang=EN-US> AUC </span>為<span
+lang=EN-US> 0.96</span>，是文件中提及的評估工具中最高的。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>230.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>230.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���F�ߦٱ�뤧�~<span lang=EN-US>,</span>�ݵh���j�P�R�f�]��<span
-lang=EN-US>,</span>��̸����|���V�R�߫�i<span lang=EN-US>(distended jugular vein)?
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>除了心肌梗塞之外<span lang=EN-US>,</span>胸痛五大致命病因中<span
+lang=EN-US>,</span>何者較不會有頸靜脈怒張<span lang=EN-US>(distended jugular vein)?
 (111-67) (112-59) (A) Aortic dissection (B) Pericardial tamponade (C) Pulmonary
 embolism (D) Tension pneumothorax <br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�D�ʯ߭����q�`���|�ɭP<span class=GramE>�V�R�߹��i�A�Ӥߥ]�����B�ͮ��M�i�O�ʮ�ݫh�i��X�{�V�R�߹��i</span>�C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：主動脈剝離通常不會導致<span class=GramE>頸靜脈鼓張，而心包膜填塞、肺栓塞和張力性氣胸則可能出現頸靜脈鼓張</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>231.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>231.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C�f�H��̥i�Ҽ{������귻�Ѿ�<span
-lang=EN-US>(tissue Plasminogen activator, tPA)</span>�v��<span lang=EN-US>?
-(111-68)(112-60) (A) ST</span>�q�W�ɪ��ߦٱ��<span lang=EN-US>(STEMI) (B) </span>�s�ͦ���<span
-class=GramE>�k����</span>�Ǿɪ���<span lang=EN-US>(RBBB) (C) </span>�D<span lang=EN-US>
-ST</span>�q�W�ɪ�<span class=GramE>��ʫa�߯g</span><span lang=EN-US>(NSTE-ACS) (D) </span>�H�W�ҬO
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列病人何者可考慮給予血栓溶解劑<span
+lang=EN-US>(tissue Plasminogen activator, tPA)</span>治療<span lang=EN-US>?
+(111-68)(112-60) (A) ST</span>段上升的心肌梗塞<span lang=EN-US>(STEMI) (B) </span>新生成的<span
+class=GramE>右束之</span>傳導阻滯<span lang=EN-US>(RBBB) (C) </span>非<span lang=EN-US>
+ST</span>段上升的<span class=GramE>急性冠心症</span><span lang=EN-US>(NSTE-ACS) (D) </span>以上皆是
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG��귻�Ѿ�<span lang=EN-US>(tPA)</span>�A�Ω�L�k�b<span lang=EN-US> 90 </span>����<span
-class=GramE>���i�߾ɺ�</span>�ǧ�����N��<span lang=EN-US> STEMI </span>�f�H�F<span
-lang=EN-US>NSTE-ACS </span>�w�̤��i��<span lang=EN-US> tPA</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：血栓溶解劑<span lang=EN-US>(tPA)</span>適用於無法在<span lang=EN-US> 90 </span>分鐘<span
+class=GramE>內進心導管</span>室完成手術的<span lang=EN-US> STEMI </span>病人；<span
+lang=EN-US>NSTE-ACS </span>患者不可用<span lang=EN-US> tPA</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>232.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>232.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����<span lang=EN-US> ACS,</span>�U�C��̿��~<span
-lang=EN-US>?(111-69) (A) ACS </span>��|�e���`��<span class=GramE>��</span><span
-lang=EN-US>52%,</span>�̦h����]���P�R�ʤ߫ߤ���<span lang=EN-US> (B) </span>�P�R�ʤ߫ߤ���ް_����Ŧ����<span
-lang=EN-US>,</span>��ﵽ�w�᪺�ⶵ���J�ʪv�������~��<span lang=EN-US> CPR </span>�M�Φ��ϥ�<span
-lang=EN-US> epinephrine (C) ACS </span>��|��<span lang=EN-US>24</span>�p�ɤ����`��<span
-class=GramE>��</span><span lang=EN-US>19%,</span>�Φ�<span lang=EN-US>(&lt;90</span>����<span
-lang=EN-US>)</span>���q��ޯണ���s���v<span lang=EN-US> (D) </span>�̾ڰ��O��Ʈw����<span
-lang=EN-US>AMI </span>���@�N��s<span lang=EN-US>,</span>�����ϥ�<span lang=EN-US> dual
-anti-platelet </span>��<span lang=EN-US> statin </span>�Ī����ϥΤ�v<span lang=EN-US>,</span>�i�H���C���`�v��<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>有關<span lang=EN-US> ACS,</span>下列何者錯誤<span
+lang=EN-US>?(111-69) (A) ACS </span>到院前死亡約<span class=GramE>佔</span><span
+lang=EN-US>52%,</span>最多的原因為致命性心律不整<span lang=EN-US> (B) </span>致命性心律不整引起的心臟停止<span
+lang=EN-US>,</span>能改善預後的兩項介入性治療為高品質<span lang=EN-US> CPR </span>和及早使用<span
+lang=EN-US> epinephrine (C) ACS </span>到院後<span lang=EN-US>24</span>小時內死亡約<span
+class=GramE>佔</span><span lang=EN-US>19%,</span>及早<span lang=EN-US>(&lt;90</span>分鐘<span
+lang=EN-US>)</span>打通血管能提高存活率<span lang=EN-US> (D) </span>依據健保資料庫關於<span
+lang=EN-US>AMI </span>的世代研究<span lang=EN-US>,</span>提高使用<span lang=EN-US> dual
+anti-platelet </span>及<span lang=EN-US> statin </span>藥物的使用比率<span lang=EN-US>,</span>可以降低死亡率約<span
 lang=EN-US>2% <br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG��ﵽ<span lang=EN-US> SCA </span>�w�᪺�ⶵ���J�ʪv�������~��<span lang=EN-US> CPR </span>�M�ήɥhŸ<span
-lang=EN-US>(Defibrillation)</span>�A�ӫD�Φ��ϥ�<span lang=EN-US> epinephrine</span>�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：能改善<span lang=EN-US> SCA </span>預後的兩項介入性治療為高品質<span lang=EN-US> CPR </span>和及時去顫<span
+lang=EN-US>(Defibrillation)</span>，而非及早使用<span lang=EN-US> epinephrine</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>233.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>233.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>ACS </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���E�_�n��<span lang=EN-US>,</span>�ߦٻï�<span
-lang=EN-US>(CK</span>�M<span lang=EN-US>troponin)</span>���ܤ�<span lang=EN-US>,</span>�U�C��̿��~<span
-lang=EN-US>?(111-70) (A) </span>�Y��̬ҧC<span lang=EN-US>,</span>�i�H�ư��ߦٱ��<span
-lang=EN-US> (B) </span>�Y��̬Ұ�<span lang=EN-US>,</span>�i�H�h�ë�ʤߦٱ��<span
-lang=EN-US> (C) CK </span>��<span lang=EN-US>,troponin </span>�C<span lang=EN-US>,</span>�h�ì���ٷ��ѯg<span
-lang=EN-US> (D) CK</span>�C<span lang=EN-US>,troponin </span>��<span lang=EN-US>,</span>�h�èȫ�ʤߦٷl��
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>ACS </span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>的診斷要件<span lang=EN-US>,</span>心肌酵素<span
+lang=EN-US>(CK</span>和<span lang=EN-US>troponin)</span>的變化<span lang=EN-US>,</span>下列何者錯誤<span
+lang=EN-US>?(111-70) (A) </span>若兩者皆低<span lang=EN-US>,</span>可以排除心肌梗塞<span
+lang=EN-US> (B) </span>若兩者皆高<span lang=EN-US>,</span>可以懷疑急性心肌梗塞<span
+lang=EN-US> (C) CK </span>高<span lang=EN-US>,troponin </span>低<span lang=EN-US>,</span>懷疑為橫紋肌溶解症<span
+lang=EN-US> (D) CK</span>低<span lang=EN-US>,troponin </span>高<span lang=EN-US>,</span>懷疑亞急性心肌損傷
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�Y��̬ҧC�A���i��O<span lang=EN-US> 2 </span>�p�ɤ�<span lang=EN-US> acute MI</span>�A�G����ư��ߦٱ��C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：若兩者皆低，仍可能是<span lang=EN-US> 2 </span>小時內<span lang=EN-US> acute MI</span>，故不能排除心肌梗塞。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>234.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>234.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���<span class=GramE>��ʫa��</span>�g�Ըs����l�@��v����h<span
-lang=EN-US>,</span>�ͩR�x�Hí�w�ɵ����u<span lang=EN-US>MONA</span>�v�v��<span lang=EN-US>,</span>�ҿסu<span
-lang=EN-US>MONA</span>�v�O��<span lang=EN-US>:Morphine</span>�B<span lang=EN-US>Oxygen</span>�B<span
-lang=EN-US>Nitroglycerin </span>�ΤU�C�����Ī�<span lang=EN-US>? (112-61)(113-32) (A)
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>對於<span class=GramE>急性冠心</span>症候群的初始一般治療原則<span
+lang=EN-US>,</span>生命徵象穩定時給予「<span lang=EN-US>MONA</span>」治療<span lang=EN-US>,</span>所謂「<span
+lang=EN-US>MONA</span>」是指<span lang=EN-US>:Morphine</span>、<span lang=EN-US>Oxygen</span>、<span
+lang=EN-US>Nitroglycerin </span>及下列哪種藥物<span lang=EN-US>? (112-61)(113-32) (A)
 Adenosine (B) Amiodarone (C) Aspirin (D) Atropine <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>MONA </span>��<span lang=EN-US> Morphine</span>�B<span
-lang=EN-US>Oxygen</span>�B<span lang=EN-US>Nitroglycerin </span>�M<span
-lang=EN-US> Aspirin</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>MONA </span>指<span lang=EN-US> Morphine</span>、<span
+lang=EN-US>Oxygen</span>、<span lang=EN-US>Nitroglycerin </span>和<span
+lang=EN-US> Aspirin</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>235.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>235.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�����ʤߦٱ��<span lang=EN-US>(AMI)</span>�������߫Ǥ߫ߤ���v��<span
-lang=EN-US>,</span>�U�C��̿��~<span lang=EN-US>?(114-10)(115-12) (A) </span>�n�o��<span
-lang=EN-US>AMI</span>�o�ͫ�<span lang=EN-US>4</span>�p�ɤ�<span lang=EN-US>,</span>�M�I���i��<span
-lang=EN-US>24</span>�p��<span lang=EN-US> (B)</span>�i�H�w���ʵ���<span lang=EN-US>lidocaine</span>��<span
-lang=EN-US>MgSO4</span>�v��<span lang=EN-US> (C) </span>������[�@�פj��<span lang=EN-US>4.0
-<span class=SpellE>mEq</span>/L</span><span class=GramE>�Φ���@��</span>�j��<span
-lang=EN-US>2.0 <span class=SpellE>mEq</span>/L (D) </span>�Y�o�ͤ߫Ǥ߫ߤ���<span
-lang=EN-US>,</span>�i�H�ϥ�<span lang=EN-US>amiodarone</span>�v�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於急性心肌梗塞<span lang=EN-US>(AMI)</span>相關的心室心律不整治療<span
+lang=EN-US>,</span>下列何者錯誤<span lang=EN-US>?(114-10)(115-12) (A) </span>好發於<span
+lang=EN-US>AMI</span>發生後<span lang=EN-US>4</span>小時內<span lang=EN-US>,</span>危險期可至<span
+lang=EN-US>24</span>小時<span lang=EN-US> (B)</span>可以預防性給予<span lang=EN-US>lidocaine</span>或<span
+lang=EN-US>MgSO4</span>治療<span lang=EN-US> (C) </span>維持血鉀濃度大於<span lang=EN-US>4.0
+<span class=SpellE>mEq</span>/L</span><span class=GramE>及血鎂濃度</span>大於<span
+lang=EN-US>2.0 <span class=SpellE>mEq</span>/L (D) </span>若發生心室心律不整<span
+lang=EN-US>,</span>可以使用<span lang=EN-US>amiodarone</span>治療 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�w���ʨϥ�<span lang=EN-US> Lidocaine </span>��<span lang=EN-US> MgSO4 </span>�|�W�[���`�v�A���אּ<span
-lang=EN-US> VF </span>�o�ͫ�A�ΡC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：預防性使用<span lang=EN-US> Lidocaine </span>或<span lang=EN-US> MgSO4 </span>會增加死亡率，應改為<span
+lang=EN-US> VF </span>發生後再用。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>236.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>236.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��س��Ҥ��ݩ�åͺ֧Q�����i���]�m�۰���~��Ŧ�q����<span
-lang=EN-US>(AED)</span>�����@����<span lang=EN-US>?(115-3) (A) </span>�ꤺ����<span
-lang=EN-US> (B) </span>���K��<span lang=EN-US> (C) </span>���߰ꤤ<span lang=EN-US>
-(D) </span>�ʳf���q<span lang=EN-US> (E)</span>���P�Ŷ��� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何種場所不屬於衛生福利部公告應設置自動體外心臟電擊器<span
+lang=EN-US>(AED)</span>之公共場所<span lang=EN-US>?(115-3) (A) </span>國內機場<span
+lang=EN-US> (B) </span>高鐵站<span lang=EN-US> (C) </span>公立國中<span lang=EN-US>
+(D) </span>百貨公司<span lang=EN-US> (E)</span>五星級飯店 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>AED </span>���i���ҳW�w�����H�W�ǮաA���]�A���߰ꤤ�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>AED </span>公告場所規定高中以上學校，不包括公立國中。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>237.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>237.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��E<span class=GramE>�D�D�ݵh</span>�f�w<span
-lang=EN-US>,</span>�P�f��]���R<span lang=EN-US>,</span>�U�C�ԭz��̿��~<span lang=EN-US>?(115-8)
-(A) </span>�p��<span lang=EN-US>45</span>�����f�H�۸���j��<span lang=EN-US>80</span>�����f�H�C���󰪤�v��<span
-class=GramE><span lang=EN-US>��</span></span>�D�S���ʯݵh<span class=GramE><span
-lang=EN-US>��</span></span><span lang=EN-US> (B) </span>��Ŧ�����f�]��<span
-class=GramE>��</span><span lang=EN-US>20%,</span>�P�R�ʤ�Ŧ�����e�f��<span class=GramE>��</span><span
-lang=EN-US>5-6% (C) </span>�E�_�߫ߤ��㪺��v<span lang=EN-US>,</span>�b<span lang=EN-US>65-79
-</span>���~�ּh�̰�<span lang=EN-US>,&gt;80</span>����v�v�����C<span lang=EN-US> (D) </span>�E�_��ʤߦٱ�몺��v<span
-lang=EN-US>,</span>�H<span class=GramE>�~�ּh�ܰ�</span>��v�v���ɰ� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>急診<span class=GramE>主訴胸痛</span>病患<span
+lang=EN-US>,</span>致病原因分析<span lang=EN-US>,</span>下列敘述何者錯誤<span lang=EN-US>?(115-8)
+(A) </span>小於<span lang=EN-US>45</span>歲的病人相較於大於<span lang=EN-US>80</span>歲的病人。有更高比率的<span
+class=GramE><span lang=EN-US>”</span></span>非特異性胸痛<span class=GramE><span
+lang=EN-US>”</span></span><span lang=EN-US> (B) </span>心臟相關病因約<span
+class=GramE>佔</span><span lang=EN-US>20%,</span>致命性心臟相關疾病約<span class=GramE>佔</span><span
+lang=EN-US>5-6% (C) </span>診斷心律不整的比率<span lang=EN-US>,</span>在<span lang=EN-US>65-79
+</span>歲年齡層最高<span lang=EN-US>,&gt;80</span>歲比率逐漸降低<span lang=EN-US> (D) </span>診斷急性心肌梗塞的比率<span
+lang=EN-US>,</span>隨<span class=GramE>年齡層變高</span>比率逐漸升高 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�p��<span lang=EN-US> 45 </span>�����D�S���ʯݵh��v��<span lang=EN-US> 47.5%</span>�A�j��<span
-lang=EN-US> 80 </span>����<span lang=EN-US> 51.6%</span>�A�G<span lang=EN-US> (A) </span>�ԭz���~�C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：小於<span lang=EN-US> 45 </span>歲的非特異性胸痛比率為<span lang=EN-US> 47.5%</span>，大於<span
+lang=EN-US> 80 </span>歲為<span lang=EN-US> 51.6%</span>，故<span lang=EN-US> (A) </span>敘述錯誤。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpFirst style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:3'><span style='font-size:13.5pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�ӷ��Q�G<span lang=EN-US>0829-</span>��E<span lang=EN-US>-M05.pdf<o:p></o:p></span></span></p>
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>來源十：<span lang=EN-US>0829-</span>急診<span lang=EN-US>-M05.pdf<o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpLast style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:4'><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>ATLS </span><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���ť~�˱ϩR�N �ҥj�D<span lang=EN-US><o:p></o:p></span></span></p>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>ATLS </span><span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>高級外傷救命術 考古題<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>238.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>238.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��ر��p�o�ͥX��ʥ�J<span lang=EN-US>(Hemorrhagic
-Shock)</span>�����X�z<span lang=EN-US>? (115-58) (A) Pelvic fracture (B)
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何種情況發生出血性休克<span lang=EN-US>(Hemorrhagic
+Shock)</span>較不合理<span lang=EN-US>? (115-58) (A) Pelvic fracture (B)
 Pneumothorax (C) Hemoperitoneum (D) Femur fracture (E) Liver laceration <br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG���<span lang=EN-US>(pneumothorax)</span>���O�X��ʥ�J���`�����]�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：氣胸<span lang=EN-US>(pneumothorax)</span>不是出血性休克的常見成因。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>239.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>239.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C���󰪯ť~�˱ϩR�N<span lang=EN-US>(ATLS)</span>���[��<span
-lang=EN-US>,</span>��̿��~<span lang=EN-US>?(115-59) (A) Treat greatest threat to
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列關於高級外傷救命術<span lang=EN-US>(ATLS)</span>的觀念<span
+lang=EN-US>,</span>何者錯誤<span lang=EN-US>?(115-59) (A) Treat greatest threat to
 life first (B) Definite diagnosis immediately is important (C) Time is of the
 essence (D) Do no further harm (E) The primary survey and resuscitation are
 done simultaneously <br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span lang=EN-US>Definite diagnosis (</span>�T���E�_<span lang=EN-US>) </span>���O�̭��n���A�B�z��f�w�ͩR���¯٤~�O�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span lang=EN-US>Definite diagnosis (</span>確切診斷<span lang=EN-US>) </span>不是最重要的，處理對病患生命的威脅才是。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>240.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>240.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C����~�˩ʥ�J���ԭz<span lang=EN-US>,</span>��̿��~<span
-lang=EN-US>?(115-60) (A) Hypovolemic shock </span>����]�H�X��ҭP���̤j�v<span lang=EN-US>
-(B) 15%</span>���X��q�|�y���������㭰�C<span lang=EN-US> (C) 40%</span>���X��q�|<span
-class=GramE>�y���L��</span><span lang=EN-US> (D) </span>���F�X��<span lang=EN-US>,</span>��ժ����g�l�ˤ]�i��y��<span
-lang=EN-US> neurogenic shock (E) </span>�Ѧ~�H�B�B�ʭ��B�������Ͳz�S��<span lang=EN-US>,</span>�i��v�T��J�b�{�ɤW�����{
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列關於外傷性休克的敘述<span lang=EN-US>,</span>何者錯誤<span
+lang=EN-US>?(115-60) (A) Hypovolemic shock </span>的原因以出血所致為最大宗<span lang=EN-US>
+(B) 15%</span>的出血量會造成血壓明顯降低<span lang=EN-US> (C) 40%</span>的出血量會<span
+class=GramE>造成無尿</span><span lang=EN-US> (D) </span>除了出血<span lang=EN-US>,</span>脊椎的神經損傷也可能造成<span
+lang=EN-US> neurogenic shock (E) </span>老年人、運動員、孕婦的生理特質<span lang=EN-US>,</span>可能影響休克在臨床上的表現
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span lang=EN-US>31%~40%</span>������q<span lang=EN-US> (class3) </span>�~�}�l�y���������㭰�C�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span lang=EN-US>31%~40%</span>的失血量<span lang=EN-US> (class3) </span>才開始造成血壓明顯降低。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>241.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>241.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���ť~�˱ϩR�N����ŵ���<span lang=EN-US>(Primary
-Survey)</span>�y�{�i²������<span lang=EN-US> ABCDE,</span>�U�r���N�����N�q��̿��~<span
-lang=EN-US>?(115-61) (A) A </span>�O<span lang=EN-US> Airway and cervical spine
-protection (B) B </span>�O<span lang=EN-US> Breathing and ventilation (C) C</span>�O<span
-lang=EN-US> Circulation and hemorrhage control (D) D </span>�O<span lang=EN-US>
-Disability and neurologic status (E) E</span>�O<span lang=EN-US> Exposure and
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>高級外傷救命術的初級評估<span lang=EN-US>(Primary
+Survey)</span>流程可簡略分為<span lang=EN-US> ABCDE,</span>各字母代表的意義何者錯誤<span
+lang=EN-US>?(115-61) (A) A </span>是<span lang=EN-US> Airway and cervical spine
+protection (B) B </span>是<span lang=EN-US> Breathing and ventilation (C) C</span>是<span
+lang=EN-US> Circulation and hemorrhage control (D) D </span>是<span lang=EN-US>
+Disability and neurologic status (E) E</span>是<span lang=EN-US> Exposure and
 environmental control <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span lang=EN-US>D </span>�N��<span lang=EN-US> Disability</span>�A���]�t<span
-lang=EN-US> Neurologic status</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span lang=EN-US>D </span>代表<span lang=EN-US> Disability</span>，不包含<span
+lang=EN-US> Neurologic status</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>242.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>242.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ھڰ��ť~�˱ϩR�N<span lang=EN-US>(ATLS),</span>�U�C�󶵤��ݩ��ŵ���<span
-lang=EN-US>(Primary Survey)</span>�����U���[<span lang=EN-US>(adjunct)</span>�ˬd�u��<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>根據高級外傷救命術<span lang=EN-US>(ATLS),</span>下列何項不屬於初級評估<span
+lang=EN-US>(Primary Survey)</span>的輔助附加<span lang=EN-US>(adjunct)</span>檢查工具<span
 lang=EN-US>?(115-62) (A) urinary catheter (B) EKG (C) X-ray (D) CT scan (E)
 gastric tube <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span lang=EN-US>CT scan </span>�ݩ�<span lang=EN-US> secondary survey</span>�A�n�b�ͩR�x�Hí�w��A���C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span lang=EN-US>CT scan </span>屬於<span lang=EN-US> secondary survey</span>，要在生命徵象穩定後再做。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>243.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>243.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�h�æ������жˮ�<span lang=EN-US>,</span>������W���i�ˬd<span
-lang=EN-US>(FAST),</span>��ĳ�����y���ϰ�U�C��̬��D<span lang=EN-US>?(115-63) (A) Morrison
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>懷疑有腹部創傷時<span lang=EN-US>,</span>應執行超音波檢查<span
+lang=EN-US>(FAST),</span>建議應掃描的區域下列何者為非<span lang=EN-US>?(115-63) (A) Morrison
 pouch (B) Splenic fossa (C) Cul-de-sac (D) Pericardial space (E) Neck space <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG<span lang=EN-US>FAST </span>�����y<span lang=EN-US> Morrison pouch</span>�B<span
-lang=EN-US>Splenic fossa</span>�B<span lang=EN-US>Cul-de-sac</span>�B<span
-lang=EN-US>Pericardial space</span>�A���]�A<span lang=EN-US> Neck space</span>�C<span
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：<span lang=EN-US>FAST </span>應掃描<span lang=EN-US> Morrison pouch</span>、<span
+lang=EN-US>Splenic fossa</span>、<span lang=EN-US>Cul-de-sac</span>、<span
+lang=EN-US>Pericardial space</span>，不包括<span lang=EN-US> Neck space</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>244.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>244.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����Ŧ���������d��P���<span lang=EN-US>,</span>�U�C��̬��D<span
-lang=EN-US>? (A) </span>�ذ��U�t<span lang=EN-US> (B) </span><span class=GramE>�����갩</span>�s�u<span
-lang=EN-US> (C) </span><span class=GramE>�����ݰ�</span>���s�u<span lang=EN-US> (D) </span><span
-class=GramE>�������Y</span>�s�u<span lang=EN-US> (E) </span><span class=GramE>�������ѷ�</span>�s�u
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>腹部臟器分布的範圍與邊界<span lang=EN-US>,</span>下列何者為非<span
+lang=EN-US>? (A) </span>肋骨下緣<span lang=EN-US> (B) </span><span class=GramE>雙側鎖骨</span>連線<span
+lang=EN-US> (C) </span><span class=GramE>雙側胸骨</span>角連線<span lang=EN-US> (D) </span><span
+class=GramE>雙側乳頭</span>連線<span lang=EN-US> (E) </span><span class=GramE>雙側腹股溝</span>連線
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG����Ŧ���������W�t<span class=GramE>���F����</span><span lang=EN-US> nipple (</span>���Y<span
-lang=EN-US>) </span>�s�u�A���|��ذ��U�t�o��U���C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：腹腔臟器分布的上緣<span class=GramE>高達雙側</span><span lang=EN-US> nipple (</span>乳頭<span
+lang=EN-US>) </span>連線，不會到肋骨下緣這麼下面。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>245.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>245.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����<span class=GramE>�w</span>���ˤ��̱`����Ŧ���l�ˬ���<span
-lang=EN-US>? (A) </span>��Ŧ<span lang=EN-US> (B) </span>�G<span lang=EN-US> (C) </span>�����z<span
-lang=EN-US> (D) </span>��Ŧ<span lang=EN-US> (E) </span>��Ŧ <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>腹部<span class=GramE>鈍</span>挫傷中最常見的臟器損傷為何<span
+lang=EN-US>? (A) </span>腎臟<span lang=EN-US> (B) </span>胃<span lang=EN-US> (C) </span>降結腸<span
+lang=EN-US> (D) </span>脾臟<span lang=EN-US> (E) </span>胰臟 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG��Ŧ�l�ˬ�����<span class=GramE>�w</span>���ˤ��̱`����Ŧ���l�ˡC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：脾臟損傷為腹部<span class=GramE>鈍</span>挫傷中最常見的臟器損傷。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>246.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>246.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�~�˦X�֥����ذ�����<span class=GramE>�ή���</span>���f�H<span
-lang=EN-US>,</span><span class=GramE>�m���G</span>�ޫ�b<span lang=EN-US>X</span>�����o�{��G�ަb�����ݳ�����<span
-lang=EN-US>,</span>�̥i�઺��]����<span lang=EN-US>? (A) PGY </span>�޳N���n<span
-lang=EN-US>,</span><span class=GramE>���G�ީ�</span>���ޥh�F<span lang=EN-US> (B) </span>��J�}���ɭP<span
-class=GramE>�G���]�i</span>�ݵ�<span lang=EN-US> (C) </span>�����l�J<span lang=EN-US> (D)
-</span>�N�~���J<span lang=EN-US> (E) </span>�ޮv<span class=GramE>�ӿ��f�H�ǿ�</span>���l <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>外傷合併左側肋骨骨折<span class=GramE>及氣血胸</span>的病人<span
+lang=EN-US>,</span><span class=GramE>置放鼻胃</span>管後在<span lang=EN-US>X</span>光片發現鼻胃管在左側胸部打轉<span
+lang=EN-US>,</span>最可能的原因為何<span lang=EN-US>? (A) PGY </span>技術不好<span
+lang=EN-US>,</span><span class=GramE>把鼻胃管放</span>到氣管去了<span lang=EN-US> (B) </span>橫膈破裂導致<span
+class=GramE>胃部跑進</span>胸腔<span lang=EN-US> (C) </span>異物吸入<span lang=EN-US> (D)
+</span>意外掉入<span lang=EN-US> (E) </span>技師<span class=GramE>照錯病人傳錯</span>片子 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span lang=EN-US>NG </span>�b�ݵĥ���A�N����J�}���A�t<span class=GramE>����G�l</span>�W�h�F�A���`�o�ͦb����C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span lang=EN-US>NG </span>在胸腔打轉，代表橫膈破裂，負<span class=GramE>壓把胃吸</span>上去了，較常發生在左邊。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>247.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>247.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��ŵ������h�ð��ְ���<span lang=EN-US>,</span>�U�C�B�m��̸����A�X<span
-lang=EN-US>? (A) </span>�ϥ�<span lang=EN-US> Pelvic Binder </span>�T�w�P���Y���֪Ŷ�<span
-lang=EN-US> (B) </span>�i��<span lang=EN-US> FAST </span>�W���i�ˬd<span lang=EN-US>
-(C) </span>�u���Ҽ{�m�J<span lang=EN-US> Suprapubic foley (D)</span>�Ҷq���j�X�孷�I<span
-lang=EN-US>,</span><span class=GramE>�w��Ʀ�P</span>���ǳ�<span lang=EN-US> (E) </span>�Y�n������L�k�ﵽ����<span
-lang=EN-US>,</span>�Ҽ{�I��<span lang=EN-US> REBOA <br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>初級評估時懷疑骨盆骨折<span lang=EN-US>,</span>下列處置何者較不適合<span
+lang=EN-US>? (A) </span>使用<span lang=EN-US> Pelvic Binder </span>固定與限縮骨盆空間<span
+lang=EN-US> (B) </span>進行<span lang=EN-US> FAST </span>超音波檢查<span lang=EN-US>
+(C) </span>優先考慮置入<span lang=EN-US> Suprapubic foley (D)</span>考量有大出血風險<span
+lang=EN-US>,</span><span class=GramE>預行備血與</span>輸血準備<span lang=EN-US> (E) </span>若積極輸血後無法改善血壓<span
+lang=EN-US>,</span>考慮施放<span lang=EN-US> REBOA <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG���ְ��������T�{���L�|�����B�c���D�жˡA���жˤ��ઽ����<span lang=EN-US> foley</span>�C<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：骨盆骨折應先確認有無會陰部、泌尿道創傷，有創傷不能直接放<span lang=EN-US> foley</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpFirst style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:3'><span style='font-size:13.5pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�ӷ��Q�@�G<span lang=EN-US>0829-</span>��E<span lang=EN-US>-M35-</span>�ɻ~<span
-class=GramE>�@</span><span lang=EN-US>.pdf<o:p></o:p></span></span></p>
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>來源十一：<span lang=EN-US>0829-</span>急診<span lang=EN-US>-M35-</span>勘誤<span
+class=GramE>一</span><span lang=EN-US>.pdf<o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpLast style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:4'><span style='mso-bidi-font-size:
-12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�Y���ί�ճж� �ҥj�D<span lang=EN-US><o:p></o:p></span></span></p>
+12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>頭部及脊椎創傷 考古題<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>248.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>248.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��̤��O�Y���~�˯f�w���w��]�l<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何者不是頭部外傷病患的預後因子<span
 lang=EN-US>?(106,108,109,110,111-94) (A) PaO2&lt;60mmHg (B) intracranial
 pressure(ICP) &gt;20mmHg (C) systolic blood pressure (SBP)&lt;90mmHg (D) heart
-rate&gt; 100/min (E) </span>�H�W�ҫD <span lang=EN-US><br>
+rate&gt; 100/min (E) </span>以上皆非 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�C���<span lang=EN-US> (A)</span>�B�`�����L��<span lang=EN-US> (B)</span>�B�C����<span
-lang=EN-US> (C) </span>���O�w�ᤣ�}�]�l�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：低血氧<span lang=EN-US> (A)</span>、顱內壓過高<span lang=EN-US> (B)</span>、低血壓<span
+lang=EN-US> (C) </span>都是預後不良因子。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>249.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>249.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C�����Y���~�˪��f�w�B�m���ԭz��̬��D<span
-lang=EN-US>? (114-67)(115-68) (A) </span>���B�����e���ܾ���v��<span lang=EN-US>(Anticoagulation
-reversal) (B) </span>���קK�`�����ɰ�<span lang=EN-US>,</span>�����ݱ���V�C�V�n<span
-lang=EN-US> (C) 50-69 </span>�����f�w��ĳ���Y�������b<span lang=EN-US>100mmHg </span>�H�W<span
-lang=EN-US> (D) 70 </span><span class=GramE>���W�f�w</span>���Y����ĳ�����b<span
-lang=EN-US>110mmHg</span>�H�W<span lang=EN-US> (E) </span>���C������<span lang=EN-US>(ICP)</span>�B������ʯ���<span
-lang=EN-US>(MAP)</span>�B�ɦ��ư�����������v�������U��<span class=GramE>����y</span><span
-lang=EN-US>(CPP)</span>������ <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列有關頭部外傷的病患處置之敘述何者為非<span
+lang=EN-US>? (114-67)(115-68) (A) </span>需矯正之前的抗凝血治療<span lang=EN-US>(Anticoagulation
+reversal) (B) </span>為避免顱內壓升高<span lang=EN-US>,</span>血壓需控制越低越好<span
+lang=EN-US> (C) 50-69 </span>歲的病患建議收縮壓維持在<span lang=EN-US>100mmHg </span>以上<span
+lang=EN-US> (D) 70 </span><span class=GramE>歲上病患</span>收縮壓建議維持在<span
+lang=EN-US>110mmHg</span>以上<span lang=EN-US> (E) </span>降低腦內壓<span lang=EN-US>(ICP)</span>、控制平均動脈壓<span
+lang=EN-US>(MAP)</span>、盡早排除腦內血塊等治療都有助於腦<span class=GramE>內灌流</span><span
+lang=EN-US>(CPP)</span>之維持 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG������<span class=GramE>����y</span>���O<span lang=EN-US> (CPP)</span>�A������������V�C�V�n�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：為維持<span class=GramE>腦灌流</span>壓力<span lang=EN-US> (CPP)</span>，血壓不應控制越低越好。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>250.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>250.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�̾�<span lang=EN-US> National
-Emergency X-Radiography Utilization Study(NEXUS) Criteria,</span>�H�U�M�̤��ݩ�<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>依據<span lang=EN-US> National
+Emergency X-Radiography Utilization Study(NEXUS) Criteria,</span>以下和者不屬於<span
 lang=EN-US> low risk? (115-100) (A) No posterior midline cervical-spine
 tenderness (B) No evidence of intoxication (C) No focal neurologic deficit (D)
 Abnormal level of alertness (E) No painful distracting injury <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span lang=EN-US>Abnormal level of alertness (</span>�N�Ѫ��A���`<span
-lang=EN-US>) </span>���ݩ�<span lang=EN-US> low risk (</span>���������`�N��<span
-lang=EN-US>)</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span lang=EN-US>Abnormal level of alertness (</span>意識狀態異常<span
+lang=EN-US>) </span>不屬於<span lang=EN-US> low risk (</span>必須為正常意識<span
+lang=EN-US>)</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraph style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:
 auto;mso-para-margin-left:24.0pt;mso-add-space:auto;mso-pagination:widow-orphan;
-mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�Զ˷��@<span
+mso-outline-level:4'><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>戰傷照護<span
 lang=EN-US> (TECC/TCCC)<o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>251.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>251.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���<span lang=EN-US> TECC
-(Tactical Emergency Casualty Care)</span>��������<span lang=EN-US>,</span>�U�C�ԭz��̥��T<span
-lang=EN-US>? (114-89) (115-81) (A) </span>�H<span lang=EN-US> MARCH PAWS </span>�ǫh<span
-lang=EN-US>,</span>�Ĥ@�u�Ϫv�x�L<span lang=EN-US> (B) M </span>�����O<span lang=EN-US>
-massive bleeding (C) A</span>�����O<span lang=EN-US> airway (D) R </span>�����q�n�B�z�i�O�ʮ��<span
-lang=EN-US> (E) </span>�H�W�ҬO <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>對於<span lang=EN-US> TECC
+(Tactical Emergency Casualty Care)</span>的概念中<span lang=EN-US>,</span>下列敘述何者正確<span
+lang=EN-US>? (114-89) (115-81) (A) </span>以<span lang=EN-US> MARCH PAWS </span>準則<span
+lang=EN-US>,</span>第一線救治官兵<span lang=EN-US> (B) M </span>指的是<span lang=EN-US>
+massive bleeding (C) A</span>指的是<span lang=EN-US> airway (D) R </span>的階段要處理張力性氣胸<span
+lang=EN-US> (E) </span>以上皆是 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG<span lang=EN-US>TECC/TCCC </span>�Ҩϥ�<span lang=EN-US> MARCH PAWS </span>�y�{�A<span
-lang=EN-US>M</span>�B<span lang=EN-US>A</span>�B<span lang=EN-US>R </span>���O��<span
-lang=EN-US> Massive hemorrhage</span>�B<span lang=EN-US>Airway</span>�B<span
-lang=EN-US>Respiration</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：<span lang=EN-US>TECC/TCCC </span>皆使用<span lang=EN-US> MARCH PAWS </span>流程，<span
+lang=EN-US>M</span>、<span lang=EN-US>A</span>、<span lang=EN-US>R </span>分別為<span
+lang=EN-US> Massive hemorrhage</span>、<span lang=EN-US>Airway</span>、<span
+lang=EN-US>Respiration</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>252.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>252.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���<span lang=EN-US>TECC</span>��������<span
-lang=EN-US>,</span>�U�C�ԭz��̿��~<span lang=EN-US>? (A) Hot zone </span>�|��<span
-lang=EN-US> direct threat (B) </span>���a�i�H�Φb<span lang=EN-US> hot zone (C) </span>�p�G��<span
-lang=EN-US> artery bleeding,</span>�|�y�����`�b<span lang=EN-US>2~4</span>������<span
-lang=EN-US> (D) </span>���a���ӨC<span lang=EN-US>15</span>�������U�Ӭݬݦ��S���y��<span
-lang=EN-US> (E) </span>�H�W�ҬO <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>對於<span lang=EN-US>TECC</span>的概念中<span
+lang=EN-US>,</span>下列敘述何者錯誤<span lang=EN-US>? (A) Hot zone </span>會有<span
+lang=EN-US> direct threat (B) </span>止血帶可以用在<span lang=EN-US> hot zone (C) </span>如果有<span
+lang=EN-US> artery bleeding,</span>會造成死亡在<span lang=EN-US>2~4</span>分鐘內<span
+lang=EN-US> (D) </span>止血帶應該每<span lang=EN-US>15</span>分鐘拿下來看看有沒有流血<span
+lang=EN-US> (E) </span>以上皆是 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG���a�b���@�H������e���i�P�}�A����j�W���a<span lang=EN-US> 2 </span>�p�ɤ��O�w�����C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：止血帶在醫護人員接手前不可鬆開，肢體綁上止血帶<span lang=EN-US> 2 </span>小時內是安全的。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>253.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>253.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�b<span lang=EN-US> control
-bleeding </span>������<span lang=EN-US>,</span>�U�C�ԭz��̿��~<span lang=EN-US>?(114-90)
-(A) Breath problem </span>�p<span lang=EN-US> pneumothorax </span>�����p<span
-lang=EN-US>,</span>���Ӧb<span lang=EN-US> massive bleeding control </span>���e���B�z<span
-lang=EN-US> (B) Tourniquet (</span>���a<span lang=EN-US>)</span>���ϥέ�h�O<span
-class=GramE><span lang=EN-US>��</span></span><span lang=EN-US>high and
-tight&quot; (C)</span>�ؼЦb�Q���������W<span lang=EN-US> Tourniquet (D) </span>�@��<span
-lang=EN-US> Tourniquet </span>�L�k����<span lang=EN-US>,</span>�ݭn�ϥβĤG�����a<span
-lang=EN-US> (E) </span>���W<span lang=EN-US> Tourniquet </span>�|�ܵh<span
-lang=EN-US>,</span>�������<span lang=EN-US> massive bleeding </span>�O���n�� <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>在<span lang=EN-US> control
+bleeding </span>概念中<span lang=EN-US>,</span>下列敘述何者錯誤<span lang=EN-US>?(114-90)
+(A) Breath problem </span>如<span lang=EN-US> pneumothorax </span>的狀況<span
+lang=EN-US>,</span>應該在<span lang=EN-US> massive bleeding control </span>之前先處理<span
+lang=EN-US> (B) Tourniquet (</span>止血帶<span lang=EN-US>)</span>的使用原則是<span
+class=GramE><span lang=EN-US>”</span></span><span lang=EN-US>high and
+tight&quot; (C)</span>目標在十秒鐘內打上<span lang=EN-US> Tourniquet (D) </span>一條<span
+lang=EN-US> Tourniquet </span>無法止血時<span lang=EN-US>,</span>需要使用第二條止血帶<span
+lang=EN-US> (E) </span>打上<span lang=EN-US> Tourniquet </span>會很痛<span
+lang=EN-US>,</span>但對於止住<span lang=EN-US> massive bleeding </span>是必要的 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�����B�z<span lang=EN-US> massive bleeding (M) </span>�A�B�z�I�l���D<span
-lang=EN-US> (R)</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：應先處理<span lang=EN-US> massive bleeding (M) </span>再處理呼吸問題<span
+lang=EN-US> (R)</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>254.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>254.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�b<span lang=EN-US> combat care </span>�Զ˪�������<span
-lang=EN-US>,</span>�U�C�ԭz��̿��~<span lang=EN-US>?(114-91) (A) &quot;Walking blood
-bank<span class=GramE>��</span></span>�����������O�ϥΦP�T����G�i���G�����ο��<span lang=EN-US>
-(B) </span>�̾ڬ��x�t�Ϊ��W��<span lang=EN-US>,definite treatment </span>���b<span
-lang=EN-US> role 2</span>���ťH�W�����i��<span lang=EN-US> (C) &quot;Prolonged field
-care<span class=GramE>��</span></span>�����O�]�ԳN���ȧ��ܩβ{�����ҭ���<span lang=EN-US>,</span>�˱w��e�Q����<span
-lang=EN-US>,</span>�H�����귽���Ѥ��������@<span lang=EN-US>,</span>�����Ҽ{�����귽�����U���v�šB�H�γQ���N�N���ѫ�u�����C<span
-lang=EN-US> (D) </span>�x�W��ŧĵ����<span lang=EN-US>1</span>���n<span lang=EN-US>2</span>�u�n<span
-lang=EN-US>(</span>���n<span lang=EN-US>15</span>���B�u�n<span lang=EN-US>5</span>��<span
-lang=EN-US>,</span>�C�����j<span lang=EN-US>5</span>��<span lang=EN-US>) (E) </span>�Q�J�����Ԫ��g�礤<span
-lang=EN-US>,</span>��|�O�i����Ԫ��l�a�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>在<span lang=EN-US> combat care </span>戰傷的概念中<span
+lang=EN-US>,</span>下列敘述何者錯誤<span lang=EN-US>?(114-91) (A) &quot;Walking blood
+bank<span class=GramE>”</span></span>的概念指的是使用同袍的血液進行血液收集及輸血<span lang=EN-US>
+(B) </span>依據美軍系統的規劃<span lang=EN-US>,definite treatment </span>應在<span
+lang=EN-US> role 2</span>等級以上的單位進行<span lang=EN-US> (C) &quot;Prolonged field
+care<span class=GramE>”</span></span>指的是因戰術任務改變或現實環境限制<span lang=EN-US>,</span>傷患後送被延遲<span
+lang=EN-US>,</span>以有限資源提供之延長照護<span lang=EN-US>,</span>必須考慮醫療資源不足下之權衡、以及被迫將就提供後線醫療。<span
+lang=EN-US> (D) </span>台灣空襲警報為<span lang=EN-US>1</span>長聲<span lang=EN-US>2</span>短聲<span
+lang=EN-US>(</span>長聲<span lang=EN-US>15</span>秒、短聲<span lang=EN-US>5</span>秒<span
+lang=EN-US>,</span>每次間隔<span lang=EN-US>5</span>秒<span lang=EN-US>) (E) </span>烏克蘭的戰爭經驗中<span
+lang=EN-US>,</span>醫院是可能受戰爭損壞的 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span lang=EN-US>Definite treatment (</span>�M�w�ʪv��<span lang=EN-US>) </span>���b<span
-lang=EN-US> role 4 </span>�ťH�W�����i��C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span lang=EN-US>Definite treatment (</span>決定性治療<span lang=EN-US>) </span>應在<span
+lang=EN-US> role 4 </span>級以上的單位進行。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpFirst style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:3'><span style='font-size:13.5pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�ӷ��Q�G�G<span lang=EN-US>0901-</span>��E<span lang=EN-US>-M18.pdf<o:p></o:p></span></span></p>
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>來源十二：<span lang=EN-US>0901-</span>急診<span lang=EN-US>-M18.pdf<o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpLast style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:4'><span style='mso-bidi-font-size:
-12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�����ж˻P<span lang=EN-US> ATLS </span>�ҥj�D<span
+12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>腹部創傷與<span lang=EN-US> ATLS </span>考古題<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>255.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>255.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C��ر��p�o�ͥX��ʥ�J<span lang=EN-US>(Hemorrhagic
-Shock)</span>�����X�z<span lang=EN-US>? (115-58) (A) Pelvic fracture (B)
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列何種情況發生出血性休克<span lang=EN-US>(Hemorrhagic
+Shock)</span>較不合理<span lang=EN-US>? (115-58) (A) Pelvic fracture (B)
 Pneumothorax (C) Hemoperitoneum (D) Femur fracture (E) Liver laceration <br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG���<span lang=EN-US>(pneumothorax)</span>���O�X��ʥ�J���`�����]�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：氣胸<span lang=EN-US>(pneumothorax)</span>不是出血性休克的常見成因。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>256.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>256.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C���󰪯ť~�˱ϩR�N<span lang=EN-US>(ATLS)</span>���[��<span
-lang=EN-US>,</span>��̿��~<span lang=EN-US>?(115-59)(</span>����<span lang=EN-US>:ATLS
-</span>�D�n�`���b<span lang=EN-US> treat first what kills first) (A) Treat greatest
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列關於高級外傷救命術<span lang=EN-US>(ATLS)</span>的觀念<span
+lang=EN-US>,</span>何者錯誤<span lang=EN-US>?(115-59)(</span>提示<span lang=EN-US>:ATLS
+</span>主要注重在<span lang=EN-US> treat first what kills first) (A) Treat greatest
 threat to life first (B) Definite diagnosis immediately is important (C) Time
 is of the essence (D) Do no further harm (E) The primary survey and
 resuscitation are done simultaneously <br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span lang=EN-US>Definite diagnosis (</span>�T���E�_<span lang=EN-US>) </span>���O�̭��n���A�B�z��f�w�ͩR���¯٤~�O�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span lang=EN-US>Definite diagnosis (</span>確切診斷<span lang=EN-US>) </span>不是最重要的，處理對病患生命的威脅才是。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>257.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>257.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C����~�˩ʥ�J���ԭz<span lang=EN-US>,</span>��̿��~<span
-lang=EN-US>?(115-60) (A) Hypovolemic shock </span>����]�H�X��ҭP���̤j�v<span lang=EN-US>
-(B) 15%</span>���X��q�|�y���������㭰�C<span lang=EN-US> (C) 40%</span>���X��q�|<span
-class=GramE>�y���L��</span><span lang=EN-US> (D) </span>���F�X��<span lang=EN-US>,</span>��ժ����g�l�ˤ]�i��y��<span
-lang=EN-US> neurogenic shock (E) </span>�Ѧ~�H�B�B�ʭ��B�������Ͳz�S��<span lang=EN-US>,</span>�i��v�T��J�b�{�ɤW�����{
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列關於外傷性休克的敘述<span lang=EN-US>,</span>何者錯誤<span
+lang=EN-US>?(115-60) (A) Hypovolemic shock </span>的原因以出血所致為最大宗<span lang=EN-US>
+(B) 15%</span>的出血量會造成血壓明顯降低<span lang=EN-US> (C) 40%</span>的出血量會<span
+class=GramE>造成無尿</span><span lang=EN-US> (D) </span>除了出血<span lang=EN-US>,</span>脊椎的神經損傷也可能造成<span
+lang=EN-US> neurogenic shock (E) </span>老年人、運動員、孕婦的生理特質<span lang=EN-US>,</span>可能影響休克在臨床上的表現
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span lang=EN-US>31%~40%</span>������q<span lang=EN-US> (class3) </span>�~�}�l�y���������㭰�C�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span lang=EN-US>31%~40%</span>的失血量<span lang=EN-US> (class3) </span>才開始造成血壓明顯降低。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>258.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>258.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���ť~�˱ϩR�N����ŵ���<span lang=EN-US>(Primary
-Survey)</span>�y�{�i²������<span lang=EN-US> ABCDE,</span>�U�r���N�����N�q��̿��~<span
-lang=EN-US>?(115-61) (A) A </span>�O<span lang=EN-US> Airway (B) B </span>�O<span
-lang=EN-US> Breathing (C) C</span>�O<span lang=EN-US> Circulation (D) D </span>�O<span
-lang=EN-US> Diagnosis (E) E</span>�O<span lang=EN-US> Exposure/Environment <br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>高級外傷救命術的初級評估<span lang=EN-US>(Primary
+Survey)</span>流程可簡略分為<span lang=EN-US> ABCDE,</span>各字母代表的意義何者錯誤<span
+lang=EN-US>?(115-61) (A) A </span>是<span lang=EN-US> Airway (B) B </span>是<span
+lang=EN-US> Breathing (C) C</span>是<span lang=EN-US> Circulation (D) D </span>是<span
+lang=EN-US> Diagnosis (E) E</span>是<span lang=EN-US> Exposure/Environment <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span lang=EN-US>D </span>�N��<span lang=EN-US> Disability</span>�A<span
-lang=EN-US>Diagnosis </span>���O��ŵ������r���N�q�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span lang=EN-US>D </span>代表<span lang=EN-US> Disability</span>，<span
+lang=EN-US>Diagnosis </span>不是初級評估的字母意義。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>259.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>259.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ھڰ��ť~�˱ϩR�N<span lang=EN-US>(ATLS),</span>�U�C�󶵤��ݩ��ŵ���<span
-lang=EN-US>(Primary Survey)</span>�����U���[<span lang=EN-US>(adjunct)</span>�ˬd�u��<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>根據高級外傷救命術<span lang=EN-US>(ATLS),</span>下列何項不屬於初級評估<span
+lang=EN-US>(Primary Survey)</span>的輔助附加<span lang=EN-US>(adjunct)</span>檢查工具<span
 lang=EN-US>?(115-62) (A) urinary catheter (B) EKG (C) X-ray (D) CT scan (E)
 gastric tube <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span lang=EN-US>CT scan </span>�ݩ�<span lang=EN-US> secondary survey</span>�A�n�b�ͩR�x�Hí�w��A���C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span lang=EN-US>CT scan </span>屬於<span lang=EN-US> secondary survey</span>，要在生命徵象穩定後再做。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>260.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>260.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�h�æ������жˮ�<span lang=EN-US>,</span>������W���i�ˬd<span
-lang=EN-US>(FAST),</span>��ĳ�����y���ϰ�U�C��̬��D<span lang=EN-US>?(115-63) (A) Morrison
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>懷疑有腹部創傷時<span lang=EN-US>,</span>應執行超音波檢查<span
+lang=EN-US>(FAST),</span>建議應掃描的區域下列何者為非<span lang=EN-US>?(115-63) (A) Morrison
 pouch (B) Splenic fossa (C) Cul-de-sac (D) Pericardial space (E) Neck space <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG<span lang=EN-US>FAST </span>�����y<span lang=EN-US> Morrison pouch</span>�B<span
-lang=EN-US>Splenic fossa</span>�B<span lang=EN-US>Cul-de-sac</span>�B<span
-lang=EN-US>Pericardial space</span>�A���]�A<span lang=EN-US> Neck space</span>�C<span
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：<span lang=EN-US>FAST </span>應掃描<span lang=EN-US> Morrison pouch</span>、<span
+lang=EN-US>Splenic fossa</span>、<span lang=EN-US>Cul-de-sac</span>、<span
+lang=EN-US>Pericardial space</span>，不包括<span lang=EN-US> Neck space</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>261.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>261.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����Ŧ���������d��P���<span lang=EN-US>,</span>�U�C��̬��D<span
-lang=EN-US>? (A) </span>�ذ��U�t<span lang=EN-US> (B) </span><span class=GramE>�����갩</span>�s�u<span
-lang=EN-US> (C) </span><span class=GramE>�����ݰ�</span>���s�u<span lang=EN-US> (D) </span><span
-class=GramE>�������Y</span>�s�u<span lang=EN-US> (E) </span><span class=GramE>�������ѷ�</span>�s�u
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>腹部臟器分布的範圍與邊界<span lang=EN-US>,</span>下列何者為非<span
+lang=EN-US>? (A) </span>肋骨下緣<span lang=EN-US> (B) </span><span class=GramE>雙側鎖骨</span>連線<span
+lang=EN-US> (C) </span><span class=GramE>雙側胸骨</span>角連線<span lang=EN-US> (D) </span><span
+class=GramE>雙側乳頭</span>連線<span lang=EN-US> (E) </span><span class=GramE>雙側腹股溝</span>連線
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG����Ŧ���������W�t<span class=GramE>���F����</span><span lang=EN-US> nipple (</span>���Y<span
-lang=EN-US>) </span>�s�u�A���|��ذ��U�t�o��U���C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：腹腔臟器分布的上緣<span class=GramE>高達雙側</span><span lang=EN-US> nipple (</span>乳頭<span
+lang=EN-US>) </span>連線，不會到肋骨下緣這麼下面。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>262.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>262.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����<span class=GramE>�w</span>���ˤ��̱`����Ŧ���l�ˬ���<span
-lang=EN-US>? (A) </span>��Ŧ<span lang=EN-US> (B) </span>�G<span lang=EN-US> (C) </span>�����z<span
-lang=EN-US> (D) </span>��Ŧ<span lang=EN-US> (E) </span>��Ŧ <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>腹部<span class=GramE>鈍</span>挫傷中最常見的臟器損傷為何<span
+lang=EN-US>? (A) </span>腎臟<span lang=EN-US> (B) </span>胃<span lang=EN-US> (C) </span>降結腸<span
+lang=EN-US> (D) </span>脾臟<span lang=EN-US> (E) </span>胰臟 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG��Ŧ�l�ˬ�����<span class=GramE>�w</span>���ˤ��̱`����Ŧ���l�ˡC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：脾臟損傷為腹部<span class=GramE>鈍</span>挫傷中最常見的臟器損傷。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>263.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>263.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�~�˦X�֥����ذ�����<span class=GramE>�ή���</span>���f�H<span
-lang=EN-US>,</span><span class=GramE>�m���G</span>�ޫ�b<span lang=EN-US>X</span>�����o�{��G�ަb�����ݳ�����<span
-lang=EN-US>,</span>�̥i�઺��]����<span lang=EN-US>? (A) PGY </span>�޳N���n<span
-lang=EN-US>,</span><span class=GramE>���G�ީ�</span>���ޥh�F<span lang=EN-US> (B) </span>��J�}���ɭP<span
-class=GramE>�G���]�i</span>�ݵ�<span lang=EN-US> (C) </span>�����l�J<span lang=EN-US> (D)
-</span>�N�~���J<span lang=EN-US> (E) </span>�ޮv<span class=GramE>�ӿ��f�H�ǿ�</span>���l <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>外傷合併左側肋骨骨折<span class=GramE>及氣血胸</span>的病人<span
+lang=EN-US>,</span><span class=GramE>置放鼻胃</span>管後在<span lang=EN-US>X</span>光片發現鼻胃管在左側胸部打轉<span
+lang=EN-US>,</span>最可能的原因為何<span lang=EN-US>? (A) PGY </span>技術不好<span
+lang=EN-US>,</span><span class=GramE>把鼻胃管放</span>到氣管去了<span lang=EN-US> (B) </span>橫膈破裂導致<span
+class=GramE>胃部跑進</span>胸腔<span lang=EN-US> (C) </span>異物吸入<span lang=EN-US> (D)
+</span>意外掉入<span lang=EN-US> (E) </span>技師<span class=GramE>照錯病人傳錯</span>片子 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG<span lang=EN-US>NG </span>�b�ݵĥ���A�N����J�}���A�t<span class=GramE>����G�l</span>�W�h�F�C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：<span lang=EN-US>NG </span>在胸腔打轉，代表橫膈破裂，負<span class=GramE>壓把胃吸</span>上去了。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>264.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>264.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>��ŵ������h�ð��ְ���<span lang=EN-US>,</span>�U�C�B�m��̸����A�X<span
-lang=EN-US>? (A) </span>�ϥ�<span lang=EN-US> Pelvic Binder </span>�T�w�P���Y���֪Ŷ�<span
-lang=EN-US> (B) </span>�i��<span lang=EN-US> FAST </span>�W���i�ˬd<span lang=EN-US>
-(C) </span>�u���Ҽ{�m�J<span lang=EN-US> Suprapubic foley (D)</span>�Ҷq���j�X�孷�I<span
-lang=EN-US>,</span><span class=GramE>�w��Ʀ�P</span>���ǳ�<span lang=EN-US> (E) </span>�Y�n������L�k�ﵽ����<span
-lang=EN-US>,</span>�Ҽ{�I��<span lang=EN-US> REBOA <br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>初級評估時懷疑骨盆骨折<span lang=EN-US>,</span>下列處置何者較不適合<span
+lang=EN-US>? (A) </span>使用<span lang=EN-US> Pelvic Binder </span>固定與限縮骨盆空間<span
+lang=EN-US> (B) </span>進行<span lang=EN-US> FAST </span>超音波檢查<span lang=EN-US>
+(C) </span>優先考慮置入<span lang=EN-US> Suprapubic foley (D)</span>考量有大出血風險<span
+lang=EN-US>,</span><span class=GramE>預行備血與</span>輸血準備<span lang=EN-US> (E) </span>若積極輸血後無法改善血壓<span
+lang=EN-US>,</span>考慮施放<span lang=EN-US> REBOA <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG���ְ���������T�{�f�H���L�|�����B�c���D�жˡA���жˤ��ઽ����<span lang=EN-US> foley</span>�C<span
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：骨盆骨折時應先確認病人有無會陰部、泌尿道創傷，有創傷不能直接放<span lang=EN-US> foley</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpFirst style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:3'><span style='font-size:13.5pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�ӷ��Q�T�G<span lang=EN-US>0901-</span>��E<span lang=EN-US>-M18.pdf<o:p></o:p></span></span></p>
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>來源十三：<span lang=EN-US>0901-</span>急診<span lang=EN-US>-M18.pdf<o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpLast style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:4'><span style='mso-bidi-font-size:
-12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�j�˻P���˦ҥj�D<span lang=EN-US><o:p></o:p></span></span></p>
+12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>槍傷與穿刺傷考古題<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>265.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>265.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ݳ�����<span lang=EN-US>,</span>�U�C��̫D�P������]<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>胸部穿刺傷<span lang=EN-US>,</span>下列何者非致死的原因<span
 lang=EN-US>?(114-105, 115-71) (A) Tension pneumothorax (B) Open pneumothorax
 (C) Cardiac tamponade (D) Massive hemothorax (E) Diaphragm injury <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG��J���l��<span lang=EN-US> (Diaphragm injury) </span>�S���ߧY�ͩR�M�I�C<span
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：橫膈膜損傷<span lang=EN-US> (Diaphragm injury) </span>沒有立即生命危險。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>266.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>266.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����i�O�����<span lang=EN-US>(Tension
-Pneumothorax),</span>�U�C�ԭz��̿��~<span lang=EN-US>?(114-107, 115-70) (A) </span>�I�l����z<span
-lang=EN-US> (B) </span>��޷|����<span class=GramE>��w��</span><span lang=EN-US> (C) </span>�����|�U��<span
-lang=EN-US> (D) </span>�ݩ�<span lang=EN-US> ATLS </span>����<span lang=EN-US> B
-(Breathing) </span>�B�m����<span lang=EN-US> (E) </span>���Φ�<span lang=EN-US>
-Tension Pneumothorax </span>�ɤ�Ŧ<span lang=EN-US>(</span>��<span class=GramE>�a�j</span><span
-lang=EN-US>;middle mediastinum)</span>�y�����m<span class=GramE>���`��</span> <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於張力型氣胸<span lang=EN-US>(Tension
+Pneumothorax),</span>下列敘述何者錯誤<span lang=EN-US>?(114-107, 115-70) (A) </span>呼吸音減弱<span
+lang=EN-US> (B) </span>氣管會偏移<span class=GramE>到患側</span><span lang=EN-US> (C) </span>血壓會下降<span
+lang=EN-US> (D) </span>屬於<span lang=EN-US> ATLS </span>中的<span lang=EN-US> B
+(Breathing) </span>處置項目<span lang=EN-US> (E) </span>當形成<span lang=EN-US>
+Tension Pneumothorax </span>時心臟<span lang=EN-US>(</span>中<span class=GramE>縱隔</span><span
+lang=EN-US>;middle mediastinum)</span>宜偏移置<span class=GramE>正常側</span> <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG��޷|�����찷��<span lang=EN-US> (</span><span class=GramE>���`��</span><span
-lang=EN-US>)</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：氣管會偏移到健側<span lang=EN-US> (</span><span class=GramE>正常側</span><span
+lang=EN-US>)</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>267.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>267.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����i�O�����<span lang=EN-US>(Tension
-Pneumothorax)</span>���E�_�P�B�m<span lang=EN-US>,</span>�U�C��̿��~<span lang=EN-US>?(112-72)
-(A) </span>�i�ɭP��J<span lang=EN-US> (B) </span>�I�l�~��<span lang=EN-US> (C) </span>�ݾa�ݳ�<span
-lang=EN-US>X</span>���ӶE�_<span lang=EN-US> (D) </span>�y�b�ݰ��W<span class=GramE>�t�B���w</span>����
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於張力型氣胸<span lang=EN-US>(Tension
+Pneumothorax)</span>的診斷與處置<span lang=EN-US>,</span>下列何者錯誤<span lang=EN-US>?(112-72)
+(A) </span>可導致休克<span lang=EN-US> (B) </span>呼吸窘迫<span lang=EN-US> (C) </span>需靠胸部<span
+lang=EN-US>X</span>光來診斷<span lang=EN-US> (D) </span>宜在胸骨上<span class=GramE>緣處插針</span>減壓
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�i�O����ݬO�{�ɶE�_�A���ݾa�ݳ�<span lang=EN-US>X</span>���E�_�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：張力型氣胸是臨床診斷，不需靠胸部<span lang=EN-US>X</span>光診斷。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>268.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>268.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�E�_�����j�ˮ�<span lang=EN-US>,</span>�U�C��̬��D<span
-lang=EN-US>?(112-89)(113-92)(115-72) (A) </span>�D�����t�l�u�j�ˮ�<span lang=EN-US>,</span>�ˤf���D���~��<span
-lang=EN-US>(</span>�p��A<span class=GramE>��</span>��<span lang=EN-US>)</span>���i�J�ӷP�V<span
-lang=EN-US> (B) </span>�D�����t�l�u�j�ˮ�<span lang=EN-US>,</span>��´�ˮ`<span lang=EN-US>(tissue
-damage)</span>�ѥ~�[�W�����P�_�ӱ`���C��������<span lang=EN-US> (C) </span>�E�_���B�J�D�n�b�ˬd�l�u���L�i�J����<span
-lang=EN-US> (D) </span>�l�u�b�餺�q�`�O�@���u���|����<span lang=EN-US> (E) </span>�E�_���B�J�D�n�b�ˬd�O�_�ݭn��N
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>診斷腹部槍傷時<span lang=EN-US>,</span>下列何者為非<span
+lang=EN-US>?(112-89)(113-92)(115-72) (A) </span>遭受高速子彈槍傷時<span lang=EN-US>,</span>傷口易遭受外物<span
+lang=EN-US>(</span>如衣服<span class=GramE>玻</span>片<span lang=EN-US>)</span>之進入而感染<span
+lang=EN-US> (B) </span>遭受高速子彈槍傷時<span lang=EN-US>,</span>組織傷害<span lang=EN-US>(tissue
+damage)</span>由外觀上不易判斷而常有低估之情形<span lang=EN-US> (C) </span>診斷之步驟主要在檢查子彈有無進入腹腔<span
+lang=EN-US> (D) </span>子彈在體內通常是一直線不會偏移<span lang=EN-US> (E) </span>診斷之步驟主要在檢查是否需要手術
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�l�u�b�餺�����|�ëD�@���u�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：子彈在體內的路徑並非一直線。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>269.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>269.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�E�_�����j�ˮ�<span lang=EN-US>,</span>�U�C��̬��D<span
-lang=EN-US>?(114-106) (A) </span>�D�����t�l�u<span class=GramE>��</span>�ˮ�<span
-lang=EN-US>,</span>�ˤf���D���~��<span lang=EN-US>(</span>�p��A�}��<span lang=EN-US>)</span>���i�J�ӷP�V<span
-lang=EN-US> (B) </span>�D�����t�l�u<span class=GramE>��</span>�ˮ�<span lang=EN-US>,</span>��´�ˮ`<span
-lang=EN-US>(tissue damage)</span>�ѥ~�[�W�����P�_�ӱ`���C��������<span lang=EN-US> (C) </span>�E�_���B�J�D�n�b�ˬd�l�u���L�i�J����<span
-lang=EN-US> (D) </span>�q�`�b���餺�����|���@�w�O���u<span lang=EN-US>,</span>�D�����t�ΧC�t�l�u<span
-class=GramE>��</span>�ˮɷP�V�v�ۦP<span lang=EN-US> (E) </span>�E�_���B�J�D�n�b�ˬd�O�_�ݭn��N <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>診斷腹部槍傷時<span lang=EN-US>,</span>下列何者為非<span
+lang=EN-US>?(114-106) (A) </span>遭受高速子彈<span class=GramE>鎗</span>傷時<span
+lang=EN-US>,</span>傷口易遭受外物<span lang=EN-US>(</span>如衣服破片<span lang=EN-US>)</span>之進入而感染<span
+lang=EN-US> (B) </span>遭受高速子彈<span class=GramE>鎗</span>傷時<span lang=EN-US>,</span>組織傷害<span
+lang=EN-US>(tissue damage)</span>由外觀上不易判斷而常有低估之情形<span lang=EN-US> (C) </span>診斷之步驟主要在檢查子彈有無進入腹腔<span
+lang=EN-US> (D) </span>通常在身體內的路徑不一定是直線<span lang=EN-US>,</span>遭受高速或低速子彈<span
+class=GramE>鎗</span>傷時感染率相同<span lang=EN-US> (E) </span>診斷之步驟主要在檢查是否需要手術 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG���t�ΧC�t�l�u<span class=GramE>��</span>�ˮɷP�V�v�����P<span lang=EN-US> (</span>���t�l�˾���G�C�t<span
-lang=EN-US>+</span>�_�i<span lang=EN-US>+</span>�ȮɩʪŬ}��<span lang=EN-US>)</span>�C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：高速或低速子彈<span class=GramE>鎗</span>傷時感染率應不同<span lang=EN-US> (</span>高速損傷機轉：低速<span
+lang=EN-US>+</span>震波<span lang=EN-US>+</span>暫時性空洞化<span lang=EN-US>)</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>270.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>270.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�~�˱w�̵o�{���p�L����B����~��<span
-lang=EN-US>,</span>�U�C�{�ɧP�_��̿��~<span lang=EN-US>?(114-</span>�Ѯv<span class=GramE>�^�H�D���̫�</span>�S��<span
-lang=EN-US>) (A) </span><span class=GramE>���īǤ�</span>���O�j��<span lang=EN-US>30cm-H2O,</span>�N�ݭn�Ҽ{<span
-class=GramE>���ī�</span>�g�Ըs<span lang=EN-US> (B) </span><span class=GramE>�o�͵ī�</span>�g�Ըs<span
-lang=EN-US>(compartment syndrome)</span>���X��<span lang=EN-US> 6P (C) </span><span
-class=GramE>�īǯg�Ըs</span>���嫬�g���]�A<span class=GramE>�k�h�B</span>�~�ȡB�·��ηPı���`��<span
-lang=EN-US> (D) </span><span class=GramE>�o�͵ī�</span>�g�Ըs<span lang=EN-US>6</span>�p�ɫ�<span
-lang=EN-US>,</span>�S�����Ʒ��B�v���y�����i�f����´�l��<span lang=EN-US> (E) </span>�}��ʰ�������|<span
-class=GramE>���͵ī�</span>�g�Ըs <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>外傷患者發現左小腿骨折且持續腫脹<span
+lang=EN-US>,</span>下列臨床判斷何者錯誤<span lang=EN-US>?(114-</span>老師<span class=GramE>回信題但最後</span>沒考<span
+lang=EN-US>) (A) </span><span class=GramE>當腔室內</span>壓力大於<span lang=EN-US>30cm-H2O,</span>就需要考慮<span
+class=GramE>為腔室</span>症候群<span lang=EN-US> (B) </span><span class=GramE>發生腔室</span>症候群<span
+lang=EN-US>(compartment syndrome)</span>易合併<span lang=EN-US> 6P (C) </span><span
+class=GramE>腔室症候群</span>的典型症狀包括<span class=GramE>疼痛、</span>腫脹、麻痺及感覺異常等<span
+lang=EN-US> (D) </span><span class=GramE>發生腔室</span>症候群<span lang=EN-US>6</span>小時後<span
+lang=EN-US>,</span>沒有做事當處治易造成不可逆的組織損傷<span lang=EN-US> (E) </span>開放性骨折較不會<span
+class=GramE>產生腔室</span>症候群 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG<span class=GramE>���īǤ�</span>���O�j��<span lang=EN-US> 30 mm-Hg</span>�A�N�ݭn�Ҽ{<span
-class=GramE>���ī�</span>�g�Ըs<span lang=EN-US> (</span>�`�N���O<span lang=EN-US> mm-Hg
-</span>�D<span lang=EN-US> cm-H2O)</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：<span class=GramE>當腔室內</span>壓力大於<span lang=EN-US> 30 mm-Hg</span>，就需要考慮<span
+class=GramE>為腔室</span>症候群<span lang=EN-US> (</span>注意單位是<span lang=EN-US> mm-Hg
+</span>非<span lang=EN-US> cm-H2O)</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>271.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>271.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�B�z�j�ˮ�<span lang=EN-US>,</span>�y�`�N�ҾګO�s<span
-lang=EN-US>,</span>�U�C��̥��T<span lang=EN-US>(110-79)(111-98) (A) </span>���@�ܲ{�����<span
-lang=EN-US>,</span>�����O�s�Ҿ�<span lang=EN-US> (B)</span>����<span class=GramE>��</span>��i��r�ʤ��R<span
-lang=EN-US> (C) </span>��ϲ{���ݲ�������<span lang=EN-US>,</span>�H�Q�����@<span
-lang=EN-US>,</span>�Ҧp�M�˱N�M�l�ޥX<span lang=EN-US> (D) </span>�H�D����<span class=GramE>�h�l�ӧ��l�u</span><span
-lang=EN-US> (E) </span>�˪̦窫�c���i�k�ٮa�ݫO�� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>處理槍傷時<span lang=EN-US>,</span>宜注意證據保存<span
+lang=EN-US>,</span>下列何者正確<span lang=EN-US>(110-79)(111-98) (A) </span>醫護至現場急救<span
+lang=EN-US>,</span>不須保存證據<span lang=EN-US> (B)</span>不需<span class=GramE>採</span>血進行毒性分析<span
+lang=EN-US> (C) </span>急救現場需移除凶器<span lang=EN-US>,</span>以利緊急照護<span
+lang=EN-US>,</span>例如刀傷將刀子拔出<span lang=EN-US> (D) </span>以非金屬<span class=GramE>鑷子來夾子彈</span><span
+lang=EN-US> (E) </span>傷者衣物鞋襪可歸還家屬保管 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG���H�D����<span class=GramE>�h�l�ӧ��l�u</span>�A�H�O�d�����M<span class=GramE>�קK���l�Ҫ�</span>�C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：應以非金屬<span class=GramE>鑷子來夾子彈</span>，以保留指紋和<span class=GramE>避免刮損證物</span>。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>272.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>272.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����ݳ�����<span lang=EN-US>,</span>�U�C��̤��|�y���ߧY�ͩR�M�I<span
-lang=EN-US>? (110-80)(111-99)(112-73)(115-67)</span>�ƿ�<span lang=EN-US> (A)
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於胸部穿刺傷<span lang=EN-US>,</span>下列何者不會造成立即生命危險<span
+lang=EN-US>? (110-80)(111-99)(112-73)(115-67)</span>複選<span lang=EN-US> (A)
 Diaphragm injury (B) Tension Pneumothorax (C) Cardiac tamponade (D) Massive
 hemothorax (E) Open pneumothorax (F) <span class=SpellE>Flial</span> chest <br>
 <br>
-</span>���סG<span lang=EN-US>A, F <br>
-</span>�ԸѡG<span lang=EN-US>Diaphragm injury (</span>��J���l��<span lang=EN-US>) </span>��<span
-lang=EN-US> Flail chest (</span>�s�E��<span lang=EN-US>) </span>�S���ߧY�ͩR�M�I�C<span
+</span>答案：<span lang=EN-US>A, F <br>
+</span>詳解：<span lang=EN-US>Diaphragm injury (</span>橫膈膜損傷<span lang=EN-US>) </span>及<span
+lang=EN-US> Flail chest (</span>連枷胸<span lang=EN-US>) </span>沒有立即生命危險。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>273.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>273.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�ж˾��त<span lang=EN-US>,</span>�䰪�t�ʷl�˥ѤU�C��k�y���ˮ`<span
-lang=EN-US>,</span>�U�C��̥��T<span lang=EN-US>?(112-88) (A) </span>����<span
-lang=EN-US> (B) </span><span class=GramE>����</span><span lang=EN-US> (C) </span>�_�i<span
-lang=EN-US> (D) </span>�ȮɩʪŬ}��<span lang=EN-US> (E) </span>�H�W�ҬO <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>創傷機轉中<span lang=EN-US>,</span>其高速性損傷由下列方法造成傷害<span
+lang=EN-US>,</span>下列何者正確<span lang=EN-US>?(112-88) (A) </span>撕裂<span
+lang=EN-US> (B) </span><span class=GramE>壓挫</span><span lang=EN-US> (C) </span>震波<span
+lang=EN-US> (D) </span>暫時性空洞化<span lang=EN-US> (E) </span>以上皆是 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG���t�ʷl�˾���]�A�C�t�ʷl��<span lang=EN-US> (</span>����<span lang=EN-US>+</span><span
-class=GramE>����</span><span lang=EN-US>) + </span>�_�i<span lang=EN-US> (</span>��<span
-lang=EN-US>) + </span>�ȮɩʪŬ}�ơC<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：高速性損傷機轉包括低速性損傷<span lang=EN-US> (</span>撕裂<span lang=EN-US>+</span><span
+class=GramE>壓挫</span><span lang=EN-US>) + </span>震波<span lang=EN-US> (</span>熱<span
+lang=EN-US>) + </span>暫時性空洞化。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>274.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>274.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����i�O�����<span lang=EN-US>(Tension
-Pneumothorax),</span>�U�C��̱ԭz���~<span lang=EN-US>?(113-90) (A) </span>��޷|�����찷��<span
-lang=EN-US> (B) </span>��J<span lang=EN-US> (C) </span>�I�l�~��<span lang=EN-US> (D)
-</span>�ݾa�ݳ�<span lang=EN-US>X</span>���ӶE�_<span lang=EN-US> (E) </span>�ݩ�<span
-lang=EN-US>ATLS </span>����<span lang=EN-US> B (Breathing) </span>�B�m���� <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於張力型氣胸<span lang=EN-US>(Tension
+Pneumothorax),</span>下列何者敘述錯誤<span lang=EN-US>?(113-90) (A) </span>氣管會偏移到健側<span
+lang=EN-US> (B) </span>休克<span lang=EN-US> (C) </span>呼吸窘迫<span lang=EN-US> (D)
+</span>需靠胸部<span lang=EN-US>X</span>光來診斷<span lang=EN-US> (E) </span>屬於<span
+lang=EN-US>ATLS </span>中的<span lang=EN-US> B (Breathing) </span>處置項目 <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�i�O����ݬO�{�ɶE�_�A���ݾa�ݳ�<span lang=EN-US>X</span>���E�_�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：張力型氣胸是臨床診斷，不需靠胸部<span lang=EN-US>X</span>光診斷。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpFirst style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:3'><span style='font-size:13.5pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�ӷ��Q�|�G<span lang=EN-US>0901-</span>��E<span lang=EN-US>-M28.pdf<o:p></o:p></span></span></p>
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>來源十四：<span lang=EN-US>0901-</span>急診<span lang=EN-US>-M28.pdf<o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpLast style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:4'><span style='mso-bidi-font-size:
-12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�Y���ݳ��ж˻P���<span class=GramE>�}�ݳN����</span><span
+12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>嚴重胸部創傷與緊急<span class=GramE>開胸術概論</span><span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>275.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>275.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�����U�C�ݳ��~�˱ԭz<span lang=EN-US>,</span>�̤��A����<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>有關下列胸部外傷敘述<span lang=EN-US>,</span>最不適當的<span
 lang=EN-US><br>
 <br>
-</span>���׬�<span lang=EN-US>? (111-82,110-72, 108s-8, 108-78) (A) </span>�b�x�W��Ŧ<span
-class=GramE>���˥H��</span>�߫Ǥ��<span class=GramE>��</span>�Ĥ@��<span lang=EN-US> (B) </span>��Ŧ���˥i��y����<span
-class=GramE>�]�����</span><span lang=EN-US>,</span>�j�b�ݤ�N�v��<span lang=EN-US> (C) </span>�~�˩ʥD�ʯ߯}��<span
-lang=EN-US>(traumatic aortic disruption),</span>�ͩR�x�Hí�w<span lang=EN-US>,</span>���i��P��<span
-lang=EN-US> (D) </span>�i�O�ʮ�ݭP����]<span class=GramE>�O�w���L�k</span>����<span
-lang=EN-US>,</span>�ɭP�������`<span lang=EN-US> (E) </span>�h���~�˱w��<span lang=EN-US>,</span>���ݳ��s�E��<span
-class=GramE>��</span>�ͮ���<span lang=EN-US>,</span>��|���J<span lang=EN-US>,</span>����ĳ���<span
-class=GramE>�}�ݳN</span> <span lang=EN-US><br>
+</span>答案為<span lang=EN-US>? (111-82,110-72, 108s-8, 108-78) (A) </span>在台灣心臟<span
+class=GramE>穿刺傷以左</span>心室比例<span class=GramE>佔</span>第一位<span lang=EN-US> (B) </span>心臟穿刺傷可能造成心<span
+class=GramE>包膜填塞</span><span lang=EN-US>,</span>大半需手術治療<span lang=EN-US> (C) </span>外傷性主動脈破裂<span
+lang=EN-US>(traumatic aortic disruption),</span>生命徵象穩定<span lang=EN-US>,</span>仍可能致死<span
+lang=EN-US> (D) </span>張力性氣胸致死原因<span class=GramE>是患側無法</span>換氣<span
+lang=EN-US>,</span>導致窒息死亡<span lang=EN-US> (E) </span>多重外傷患者<span lang=EN-US>,</span>見胸部連枷胸<span
+class=GramE>併</span>肺挫傷<span lang=EN-US>,</span>到院後休克<span lang=EN-US>,</span>不建議緊急<span
+class=GramE>開胸術</span> <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�i�O�ʮ�ݭP����]�O<span class=GramE>�a�j�ĳQ����</span>�찷���A�v�T�R�ߦ^�y�A�ɭP�����U����J�C<span
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：張力性氣胸致死原因是<span class=GramE>縱隔腔被壓迫</span>到健側，影響靜脈回流，導致血壓下降休克。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>276.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>276.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C�����ݳ��~��<span lang=EN-US>,</span>�D�ݹ�ͩR�ߧY���M�`���ݳ��ж�<span
-lang=EN-US>(Immediately Life Threaten)</span>��<span lang=EN-US>? (111-83,
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列有關胸部外傷<span lang=EN-US>,</span>非屬對生命立即有危害之胸部創傷<span
+lang=EN-US>(Immediately Life Threaten)</span>為<span lang=EN-US>? (111-83,
 108s-9, 108-79, 106, 105, 104) (A) airway obstruction (B) massive hemothorax
 (C) traumatic aortic disruption (D) open chest wound (E) cardiac tamponade <br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span lang=EN-US>Traumatic aortic disruption (</span>�~�˩ʥD�ʯ߯}��<span
-lang=EN-US>) </span>���ݩ��ͩR�ߧY���M�`���ݳ��ж�<span lang=EN-US> (Immediately Life
-Threaten)</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span lang=EN-US>Traumatic aortic disruption (</span>外傷性主動脈破裂<span
+lang=EN-US>) </span>不屬於對生命立即有危害的胸部創傷<span lang=EN-US> (Immediately Life
+Threaten)</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>277.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>277.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�����U�C�ݳ��~�˱ԭz<span lang=EN-US>,</span>�̾A����<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>有關下列胸部外傷敘述<span lang=EN-US>,</span>最適當的<span
 lang=EN-US><br>
 <br>
-</span>���׬�<span lang=EN-US>? (113-80, 111-84, 110-73, 108s-10, 108-80, 107,
-106, 105, 104) (A) </span>�ݳ��~��<span class=GramE>��</span>���鳡��ж˭P����]�Ĥ@��<span
-lang=EN-US> (B) </span>�ݳ��~�ˤ��u���I�l�D�~��<span lang=EN-US>(airway injury)</span>�ä��`��<span
-lang=EN-US> (C) </span>�ݳ��~�˯ݵĥX��W�L<span lang=EN-US> 1500c.c,</span>������<span
-class=GramE>�ݯݺ޴���</span>�v��<span lang=EN-US> (D) </span>�ݳ��~�˥H�w���ˬ��D<span
-lang=EN-US>,</span>�j�b�ݤ�N�v��<span lang=EN-US> (E) </span>�ݳ��~�˥H���ˬ��D<span
-lang=EN-US>,</span>�j�b�ݤ�N�v�� <span lang=EN-US><br>
+</span>答案為<span lang=EN-US>? (113-80, 111-84, 110-73, 108s-10, 108-80, 107,
+106, 105, 104) (A) </span>胸部外傷<span class=GramE>佔</span>身體部位創傷致死原因第一位<span
+lang=EN-US> (B) </span>胸部外傷中真正呼吸道外傷<span lang=EN-US>(airway injury)</span>並不常見<span
+lang=EN-US> (C) </span>胸部外傷胸腔出血超過<span lang=EN-US> 1500c.c,</span>往往僅<span
+class=GramE>需胸管插管</span>治療<span lang=EN-US> (D) </span>胸部外傷以鈍挫傷為主<span
+lang=EN-US>,</span>大半需手術治療<span lang=EN-US> (E) </span>胸部外傷以穿刺傷為主<span
+lang=EN-US>,</span>大半需手術治療 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>B <br>
-</span>�ԸѡG�u���I�l�D�~�˨ä��`���C<span lang=EN-US> (A) </span>�P����]�Ĥ@��O�Y���~�ˡC<span
-lang=EN-US>(C) </span>�X��W�L<span lang=EN-US> 1500c.c. </span>�O��N��<span
-lang=EN-US> indication</span>�C<span lang=EN-US>(D) </span>�w���ˬ��D�A��<span
-lang=EN-US> &lt;10%</span>����N�v���C<span lang=EN-US>(E) </span>����<span
-class=GramE>��</span><span lang=EN-US> 5%</span>�A<span lang=EN-US>15~30%</span>����N�v���C<span
+</span>答案：<span lang=EN-US>B <br>
+</span>詳解：真正呼吸道外傷並不常見。<span lang=EN-US> (A) </span>致死原因第一位是頭部外傷。<span
+lang=EN-US>(C) </span>出血超過<span lang=EN-US> 1500c.c. </span>是手術的<span
+lang=EN-US> indication</span>。<span lang=EN-US>(D) </span>鈍挫傷為主，但<span
+lang=EN-US> &lt;10%</span>須手術治療。<span lang=EN-US>(E) </span>穿刺傷<span
+class=GramE>佔</span><span lang=EN-US> 5%</span>，<span lang=EN-US>15~30%</span>須手術治療。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>278.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>278.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>&quot;The
+lang=EN-US style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>&quot;The
 most common chest injury is rib fracture. The following life threaten will come
 with it, except? (113-79,111-85,110-80, 109-77) (A) Tension pneumothorax (B)
 Traumatic aortic disruption (C) Diaphragmatic rupture (D) Pulmonary contusion
 (E) Pneumothorax or hemothorax <br>
 <br>
-</span><span style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;
-mso-bidi-font-family:�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>���סG<span
+</span><span style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;
+mso-bidi-font-family:新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>答案：<span
 lang=EN-US>B <br>
-</span>�ԸѡG�ذ���������H<span lang=EN-US> Pneumothorax</span>�B<span lang=EN-US>Hemothorax</span>�B<span
-lang=EN-US>Diaphragmatic rupture</span>�B<span lang=EN-US>Pulmonary contusion</span>�A<span
-lang=EN-US>Traumatic aortic disruption </span>���֨��C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>詳解：肋骨骨折易伴隨<span lang=EN-US> Pneumothorax</span>、<span lang=EN-US>Hemothorax</span>、<span
+lang=EN-US>Diaphragmatic rupture</span>、<span lang=EN-US>Pulmonary contusion</span>，<span
+lang=EN-US>Traumatic aortic disruption </span>較少見。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>279.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>279.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�����ݳ��~��<span lang=EN-US>,</span>�U�C��̳̤��A��<span
-lang=EN-US>?(115-66) (A) </span>�u�n���ذ�����<span lang=EN-US>,</span>�@�w�n�����|�[��<span
-lang=EN-US> (B) </span><span class=GramE>�w�ʯݳ�</span>�~��<span class=GramE>��</span>�Ҧ��ݳ��~�˯f�w��<span
-lang=EN-US>95%</span>�H�W<span lang=EN-US> (C) </span>�ذ����馳�����<span class=GramE>�g�k�h<span
-lang=EN-US>,</span></span>���@�w�ݭn�l�ܼv���ˬd<span lang=EN-US> (D) </span>�ݳ�<span
-lang=EN-US>X</span>���S���ݨ�ذ�����<span lang=EN-US>,</span>�i�ư��ذ�����<span lang=EN-US>
-(E) </span>�h���~�˱w��<span lang=EN-US>,</span>���ݳ��s�E��<span class=GramE>��</span>�ͮ���<span
-lang=EN-US>,</span>��|���J<span lang=EN-US>,</span>��ĳ���<span class=GramE>�}�ݳN</span>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>有關胸部外傷<span lang=EN-US>,</span>下列何者最不適當<span
+lang=EN-US>?(115-66) (A) </span>只要有肋骨骨折<span lang=EN-US>,</span>一定要收住院觀察<span
+lang=EN-US> (B) </span><span class=GramE>鈍性胸部</span>外傷<span class=GramE>佔</span>所有胸部外傷病患的<span
+lang=EN-US>95%</span>以上<span lang=EN-US> (C) </span>肋骨骨折有持續數<span class=GramE>週疼痛<span
+lang=EN-US>,</span></span>不一定需要追蹤影像檢查<span lang=EN-US> (D) </span>胸部<span
+lang=EN-US>X</span>光沒有看到肋骨骨折<span lang=EN-US>,</span>可排除肋骨骨折<span lang=EN-US>
+(E) </span>多重外傷患者<span lang=EN-US>,</span>見胸部連枷胸<span class=GramE>併</span>肺挫傷<span
+lang=EN-US>,</span>到院後休克<span lang=EN-US>,</span>建議緊急<span class=GramE>開胸術</span>
 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG�ëD�Ҧ��ذ����鳣�ݦ����|�[��A�������[��C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：並非所有肋骨骨折都需收住院觀察，應持續觀察。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>280.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>280.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����ݳ�����<span lang=EN-US>,</span>�U�C��̤��|�y���ߧY�ͩR�M�I<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於胸部穿刺傷<span lang=EN-US>,</span>下列何者不會造成立即生命危險<span
 lang=EN-US>? (110-80)(111-99)(112-73)(115-67) (A) Diaphragm injury (B) Tension
 Pneumothorax (C) Cardiac tamponade (D) Massive hemothorax (E) Open pneumothorax
 <br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG<span lang=EN-US>Diaphragm injury (</span>��J���l��<span lang=EN-US>) </span>���|�y���ߧY�ͩR�M�I�C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：<span lang=EN-US>Diaphragm injury (</span>橫膈膜損傷<span lang=EN-US>) </span>不會造成立即生命危險。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>281.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>281.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����ذ�����B�m<span lang=EN-US>,</span>�U�C��̬��D<span
-lang=EN-US>?(115-65) (A) </span>��h���̭��n�B�m<span lang=EN-US> (B) </span>�ذ������y���I�l�I�ܻݦҼ{<span
-class=GramE>��޴���</span><span lang=EN-US> (C) </span>�i�H�ΫD�I�J<span class=GramE>�ʥ����I�l��</span>�B�z�I�l�I��<span
-lang=EN-US> (D) </span>��h����ܤ��]�t<span lang=EN-US> NSAID,</span>�]���|�v�T��p�O�\��<span
-lang=EN-US> (E) </span>�ݺީ�m�i��U���<span class=GramE>����</span> <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於肋骨骨折處置<span lang=EN-US>,</span>下列何者為非<span
+lang=EN-US>?(115-65) (A) </span>止痛為最重要處置<span lang=EN-US> (B) </span>肋骨骨折後造成呼吸衰竭需考慮<span
+class=GramE>氣管插管</span><span lang=EN-US> (C) </span>可以用非侵入<span class=GramE>性正壓呼吸器</span>處理呼吸衰竭<span
+lang=EN-US> (D) </span>止痛的選擇不包含<span lang=EN-US> NSAID,</span>因為會影響血小板功能<span
+lang=EN-US> (E) </span>胸管放置可協助減少<span class=GramE>氣血胸</span> <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG�ذ����骺��h��ܥ]�A<span lang=EN-US> NSAID </span>�M�~�����Ī��C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：肋骨骨折的止痛選擇包括<span lang=EN-US> NSAID </span>和鴉片類藥物。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpFirst style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:3'><span style='font-size:13.5pt;
-font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�ӷ��Q���G<span lang=EN-US>0901-</span>��E<span lang=EN-US>-M28.pdf<o:p></o:p></span></span></p>
+font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>來源十五：<span lang=EN-US>0901-</span>急診<span lang=EN-US>-M28.pdf<o:p></o:p></span></span></p>
 
 <p class=MsoListParagraphCxSpLast style='margin-top:18.0pt;mso-margin-bottom-alt:
 auto;margin-left:24.0pt;mso-add-space:auto;mso-para-margin-top:1.0gd;
 mso-margin-bottom-alt:auto;mso-para-margin-left:24.0pt;mso-add-space:auto;
 mso-pagination:widow-orphan;mso-outline-level:4'><span style='mso-bidi-font-size:
-12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:�s�ө���;mso-font-kerning:
-0pt;mso-bidi-language:TH'>�T�w<span lang=EN-US>/</span>�h�B<span lang=EN-US>/</span>��x<span
+12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:新細明體;mso-font-kerning:
+0pt;mso-bidi-language:TH'>固定<span lang=EN-US>/</span>搬運<span lang=EN-US>/</span>脫困<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>282.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>282.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�̾�<span lang=EN-US> National
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>依據<span lang=EN-US> National
 Emergency X-Radiography Utilization Study (NEXUS) Criteria,</span><span
-class=GramE>�H�U��</span>�̤��ݩ�<span lang=EN-US> low risk? (114-86,115-100) (A) No
+class=GramE>以下何</span>者不屬於<span lang=EN-US> low risk? (114-86,115-100) (A) No
 posterior midline cervical-spine tenderness (B) No evidence of intoxication (C)
 No focal neurologic deficit (D) Abnormal level of alertness <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span lang=EN-US>Abnormal level of alertness (</span>�N�Ѫ��A���`<span
-lang=EN-US>) </span>���ݩ�<span lang=EN-US> low risk</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span lang=EN-US>Abnormal level of alertness (</span>意識狀態異常<span
+lang=EN-US>) </span>不屬於<span lang=EN-US> low risk</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>283.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>283.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�а�����N�˱w����<span class=GramE>����I�O</span>�ɪ�<span
-class=GramE>��u��½��</span><span lang=EN-US>,</span>���˱w�Y�����ާ@�H��<span lang=EN-US>(=</span>�Ƥ�<span
-lang=EN-US>)</span>�ݥH��ةT�w�k�ӫO�@�˱w���Y�V��<span lang=EN-US>?(114-87) (A) </span>�Y���V�թT�w�k<span
-lang=EN-US> (B) </span>�ӳ��V�թT�w�k<span lang=EN-US> (C) </span>�Y�ӳ��V�թT�w�k<span
-lang=EN-US> (D) </span>�ݰ��e�B�V�թT�w�k <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>請問關於將傷患移動<span class=GramE>到長背板</span>時的<span
+class=GramE>圓滾木翻身</span><span lang=EN-US>,</span>位於傷患頭側的操作人員<span lang=EN-US>(=</span>副手<span
+lang=EN-US>)</span>需以何種固定法來保護傷患的頭頸部<span lang=EN-US>?(114-87) (A) </span>頭部頸椎固定法<span
+lang=EN-US> (B) </span>肩部頸椎固定法<span lang=EN-US> (C) </span>頭肩部頸椎固定法<span
+lang=EN-US> (D) </span>胸骨前額頸椎固定法 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG<span class=GramE>��u��½��</span>�ɡA�Ƥ�n�ϥ��Y�ӳ��V�թT�w�k�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：<span class=GramE>圓滾木翻身</span>時，副手要使用頭肩部頸椎固定法。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>284.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>284.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�а�<span class=GramE>�ϥ��Y��N</span>�˱w���Y��<span
-class=GramE>��</span>���T�w��<span lang=EN-US>,</span>���˱w���鰼�䪺�ާ@�H��<span lang=EN-US>(</span>�D��<span
-lang=EN-US>)</span>�ݥH��ةT�w�k��<span class=GramE>�i���V�骺</span>��m�ʧ@<span lang=EN-US>?(115-99)
-(A) </span>�Y���V�թT�w�k<span lang=EN-US> (B) </span>�ӳ��V�թT�w�k<span lang=EN-US> (C) </span>�Y�ӳ��V�թT�w�k<span
-lang=EN-US> (D) </span>�ݰ��e�B�V�թT�w�k <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>請問<span class=GramE>使用頭圈將</span>傷患的頭部<span
+class=GramE>部</span>做固定時<span lang=EN-US>,</span>位於傷患身體側邊的操作人員<span lang=EN-US>(</span>主手<span
+lang=EN-US>)</span>需以何種固定法來<span class=GramE>進行頸圈的</span>放置動作<span lang=EN-US>?(115-99)
+(A) </span>頭部頸椎固定法<span lang=EN-US> (B) </span>肩部頸椎固定法<span lang=EN-US> (C) </span>頭肩部頸椎固定法<span
+lang=EN-US> (D) </span>胸骨前額頸椎固定法 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span class=GramE>���V��</span>�ɥD��n�ϥίݰ��e�B�V�թT�w�k�O�@�f�w�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span class=GramE>放頸圈</span>時主手要使用胸骨前額頸椎固定法保護病患。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>285.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>285.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�аݾ����h�B�k���]�t�U�C���<span lang=EN-US>?(114-88,115-98)
-(A) </span><span class=GramE>���I�O</span>�h�B�k<span lang=EN-US> (B) </span>�h�B<span
-class=GramE>��</span>�h�B�k<span lang=EN-US> (C) </span>�h�B�Էh�B�k<span lang=EN-US> (D)
-</span><span class=GramE>�Ϻݷh�B</span>�k <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>請問器材搬運法不包含下列何者<span lang=EN-US>?(114-88,115-98)
+(A) </span><span class=GramE>長背板</span>搬運法<span lang=EN-US> (B) </span>搬運<span
+class=GramE>椅</span>搬運法<span lang=EN-US> (C) </span>搬運墊搬運法<span lang=EN-US> (D)
+</span><span class=GramE>肢端搬運</span>法 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG<span class=GramE>�Ϻݷh�B</span>�k�ݩ�{��h�B�k�A���ݩ󾹧��h�B�k�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：<span class=GramE>肢端搬運</span>法屬於徒手搬運法，不屬於器材搬運法。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>286.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>286.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����u�T�w�B�h�B�B��x�v<span lang=EN-US>,</span>�H�U�����P�ϥήɾ����t�X<span
-lang=EN-US>,</span>��̿��~<span lang=EN-US>?(111-102, 113-100) (A) </span><span
-class=GramE>����@</span>��<span lang=EN-US>(Vacuum Splint) - Femoral shaft
-fracture (B) </span>�K�r�ӱa<span lang=EN-US>(Figure 8 bandage) - Middle third
-clavicle fracture (C) </span><span class=GramE>���I�O</span><span lang=EN-US>(Long
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於「固定、搬運、脫困」<span lang=EN-US>,</span>以下器材與使用時機的配合<span
+lang=EN-US>,</span>何者錯誤<span lang=EN-US>?(111-102, 113-100) (A) </span><span
+class=GramE>抽氣式護</span>木<span lang=EN-US>(Vacuum Splint) - Femoral shaft
+fracture (B) </span>八字肩帶<span lang=EN-US>(Figure 8 bandage) - Middle third
+clavicle fracture (C) </span><span class=GramE>長背板</span><span lang=EN-US>(Long
 spine backboard) - Spinal motion restriction (D) KED (Kendrick Extrication
-Device) - Vehicle extrication (E) </span>���֩T�w�a<span lang=EN-US>(SAM Pelvic
+Device) - Vehicle extrication (E) </span>骨盆固定帶<span lang=EN-US>(SAM Pelvic
 sling) - Femoral neck fracture <br>
 <br>
-</span>���סG<span lang=EN-US>E <br>
-</span>�ԸѡG���֩T�w�a�Ω�<span lang=EN-US> Pelvic fracture</span>�A�ӫD<span lang=EN-US>
-Femoral neck fracture</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>E <br>
+</span>詳解：骨盆固定帶用於<span lang=EN-US> Pelvic fracture</span>，而非<span lang=EN-US>
+Femoral neck fracture</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>287.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>287.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�@�쥪�ݤW���Q��˪�<span lang=EN-US>54</span>���f�H<span
-lang=EN-US>,</span>�o�X�G�S�������B�ݰ_�ӻa�եB�s���C�H�U���@�جO�̦X�A���h�B�覡<span lang=EN-US>?(111-105)
-(A) </span><span class=GramE>���I�O��</span>��<span class=GramE>��մ</span><span
-lang=EN-US> Long board with spinal motion restriction (B) </span>�ӱ�h�B��<span
-lang=EN-US> Stair chair (C) </span>�ꦡ��[<span lang=EN-US> Scoop stretcher (D)
-KED (Kendrick Extrication Device) (E) </span>�n�Էh�B<span class=GramE>��</span> <span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>一位左胸上部被刺傷的<span lang=EN-US>54</span>歲病人<span
+lang=EN-US>,</span>她幾乎沒有反應、看起來蒼白且盜汗。以下哪一種是最合適的搬運方式<span lang=EN-US>?(111-105)
+(A) </span><span class=GramE>長背板併</span>用<span class=GramE>脊椎減移</span><span
+lang=EN-US> Long board with spinal motion restriction (B) </span>樓梯搬運椅<span
+lang=EN-US> Stair chair (C) </span>鏟式擔架<span lang=EN-US> Scoop stretcher (D)
+KED (Kendrick Extrication Device) (E) </span>軟墊搬運<span class=GramE>毯</span> <span
 lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG���ݤW���Q��ˡA�i�঳�V�թί�շl�ˡA��<span class=GramE>�ϥΪ��I�O</span>�T�w�h�B�C<span
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：左胸上部被刺傷，可能有頸椎或脊椎損傷，應<span class=GramE>使用長背板</span>固定搬運。<span
 lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>288.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>288.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�V�իO�@�N�i�H�O�@�N�Ѥ��M���~�˯f�H�b�h�B�L�{�����w��<span
-lang=EN-US>,</span>�а��V�իO�@�N�U�C���Ǧ�̬��O<span lang=EN-US>?(110-95) (A) </span>�T�w�ۤv<span
-lang=EN-US>��</span>�T�w�f�H<span lang=EN-US>��</span>�T�w���I<span lang=EN-US> (B) </span>�T�w�ۤv<span
-lang=EN-US>��</span>�O�@�f�H �T�w���I<span lang=EN-US> (C)</span>�T�w�ۤv<span lang=EN-US>��</span>�T�w���I<span
-lang=EN-US>��</span>�T�w�f�H<span lang=EN-US> (D) </span>�T�w�f�H �T�w���I<span lang=EN-US>��</span>�T�w�ۤv<span
-lang=EN-US> (E) </span>�ѥD��B�Ƥ����H�ާ@<span lang=EN-US>,</span>�u�n�T�����ʧ@<span
-lang=EN-US>,</span>�S���S�O�T�w�M�O�@���� <span lang=EN-US><br>
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>頸椎保護術可以保護意識不清之外傷病人在搬運過程中的安全<span
+lang=EN-US>,</span>請問頸椎保護術下列順序何者為是<span lang=EN-US>?(110-95) (A) </span>固定自己<span
+lang=EN-US>→</span>固定病人<span lang=EN-US>→</span>固定支點<span lang=EN-US> (B) </span>固定自己<span
+lang=EN-US>→</span>保護病人 固定支點<span lang=EN-US> (C)</span>固定自己<span lang=EN-US>→</span>固定支點<span
+lang=EN-US>→</span>固定病人<span lang=EN-US> (D) </span>固定病人 固定支點<span lang=EN-US>→</span>固定自己<span
+lang=EN-US> (E) </span>由主手、副手雙人操作<span lang=EN-US>,</span>只要確實執行動作<span
+lang=EN-US>,</span>沒有特別固定和保護順序 <span lang=EN-US><br>
 <br>
-</span>���סG<span lang=EN-US>C <br>
-</span>�ԸѡG�V�իO�@�N�����T���ǬO�G�T�w�ۤv<span lang=EN-US> -&gt; </span>�T�w���I<span lang=EN-US>
--&gt; </span>�T�w�˱w�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>C <br>
+</span>詳解：頸椎保護術的正確順序是：固定自己<span lang=EN-US> -&gt; </span>固定支點<span lang=EN-US>
+-&gt; </span>固定傷患。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>289.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>289.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>����u�T�w�B�h�B�B��x�v<span lang=EN-US>,</span>�H�U�����P�ϥήɾ����t�X<span
-lang=EN-US>,</span>��̳̤��z�Q<span lang=EN-US>? (110-96) (A) </span><span
-class=GramE>����@</span>��<span lang=EN-US>(Vacuum Splint) - Pelvic fracture (B) </span>�K�r�ӱa<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>關於「固定、搬運、脫困」<span lang=EN-US>,</span>以下器材與使用時機的配合<span
+lang=EN-US>,</span>何者最不理想<span lang=EN-US>? (110-96) (A) </span><span
+class=GramE>抽氣式護</span>木<span lang=EN-US>(Vacuum Splint) - Pelvic fracture (B) </span>八字肩帶<span
 lang=EN-US>(Figure 8 bandage) - Middle 1/3 clavicle fracture (C) </span><span
-class=GramE>���I�O</span><span lang=EN-US>(Long spine backboard) - Spinal motion
-restriction (D) KED (Kendrick Extrication Device) - Vehicle extrication (E) </span>���֩T�w�a<span
+class=GramE>長背板</span><span lang=EN-US>(Long spine backboard) - Spinal motion
+restriction (D) KED (Kendrick Extrication Device) - Vehicle extrication (E) </span>骨盆固定帶<span
 lang=EN-US>(SAM Pelvic sling) - Pelvic fracture <br>
 <br>
-</span>���סG<span lang=EN-US>A <br>
-</span>�ԸѡG<span class=GramE>����@</span>�줣�A�Ω󰩬ְ���<span lang=EN-US> (Pelvic
-fracture)</span>�A���ϥΰ��֩T�w�a�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>A <br>
+</span>詳解：<span class=GramE>抽氣式護</span>木不適用於骨盆骨折<span lang=EN-US> (Pelvic
+fracture)</span>，應使用骨盆固定帶。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-margin-bottom-alt:auto;
 margin-left:24.0pt;mso-para-margin-top:1.0gd;mso-margin-bottom-alt:auto;
 mso-para-margin-left:24.0pt;text-indent:-24.0pt;mso-pagination:widow-orphan;
 mso-list:l11 level1 lfo33'><![if !supportLists]><span lang=EN-US
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-"���˶��� N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>290.<span
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+"源樣黑體 N";mso-font-kerning:0pt;mso-bidi-language:TH'><span style='mso-list:Ignore'>290.<span
 style='font:7.0pt "Times New Roman"'> </span></span></span><![endif]><span
-style='mso-bidi-font-size:12.0pt;font-family:"���˶��� N",sans-serif;mso-bidi-font-family:
-�s�ө���;mso-font-kerning:0pt;mso-bidi-language:TH'>�U�C������u�T�w�B�h�B�B��x�v<span
-lang=EN-US>,</span>�H�U�����P�ϥήɾ����t�X<span lang=EN-US>,</span>��̿��~<span lang=EN-US>(109-93)
-(A) </span>�K�r�ӱa<span lang=EN-US>- Middle 1/3 clavicle fracture (B) </span><span
-class=GramE>����@</span>��<span lang=EN-US>-Femoral shaft fracture (C) KED -
-Vehicle extrication (D) </span>���֩T�w�a<span lang=EN-US>- Femoral neck fracture
-(E) </span><span class=GramE>���I�O</span><span lang=EN-US>- Spinal motion
+style='mso-bidi-font-size:12.0pt;font-family:"源樣黑體 N",sans-serif;mso-bidi-font-family:
+新細明體;mso-font-kerning:0pt;mso-bidi-language:TH'>下列有關於「固定、搬運、脫困」<span
+lang=EN-US>,</span>以下器材與使用時機的配合<span lang=EN-US>,</span>何者錯誤<span lang=EN-US>(109-93)
+(A) </span>八字肩帶<span lang=EN-US>- Middle 1/3 clavicle fracture (B) </span><span
+class=GramE>抽氣式護</span>木<span lang=EN-US>-Femoral shaft fracture (C) KED -
+Vehicle extrication (D) </span>骨盆固定帶<span lang=EN-US>- Femoral neck fracture
+(E) </span><span class=GramE>長背板</span><span lang=EN-US>- Spinal motion
 restriction <br>
 <br>
-</span>���סG<span lang=EN-US>D <br>
-</span>�ԸѡG���֩T�w�a�Ω�<span lang=EN-US> Pelvic fracture</span>�A�ӫD<span lang=EN-US>
-Femoral neck fracture</span>�C<span lang=EN-US><o:p></o:p></span></span></p>
+</span>答案：<span lang=EN-US>D <br>
+</span>詳解：骨盆固定帶用於<span lang=EN-US> Pelvic fracture</span>，而非<span lang=EN-US>
+Femoral neck fracture</span>。<span lang=EN-US><o:p></o:p></span></span></p>
 
 <p class=MsoNormal style='margin-top:18.0pt;mso-para-margin-top:1.0gd'><span
-lang=EN-US style='font-family:"���˶��� N",sans-serif'><o:p>&nbsp;</o:p></span></p>
+lang=EN-US style='font-family:"源樣黑體 N",sans-serif'><o:p>&nbsp;</o:p></span></p>
 
 </div>
 
